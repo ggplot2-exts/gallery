@@ -1034,7 +1034,7 @@
   "ggsankeyfier_stars": {
     "cran": true,
     "stargazers_count": 26,
-    "open_issues_count": 6,
+    "open_issues_count": 5,
     "forks_count": 2,
     "watchers_count": 26
   },
@@ -1076,8 +1076,8 @@
   "ggdibbler_stars": {
     "cran": true,
     "stargazers_count": 32,
-    "open_issues_count": 29,
-    "forks_count": 4,
+    "open_issues_count": 30,
+    "forks_count": 5,
     "watchers_count": 32
   },
   "ggprop.test_stars": {
@@ -1184,5 +1184,12 @@
     "open_issues_count": 1,
     "forks_count": 0,
     "watchers_count": 3
+  },
+  "gganimslide_stars": {
+    "cran": false,
+    "stargazers_count": 1,
+    "open_issues_count": 0,
+    "forks_count": 0,
+    "watchers_count": 1
   }
 }
