@@ -15,10 +15,10 @@
   },
   "ggupset_stars": {
     "cran": true,
-    "stargazers_count": 402,
+    "stargazers_count": 401,
     "open_issues_count": 20,
     "forks_count": 32,
-    "watchers_count": 402
+    "watchers_count": 401
   },
   "xmrr_stars": {
     "cran": true,
@@ -43,17 +43,17 @@
   },
   "ggdist_stars": {
     "cran": true,
-    "stargazers_count": 885,
+    "stargazers_count": 886,
     "open_issues_count": 83,
     "forks_count": 34,
-    "watchers_count": 885
+    "watchers_count": 886
   },
   "ggedit_stars": {
     "cran": false,
-    "stargazers_count": 251,
+    "stargazers_count": 250,
     "open_issues_count": 2,
     "forks_count": 28,
-    "watchers_count": 251
+    "watchers_count": 250
   },
   "ggpage_stars": {
     "cran": true,
@@ -81,31 +81,31 @@
   },
   "gganatogram_stars": {
     "cran": false,
-    "stargazers_count": 410,
+    "stargazers_count": 409,
     "open_issues_count": 17,
     "forks_count": 55,
-    "watchers_count": 410
+    "watchers_count": 409
   },
   "ggforce_stars": {
     "cran": true,
-    "stargazers_count": 956,
+    "stargazers_count": 955,
     "open_issues_count": 70,
     "forks_count": 110,
-    "watchers_count": 956
+    "watchers_count": 955
   },
   "ggalt_stars": {
     "cran": false,
-    "stargazers_count": 691,
+    "stargazers_count": 690,
     "open_issues_count": 2,
     "forks_count": 100,
-    "watchers_count": 691
+    "watchers_count": 690
   },
   "ggiraph_stars": {
     "cran": true,
-    "stargazers_count": 882,
+    "stargazers_count": 881,
     "open_issues_count": 5,
     "forks_count": 81,
-    "watchers_count": 882
+    "watchers_count": 881
   },
   "ggmuller_stars": {
     "cran": true,
@@ -116,10 +116,10 @@
   },
   "ggstance_stars": {
     "cran": true,
-    "stargazers_count": 202,
+    "stargazers_count": 201,
     "open_issues_count": 6,
     "forks_count": 19,
-    "watchers_count": 202
+    "watchers_count": 201
   },
   "ggrepel_stars": {
     "cran": true,
@@ -130,10 +130,10 @@
   },
   "ggraph_stars": {
     "cran": true,
-    "stargazers_count": 1122,
-    "open_issues_count": 59,
+    "stargazers_count": 1121,
+    "open_issues_count": 60,
     "forks_count": 114,
-    "watchers_count": 1122
+    "watchers_count": 1121
   },
   "gginnards_stars": {
     "cran": true,
@@ -144,10 +144,10 @@
   },
   "ggpp_stars": {
     "cran": true,
-    "stargazers_count": 137,
+    "stargazers_count": 136,
     "open_issues_count": 18,
     "forks_count": 11,
-    "watchers_count": 137
+    "watchers_count": 136
   },
   "ggpmisc_stars": {
     "cran": true,
@@ -173,7 +173,7 @@
   "ggfortify_stars": {
     "cran": true,
     "stargazers_count": 541,
-    "open_issues_count": 17,
+    "open_issues_count": 13,
     "forks_count": 68,
     "watchers_count": 541
   },
@@ -186,10 +186,10 @@
   },
   "gganimate_stars": {
     "cran": true,
-    "stargazers_count": 1986,
+    "stargazers_count": 1985,
     "open_issues_count": 94,
     "forks_count": 317,
-    "watchers_count": 1986
+    "watchers_count": 1985
   },
   "ggfx_stars": {
     "cran": true,
@@ -214,10 +214,10 @@
   },
   "ggthemes_stars": {
     "cran": true,
-    "stargazers_count": 1355,
+    "stargazers_count": 1354,
     "open_issues_count": 2,
     "forks_count": 224,
-    "watchers_count": 1355
+    "watchers_count": 1354
   },
   "ggspectra_stars": {
     "cran": true,
@@ -228,10 +228,10 @@
   },
   "ggstatsplot_stars": {
     "cran": true,
-    "stargazers_count": 2210,
+    "stargazers_count": 2209,
     "open_issues_count": 1,
     "forks_count": 199,
-    "watchers_count": 2210
+    "watchers_count": 2209
   },
   "ggnetwork_stars": {
     "cran": true,
@@ -270,10 +270,10 @@
   },
   "ggtree_stars": {
     "cran": false,
-    "stargazers_count": 939,
-    "open_issues_count": 172,
+    "stargazers_count": 938,
+    "open_issues_count": 169,
     "forks_count": 184,
-    "watchers_count": 939
+    "watchers_count": 938
   },
   "ggseas_stars": {
     "cran": false,
@@ -298,10 +298,10 @@
   },
   "survminer_stars": {
     "cran": true,
-    "stargazers_count": 576,
+    "stargazers_count": 575,
     "open_issues_count": 14,
     "forks_count": 168,
-    "watchers_count": 576
+    "watchers_count": 575
   },
   "ggeasy_stars": {
     "cran": true,
@@ -312,10 +312,10 @@
   },
   "ggside_stars": {
     "cran": true,
-    "stargazers_count": 357,
+    "stargazers_count": 356,
     "open_issues_count": 5,
     "forks_count": 17,
-    "watchers_count": 357
+    "watchers_count": 356
   },
   "ggcorrplot_stars": {
     "cran": true,
@@ -333,10 +333,10 @@
   },
   "ggthemr_stars": {
     "cran": false,
-    "stargazers_count": 903,
+    "stargazers_count": 902,
     "open_issues_count": 14,
     "forks_count": 108,
-    "watchers_count": 903
+    "watchers_count": 902
   },
   "GGally_stars": {
     "cran": true,
@@ -347,10 +347,10 @@
   },
   "ggseqlogo_stars": {
     "cran": true,
-    "stargazers_count": 231,
+    "stargazers_count": 230,
     "open_issues_count": 31,
     "forks_count": 32,
-    "watchers_count": 231
+    "watchers_count": 230
   },
   "ggChernoff_stars": {
     "cran": true,
@@ -361,10 +361,10 @@
   },
   "ggridges_stars": {
     "cran": true,
-    "stargazers_count": 427,
+    "stargazers_count": 426,
     "open_issues_count": 47,
     "forks_count": 35,
-    "watchers_count": 427
+    "watchers_count": 426
   },
   "lemon_stars": {
     "cran": true,
@@ -375,10 +375,10 @@
   },
   "cowplot_stars": {
     "cran": true,
-    "stargazers_count": 762,
+    "stargazers_count": 761,
     "open_issues_count": 39,
     "forks_count": 87,
-    "watchers_count": 762
+    "watchers_count": 761
   },
   "qqplotr_stars": {
     "cran": true,
@@ -431,10 +431,10 @@
   },
   "ggbeeswarm_stars": {
     "cran": true,
-    "stargazers_count": 574,
+    "stargazers_count": 573,
     "open_issues_count": 13,
     "forks_count": 32,
-    "watchers_count": 574
+    "watchers_count": 573
   },
   "ggperiodic_stars": {
     "cran": true,
@@ -459,10 +459,10 @@
   },
   "esquisse_stars": {
     "cran": true,
-    "stargazers_count": 1868,
+    "stargazers_count": 1867,
     "open_issues_count": 59,
     "forks_count": 242,
-    "watchers_count": 1868
+    "watchers_count": 1867
   },
   "ggerror_stars": {
     "cran": true,
@@ -564,10 +564,10 @@
   },
   "ggnewscale_stars": {
     "cran": true,
-    "stargazers_count": 431,
+    "stargazers_count": 430,
     "open_issues_count": 6,
     "forks_count": 18,
-    "watchers_count": 431
+    "watchers_count": 430
   },
   "ggh4x_stars": {
     "cran": true,
@@ -585,17 +585,17 @@
   },
   "legendry_stars": {
     "cran": true,
-    "stargazers_count": 292,
+    "stargazers_count": 291,
     "open_issues_count": 9,
     "forks_count": 10,
-    "watchers_count": 292
+    "watchers_count": 291
   },
   "ggcharts_stars": {
     "cran": true,
-    "stargazers_count": 294,
+    "stargazers_count": 293,
     "open_issues_count": 19,
     "forks_count": 34,
-    "watchers_count": 294
+    "watchers_count": 293
   },
   "humapr_stars": {
     "cran": false,
@@ -606,10 +606,10 @@
   },
   "ggshadow_stars": {
     "cran": true,
-    "stargazers_count": 63,
+    "stargazers_count": 62,
     "open_issues_count": 4,
     "forks_count": 5,
-    "watchers_count": 63
+    "watchers_count": 62
   },
   "ggseg_stars": {
     "cran": true,
@@ -648,31 +648,31 @@
   },
   "hrbrthemes_stars": {
     "cran": true,
-    "stargazers_count": 1363,
+    "stargazers_count": 1362,
     "open_issues_count": 33,
     "forks_count": 95,
-    "watchers_count": 1363
+    "watchers_count": 1362
   },
   "ggpattern_stars": {
     "cran": true,
-    "stargazers_count": 397,
+    "stargazers_count": 396,
     "open_issues_count": 12,
     "forks_count": 19,
-    "watchers_count": 397
+    "watchers_count": 396
   },
   "ggtext_stars": {
     "cran": true,
-    "stargazers_count": 667,
+    "stargazers_count": 666,
     "open_issues_count": 51,
     "forks_count": 39,
-    "watchers_count": 667
+    "watchers_count": 666
   },
   "calendR_stars": {
     "cran": true,
-    "stargazers_count": 280,
+    "stargazers_count": 279,
     "open_issues_count": 16,
     "forks_count": 39,
-    "watchers_count": 280
+    "watchers_count": 279
   },
   "ggip_stars": {
     "cran": true,
@@ -683,10 +683,10 @@
   },
   "gglm_stars": {
     "cran": true,
-    "stargazers_count": 87,
+    "stargazers_count": 88,
     "open_issues_count": 2,
     "forks_count": 4,
-    "watchers_count": 87
+    "watchers_count": 88
   },
   "econocharts_stars": {
     "cran": false,
@@ -697,10 +697,10 @@
   },
   "ComplexUpset_stars": {
     "cran": true,
-    "stargazers_count": 573,
+    "stargazers_count": 572,
     "open_issues_count": 77,
     "forks_count": 40,
-    "watchers_count": 573
+    "watchers_count": 572
   },
   "ggchromatic_stars": {
     "cran": false,
@@ -753,10 +753,10 @@
   },
   "geomtextpath_stars": {
     "cran": true,
-    "stargazers_count": 653,
+    "stargazers_count": 652,
     "open_issues_count": 22,
     "forks_count": 27,
-    "watchers_count": 653
+    "watchers_count": 652
   },
   "ggdensity_stars": {
     "cran": true,
@@ -823,10 +823,10 @@
   },
   "ggstar_stars": {
     "cran": true,
-    "stargazers_count": 106,
+    "stargazers_count": 105,
     "open_issues_count": 0,
     "forks_count": 8,
-    "watchers_count": 106
+    "watchers_count": 105
   },
   "ggarchery_stars": {
     "cran": true,
@@ -1040,10 +1040,10 @@
   },
   "ggpath_stars": {
     "cran": true,
-    "stargazers_count": 48,
+    "stargazers_count": 47,
     "open_issues_count": 0,
     "forks_count": 3,
-    "watchers_count": 48
+    "watchers_count": 47
   },
   "gglinedensity_stars": {
     "cran": true,
