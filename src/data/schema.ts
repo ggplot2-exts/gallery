@@ -36,8 +36,6 @@ export type GithubMetaMap = z.infer<typeof githubMetaSchema>;
 export interface Extension {
   name: string;
   thumbnail: string;
-  thumbnailFile: string;
-  isAnimated: boolean;
   url: string;
   ghuser: string;
   ghrepo: string;
@@ -57,19 +55,6 @@ const GITHUB_USERNAME_RE = /^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/;
 
 export function isValidGithubHandle(value: string): boolean {
   return GITHUB_USERNAME_RE.test(value.trim());
-}
-
-export function getOptimizedThumbnailName(thumbnailPath: string): {
-  fileName: string;
-  isAnimated: boolean;
-} {
-  const base = thumbnailPath.replace(/^images\//, "");
-  const isAnimated = base.toLowerCase().endsWith(".gif");
-  if (isAnimated) {
-    return { fileName: base, isAnimated: true };
-  }
-  const stem = base.replace(/\.[^.]+$/, "");
-  return { fileName: `${stem}.webp`, isAnimated: false };
 }
 
 function parseRawTags(raw: string | string[]): string[] {
@@ -133,13 +118,9 @@ export function normalizeRegistry(rawConfigInput: unknown, rawMetaInput: unknown
       }
     }
 
-    const { fileName, isAnimated } = getOptimizedThumbnailName(w.thumbnail);
-
     return {
       name: w.name,
       thumbnail: w.thumbnail,
-      thumbnailFile: fileName,
-      isAnimated,
       url,
       ghuser: w.ghuser,
       ghrepo: w.ghrepo,

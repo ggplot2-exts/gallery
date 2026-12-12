@@ -8,5 +8,4 @@
 # Node / Vite+
 node_modules
 dist
-public/thumbnails
 *.local

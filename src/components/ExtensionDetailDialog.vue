@@ -31,7 +31,7 @@ watch(extension, () => {
 });
 
 const thumbnailSrc = computed(() =>
-  extension.value ? `${import.meta.env.BASE_URL}thumbnails/${extension.value.thumbnailFile}` : "",
+  extension.value ? `${import.meta.env.BASE_URL}${extension.value.thumbnail}` : "",
 );
 
 const installCommands = computed(() => {

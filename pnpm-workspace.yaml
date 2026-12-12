@@ -3,7 +3,5 @@ catalog:
   vite-plus: 1.10.0
 overrides:
   vite@*: "catalog:"
-allowBuilds:
-  sharp: true
 minimumReleaseAgeExclude:
   - "@lucide/vue@1.91.0"

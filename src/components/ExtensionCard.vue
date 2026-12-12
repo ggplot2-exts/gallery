@@ -17,9 +17,7 @@ const emit = defineEmits<{
   openDetails: [extension: Extension];
 }>();
 
-const thumbnailSrc = computed(
-  () => `${import.meta.env.BASE_URL}thumbnails/${props.extension.thumbnailFile}`,
-);
+const thumbnailSrc = computed(() => `${import.meta.env.BASE_URL}${props.extension.thumbnail}`);
 </script>
 
 <template>

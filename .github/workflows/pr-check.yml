@@ -24,9 +24,6 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Validate registry and thumbnails
-        run: pnpm validate
-
       - name: Lint, format & type check
         run: pnpm check
 

@@ -9,7 +9,7 @@ If you are a ggplot2 extension developer, you can add your extension by doing th
 1. [Fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository.
 2. Create a PNG thumbnail of an interesting plot from your extension that looks good on a retina screen at 350×300 pixels (700×600 recommended) and place this file in the `images/` directory of this repository.
 3. Add an entry for your extension in `_config.yml` under `widgets:` with the metadata for your extension (copy another entry and modify). See below for guidance on the metadata.
-4. Push your changes and [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request). Pull requests are automatically validated in CI, and maintainers may discuss quality and consistency before merging.
+4. Push your changes and [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request). Pull requests are automatically checked in CI, and maintainers may discuss quality and consistency before merging.
 
 ### Metadata requirements
 
@@ -17,7 +17,7 @@ If you are a ggplot2 extension developer, you can add your extension by doing th
 - `thumbnail`: location of the thumbnail (required, standard is `images/ghuser-ghrepo.png`)
 - `url`: URL to the desired landing page for the extension (homepage, vignette, or GitHub page as fallback)
 - `ghuser`: the GitHub user/org where the repository resides (required)
-- `ghrepo`: the GitHub repository name (required)
+- `ghrepo`: the GitHub repository name where the extension resides (required)
 - `tags`: comma-separated list of tags that describe the extension
 - `cran`: `true` if the package is on CRAN, else `false` (live CRAN availability is also refreshed daily via `github_meta.json`)
 - `ghauthor`: the GitHub handle for the primary author of the extension
@@ -33,10 +33,7 @@ The gallery is built with **Vite+ (`vp` / `pnpm`)**, **Vue 3**, **TypeScript**, 
 vp install
 
 # Start local dev server (available at http://localhost:5173/gallery/)
-vp run dev
-
-# Validate _config.yml and thumbnails
-vp run validate
+vp dev
 
 # Run formatting, linting, and type checks
 vp check
@@ -53,4 +50,4 @@ vp preview
 
 ## Deployment
 
-GitHub Pages is deployed automatically via `.github/workflows/deploy.yml` (configure repository Settings → Pages → Source: **GitHub Actions**). GitHub stars, forks, issues, and CRAN availability are refreshed daily by `.github/workflows/update_github_meta.yaml`.
+GitHub Pages is deployed automatically via `.github/workflows/deploy.yml` (configure repository Settings → Pages → Source: **GitHub Actions**). GitHub stars, forks, issues, and CRAN availability continue to be refreshed daily by `.github/workflows/update_github_meta.yaml`.

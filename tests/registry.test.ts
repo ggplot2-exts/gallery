@@ -1,12 +1,14 @@
 import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vite-plus/test";
-import { loadRegistry } from "../scripts/registry-loader.ts";
+import { parse as parseYaml } from "yaml";
 import { isValidGithubHandle, normalizeRegistry } from "../src/data/schema.ts";
 
 describe("ggplot2 extensions registry", () => {
   const rootDir = process.cwd();
-  const extensions = loadRegistry({ rootDir });
+  const rawConfig = parseYaml(fs.readFileSync(path.join(rootDir, "_config.yml"), "utf8"));
+  const rawMeta = JSON.parse(fs.readFileSync(path.join(rootDir, "github_meta.json"), "utf8"));
+  const extensions = normalizeRegistry(rawConfig, rawMeta);
 
   it("loads all registered extensions from _config.yml and github_meta.json", () => {
     expect(extensions.length).toBeGreaterThanOrEqual(170);
@@ -18,16 +20,12 @@ describe("ggplot2 extensions registry", () => {
     }
   });
 
-  it("preserves animated GIFs while converting PNG thumbnails to WebP", () => {
+  it("keeps original thumbnail paths including animated GIFs", () => {
     const gganimate = extensions.find((e) => e.name === "gganimate");
-    expect(gganimate).toBeDefined();
-    expect(gganimate?.isAnimated).toBe(true);
-    expect(gganimate?.thumbnailFile).toBe("gganimate.gif");
+    expect(gganimate?.thumbnail).toBe("images/gganimate.gif");
 
     const ggdist = extensions.find((e) => e.name === "ggdist");
-    expect(ggdist).toBeDefined();
-    expect(ggdist?.isAnimated).toBe(false);
-    expect(ggdist?.thumbnailFile).toBe("ggdist.webp");
+    expect(ggdist?.thumbnail).toBe("images/ggdist.png");
   });
 
   it("normalizes whitespace and case duplicates across tags", () => {

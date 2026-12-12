@@ -4,8 +4,9 @@ on:
   push:
     branches:
       - gh-pages
+  schedule:
+    - cron: "30 14 * * *"
   workflow_dispatch:
-  workflow_call:
 
 permissions:
   contents: read
@@ -34,9 +35,6 @@ jobs:
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
-
-      - name: Validate registry
-        run: pnpm validate
 
       - name: Build site
         run: pnpm build

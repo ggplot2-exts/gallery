@@ -13,8 +13,6 @@ const sample: Extension[] = [
   {
     name: "ggdist",
     thumbnail: "images/ggdist.png",
-    thumbnailFile: "ggdist.webp",
-    isAnimated: false,
     url: "https://mjskay.github.io/ggdist",
     ghuser: "mjskay",
     ghrepo: "ggdist",
@@ -32,8 +30,6 @@ const sample: Extension[] = [
   {
     name: "ggram",
     thumbnail: "images/ggram.png",
-    thumbnailFile: "ggram.webp",
-    isAnimated: false,
     url: "https://github.com/EvaMaeRey/ggram",
     ghuser: "EvaMaeRey",
     ghrepo: "ggram",
@@ -51,8 +47,6 @@ const sample: Extension[] = [
   {
     name: "patchwork",
     thumbnail: "images/patchwork.png",
-    thumbnailFile: "patchwork.webp",
-    isAnimated: false,
     url: "https://patchwork.data-imaginist.com",
     ghuser: "thomasp85",
     ghrepo: "patchwork",
