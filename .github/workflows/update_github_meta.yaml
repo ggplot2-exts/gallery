@@ -2,14 +2,25 @@ on:
   push:
     branches:
       - gh-pages
+    paths:
+      - "_config.yml"
+      - "scripts/github_meta.R"
   schedule:
-    - cron: '15 14 * * *'
+    - cron: "15 14 * * *"
+  workflow_dispatch:
 
 name: "Update github_meta.json"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
 
 jobs:
   update_github_meta:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.update.outputs.changed }}
     env:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
 
@@ -24,6 +35,7 @@ jobs:
         uses: r-lib/actions/setup-r-dependencies@v2
 
       - name: Update and commit
+        id: update
         run: |
           # Update github_meta.json
           Rscript ./scripts/github_meta.R
@@ -36,6 +48,17 @@ jobs:
             git config --local user.email 'github-actions[bot]@users.noreply.github.com'
             git commit -m "Update github_meta.json [skip ci]"
             git push origin "${{ github.ref }}"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "No changes"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
+
+  deploy:
+    needs: update_github_meta
+    if: needs.update_github_meta.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

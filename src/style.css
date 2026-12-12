@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+
+  /* Faithful Materialize sky-blue & clean white/light-gray palette */
+  --background: #ffffff;
+  --foreground: #212121;
+  --card: #ffffff;
+  --card-foreground: #212121;
+  --card-body: #f9f9f9;
+  --popover: #ffffff;
+  --popover-foreground: #212121;
+  --primary: #42a5f5;
+  --primary-foreground: #ffffff;
+  --secondary: #f3f4f6;
+  --secondary-foreground: #333333;
+  --muted: #f5f5f5;
+  --muted-foreground: #757575;
+  --accent: #e3f2fd;
+  --accent-foreground: #1565c0;
+  --destructive: #e53935;
+  --destructive-foreground: #ffffff;
+  --border: #e0e0e0;
+  --input: #d4d4d4;
+  --ring: #42a5f5;
+  --nav-bg: #42a5f5;
+  --footer-bg: #29b6f6;
+  --radius: 0.375rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #111827;
+    --foreground: #f3f4f6;
+    --card: #1a2234;
+    --card-foreground: #f3f4f6;
+    --card-body: #1e293b;
+    --popover: #1e293b;
+    --popover-foreground: #f3f4f6;
+    --primary: #38bdf8;
+    --primary-foreground: #0f172a;
+    --secondary: #263248;
+    --secondary-foreground: #e5e7eb;
+    --muted: #1f2937;
+    --muted-foreground: #9ca3af;
+    --accent: #1e3a5f;
+    --accent-foreground: #bae6fd;
+    --destructive: #f87171;
+    --destructive-foreground: #111827;
+    --border: #334155;
+    --input: #3b4b63;
+    --ring: #38bdf8;
+    --nav-bg: #1e3a5f;
+    --footer-bg: #162a45;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-card-body: var(--card-body);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-nav-bg: var(--nav-bg);
+  --color-footer-bg: var(--footer-bg);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20;
+    font-family:
+      "Source Sans 3",
+      "Source Sans Pro",
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      sans-serif;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Full-width responsive ~320px+ card gallery grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 20px;
+}
+
+/* Defer layout/paint for below-the-fold cards only (applied to index >= 8) */
+.card-deferred {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 485px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
