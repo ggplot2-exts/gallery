@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Maximize2, Star } from "lucide-vue-next";
+import { Maximize2, Star } from "@lucide/vue";
 import { computed } from "vue";
 import InlineCodeText from "@/components/InlineCodeText.vue";
 import type { Extension } from "@/data/schema";

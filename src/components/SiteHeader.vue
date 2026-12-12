@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Github } from "lucide-vue-next";
+import GithubIcon from "@/components/GithubIcon.vue";
 
 const GITHUB_REPO_URL = "https://github.com/ggplot2-exts/gallery";
 const PORTAL_URL = "https://exts.ggplot2.tidyverse.org";
@@ -26,7 +26,7 @@ const PORTAL_URL = "https://exts.ggplot2.tidyverse.org";
         aria-label="GitHub repository"
         title="GitHub repository"
       >
-        <Github class="size-5" aria-hidden="true" />
+        <GithubIcon class="size-5" />
       </a>
     </nav>
   </header>

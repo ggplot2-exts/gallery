@@ -93,12 +93,7 @@
   body {
     @apply bg-background text-foreground antialiased selection:bg-primary/20;
     font-family:
-      "Source Sans 3",
-      "Source Sans Pro",
-      -apple-system,
-      BlinkMacSystemFont,
-      "Segoe UI",
-      Roboto,
+      "Source Sans 3", "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
       sans-serif;
   }
 

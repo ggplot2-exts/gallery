@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { RotateCcw, Search, X } from "lucide-vue-next";
+import { RotateCcw, Search, X } from "@lucide/vue";
 import { onMounted, onUnmounted, ref } from "vue";
 import Badge from "@/components/ui/Badge.vue";
 import Button from "@/components/ui/Button.vue";

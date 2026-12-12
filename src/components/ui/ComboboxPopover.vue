@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Check, ChevronsUpDown, Search, X } from "lucide-vue-next";
+import { Check, ChevronsUpDown, Search, X } from "@lucide/vue";
 import { PopoverContent, PopoverPortal, PopoverRoot, PopoverTrigger } from "reka-ui";
 import { computed, nextTick, ref, watch, type HTMLAttributes } from "vue";
 import { cn } from "@/lib/utils";

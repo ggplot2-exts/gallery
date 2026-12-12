@@ -1,17 +1,8 @@
 <script setup lang="ts">
-import {
-  AlertCircle,
-  Check,
-  Copy,
-  ExternalLink,
-  GitFork,
-  Github,
-  Package,
-  Star,
-  User,
-} from "lucide-vue-next";
+import { AlertCircle, Check, Copy, ExternalLink, GitFork, Package, Star, User } from "@lucide/vue";
 import { DialogDescription, DialogTitle } from "reka-ui";
 import { computed, ref, watch } from "vue";
+import GithubIcon from "@/components/GithubIcon.vue";
 import InlineCodeText from "@/components/InlineCodeText.vue";
 import Badge from "@/components/ui/Badge.vue";
 import Button from "@/components/ui/Button.vue";
@@ -249,7 +240,7 @@ function handleAuthorFilter(author: string) {
             rel="noopener noreferrer"
             variant="outline"
           >
-            <Github class="size-4" aria-hidden="true" />
+            <GithubIcon class="size-4" />
             <span>{{ extension.ghuser }}/{{ extension.ghrepo }}</span>
           </Button>
         </div>

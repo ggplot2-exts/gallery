@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { extensions } from "virtual:extensions";
-import { RotateCcw, SearchX } from "lucide-vue-next";
+import { RotateCcw, SearchX } from "@lucide/vue";
 import { ref } from "vue";
 import ExtensionCard from "@/components/ExtensionCard.vue";
 import ExtensionDetailDialog from "@/components/ExtensionDetailDialog.vue";
