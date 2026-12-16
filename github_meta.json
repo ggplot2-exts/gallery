@@ -95,10 +95,10 @@
   },
   "ggalt_stars": {
     "cran": false,
-    "stargazers_count": 689,
+    "stargazers_count": 688,
     "open_issues_count": 2,
     "forks_count": 100,
-    "watchers_count": 689
+    "watchers_count": 688
   },
   "ggiraph_stars": {
     "cran": true,
@@ -123,10 +123,10 @@
   },
   "ggrepel_stars": {
     "cran": true,
-    "stargazers_count": 1265,
+    "stargazers_count": 1264,
     "open_issues_count": 24,
-    "forks_count": 96,
-    "watchers_count": 1265
+    "forks_count": 97,
+    "watchers_count": 1264
   },
   "ggraph_stars": {
     "cran": true,
@@ -299,7 +299,7 @@
   "survminer_stars": {
     "cran": true,
     "stargazers_count": 575,
-    "open_issues_count": 15,
+    "open_issues_count": 16,
     "forks_count": 168,
     "watchers_count": 575
   },
@@ -320,7 +320,7 @@
   "ggcorrplot_stars": {
     "cran": true,
     "stargazers_count": 200,
-    "open_issues_count": 8,
+    "open_issues_count": 9,
     "forks_count": 39,
     "watchers_count": 200
   },
@@ -361,10 +361,10 @@
   },
   "ggridges_stars": {
     "cran": true,
-    "stargazers_count": 426,
+    "stargazers_count": 425,
     "open_issues_count": 48,
     "forks_count": 36,
-    "watchers_count": 426
+    "watchers_count": 425
   },
   "lemon_stars": {
     "cran": true,
@@ -494,10 +494,10 @@
   },
   "ggfittext_stars": {
     "cran": true,
-    "stargazers_count": 310,
+    "stargazers_count": 309,
     "open_issues_count": 24,
     "forks_count": 18,
-    "watchers_count": 310
+    "watchers_count": 309
   },
   "ggparty_stars": {
     "cran": true,
@@ -718,10 +718,10 @@
   },
   "see_stars": {
     "cran": true,
-    "stargazers_count": 961,
+    "stargazers_count": 960,
     "open_issues_count": 38,
     "forks_count": 49,
-    "watchers_count": 961
+    "watchers_count": 960
   },
   "directlabels_stars": {
     "cran": true,
@@ -1117,10 +1117,10 @@
   },
   "ggRandomForests_stars": {
     "cran": true,
-    "stargazers_count": 155,
+    "stargazers_count": 154,
     "open_issues_count": 0,
     "forks_count": 32,
-    "watchers_count": 155
+    "watchers_count": 154
   },
   "ggcube_stars": {
     "cran": true,
