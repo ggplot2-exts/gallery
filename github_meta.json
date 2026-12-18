@@ -130,10 +130,10 @@
   },
   "ggraph_stars": {
     "cran": true,
-    "stargazers_count": 1121,
+    "stargazers_count": 1122,
     "open_issues_count": 60,
     "forks_count": 113,
-    "watchers_count": 1121
+    "watchers_count": 1122
   },
   "gginnards_stars": {
     "cran": true,
@@ -272,7 +272,7 @@
     "cran": false,
     "stargazers_count": 941,
     "open_issues_count": 27,
-    "forks_count": 183,
+    "forks_count": 184,
     "watchers_count": 941
   },
   "ggseas_stars": {
@@ -341,7 +341,7 @@
   "GGally_stars": {
     "cran": true,
     "stargazers_count": 618,
-    "open_issues_count": 77,
+    "open_issues_count": 78,
     "forks_count": 131,
     "watchers_count": 618
   },
@@ -459,10 +459,10 @@
   },
   "esquisse_stars": {
     "cran": true,
-    "stargazers_count": 1868,
+    "stargazers_count": 1869,
     "open_issues_count": 62,
     "forks_count": 242,
-    "watchers_count": 1868
+    "watchers_count": 1869
   },
   "ggerror_stars": {
     "cran": true,
@@ -795,10 +795,10 @@
   },
   "nflplotR_stars": {
     "cran": true,
-    "stargazers_count": 26,
+    "stargazers_count": 28,
     "open_issues_count": 0,
     "forks_count": 5,
-    "watchers_count": 26
+    "watchers_count": 28
   },
   "ggbraid_stars": {
     "cran": false,
@@ -852,8 +852,8 @@
   "ggsurvfit_stars": {
     "cran": true,
     "stargazers_count": 105,
-    "open_issues_count": 11,
-    "forks_count": 27,
+    "open_issues_count": 12,
+    "forks_count": 28,
     "watchers_count": 105
   },
   "ggsector_stars": {
@@ -929,7 +929,7 @@
   "AMR_stars": {
     "cran": true,
     "stargazers_count": 118,
-    "open_issues_count": 26,
+    "open_issues_count": 25,
     "forks_count": 30,
     "watchers_count": 118
   },
@@ -978,16 +978,16 @@
   "geofacet_stars": {
     "cran": true,
     "stargazers_count": 355,
-    "open_issues_count": 124,
+    "open_issues_count": 10,
     "forks_count": 48,
     "watchers_count": 355
   },
   "tidyplots_stars": {
     "cran": true,
-    "stargazers_count": 716,
+    "stargazers_count": 718,
     "open_issues_count": 15,
     "forks_count": 33,
-    "watchers_count": 716
+    "watchers_count": 718
   },
   "rphylopic_stars": {
     "cran": true,
