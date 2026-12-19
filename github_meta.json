@@ -215,14 +215,14 @@
   "ggthemes_stars": {
     "cran": true,
     "stargazers_count": 1355,
-    "open_issues_count": 3,
+    "open_issues_count": 2,
     "forks_count": 223,
     "watchers_count": 1355
   },
   "ggspectra_stars": {
     "cran": true,
     "stargazers_count": 6,
-    "open_issues_count": 8,
+    "open_issues_count": 9,
     "forks_count": 0,
     "watchers_count": 6
   },
@@ -713,7 +713,7 @@
     "cran": false,
     "stargazers_count": 95,
     "open_issues_count": 14,
-    "forks_count": 11,
+    "forks_count": 12,
     "watchers_count": 95
   },
   "see_stars": {
@@ -984,10 +984,10 @@
   },
   "tidyplots_stars": {
     "cran": true,
-    "stargazers_count": 718,
+    "stargazers_count": 719,
     "open_issues_count": 15,
     "forks_count": 33,
-    "watchers_count": 718
+    "watchers_count": 719
   },
   "rphylopic_stars": {
     "cran": true,
