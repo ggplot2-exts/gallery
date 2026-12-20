@@ -10,8 +10,6 @@ export const rawWidgetSchema = z.object({
     .union([z.string(), z.array(z.string())])
     .optional()
     .default(""),
-  // Accepted for backwards compatibility with open PRs; live CRAN status comes from github_meta.json.
-  cran: z.boolean().optional(),
   ghauthor: z.string().trim().optional().default(""),
   short: z.string().optional().default(""),
   description: z.string().optional().default(""),

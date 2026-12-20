@@ -54,7 +54,7 @@ describe("ggplot2 extensions registry", () => {
     expect(ggtext?.authorUrl).toBe(`https://github.com/${ggtext?.ghuser}`);
   });
 
-  it("derives CRAN status solely from github_meta.json while accepting legacy cran in _config.yml", () => {
+  it("derives CRAN status from github_meta.json and defaults to false when absent", () => {
     const result = normalizeRegistry(
       {
         widgets: [
@@ -65,7 +65,6 @@ describe("ggplot2 extensions registry", () => {
             ghuser: "alice",
             ghrepo: "pkgA",
             tags: "Stats,  stats , Visualization",
-            cran: true,
             ghauthor: "alice",
             short: "Short A",
             description: "Desc A",
@@ -88,7 +87,6 @@ describe("ggplot2 extensions registry", () => {
             ghuser: "carol",
             ghrepo: "pkgC",
             tags: "geoms",
-            cran: true,
             ghauthor: "carol",
             short: "Short C",
             description: "Desc C",
