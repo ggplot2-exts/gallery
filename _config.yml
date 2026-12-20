@@ -1,31 +1,23 @@
-markdown: kramdown
-
-encoding: "utf-8"
-
-sass:
-  sass_dir: css
-  style: compressed
-
 widgets:
 - name: ggram
   thumbnail: images/ggram.png
   url: https://github.com/EvaMaeRey/ggram
   ghuser: EvaMaeRey
   ghrepo: ggram
-  tags: ggplot2 syntax,graphical poems
+  tags: [ggplot2 syntax, graphical poems]
   ghauthor: EvaMaeRey
   short: >
-    Create a side-by-side code-plot display by clearing your history, executing your plot code, and then executing `ggram()`. 
+    Create a side-by-side code-plot display by clearing your history, executing your plot code, and then executing `ggram()`.
   description: >
-    ggram exists to showcase ggplot2 and extension syntax along with plots. 
-    {patchwork} is used under the hood to stich together a plot space displaying code and the plot produced by that code. 
-    
+    ggram exists to showcase ggplot2 and extension syntax along with plots.
+    {patchwork} is used under the hood to stitch together a plot space displaying code and the plot produced by that code.
+
 - name: ggQQunif
   thumbnail: images/ggQQunif.png
   url: https://github.com/rcorty/ggQQunif
   ghuser: rcorty
   ghrepo: ggQQunif
-  tags: visualization,quantiles,p-values,statistics,big data
+  tags: [visualization, quantiles, p-values, statistics, big data]
   ghauthor: rcorty
   short: >
     Make QQ plots for big data expected to be uniformly distributed, e.g. p-values.
@@ -39,15 +31,15 @@ widgets:
   url: https://github.com/const-ae/ggupset
   ghuser: const-ae
   ghrepo: ggupset
-  tags: visualization,upset,combination matrix
+  tags: [visualization, upset, combination matrix]
   ghauthor: const-ae
   short: >
     Combination Matrix Axis for 'ggplot2' to Create 'UpSet' Plots
   description: >
     Replace the standard x-axis in 'ggplots' with a combination matrix
     to visualize complex set overlaps. 'UpSet' has introduced a new way to visualize
-    the overlap of sets as an alternative to Venn diagrams. 
-    This package provides a simple way to produce such plots using 'ggplot2'. 
+    the overlap of sets as an alternative to Venn diagrams.
+    This package provides a simple way to produce such plots using 'ggplot2'.
     In addition it can convert any categorical axis into a combination
     matrix axis.
 
@@ -56,8 +48,8 @@ widgets:
   url: https://github.com/Zanidean/xmrr
   ghuser: Zanidean
   ghrepo: xmrr
-  tags: XmR, Visualization, Control Charts, QC, XBar
-  ghauthor: Alex Zanidean
+  tags: [XmR, visualization, control charts, QC, XBar]
+  ghauthor: Zanidean
   short: >
     Generate XMR Control Chart Data from Time-Series Data.
   description: >
@@ -68,8 +60,8 @@ widgets:
   url: https://github.com/AckerDWM/gg3D
   ghuser: AckerDWM
   ghrepo: gg3D
-  tags: 3D, Visualization
-  ghauthor: Daniel Acker
+  tags: [3D, visualization]
+  ghauthor: AckerDWM
   short: >
     3D perspective plots for ggplot2
   description: >
@@ -80,10 +72,10 @@ widgets:
   url: https://github.com/kenithgrey/ggQC
   ghuser: kenithgrey
   ghrepo: ggQC
-  tags: QC, XmR, XbarR, SixSigma, Visualization
-  ghauthor: Kenith Grey
+  tags: [QC, XmR, XbarR, six sigma, visualization]
+  ghauthor: kenithgrey
   short: >
-    Use ggQC to plot single, faceted and multi-layered quality control charts .
+    Use ggQC to plot single, faceted and multi-layered quality control charts.
   description: >
     ggQC is used to create single, faceted, or multi-layered quality control charts using functions stat_QC(), stat_QC_lines() and stat_mR(). Supported charts include XmR, XbarR, n, c, p, np and more.
 
@@ -92,7 +84,7 @@ widgets:
   url: https://mjskay.github.io/ggdist
   ghuser: mjskay
   ghrepo: ggdist
-  tags: visualization,uncertainty,confidence,probability
+  tags: [visualization, uncertainty, confidence, probability]
   ghauthor: mjskay
   short: >
     'ggdist' provides stats and geoms for visualizing distributions and uncertainty.
@@ -108,22 +100,22 @@ widgets:
 
 - name: ggedit
   thumbnail: images/ggedit.png
-  url: https://github.com/metrumresearchgroup/ggedit
-  ghuser: metrumresearchgroup
+  url: https://github.com/yonicd/ggedit
+  ghuser: yonicd
   ghrepo: ggedit
-  tags: visualization, interactive, shiny, general,themes
+  tags: [visualization, interactive, shiny, general, themes]
   ghauthor: yonicd
   short: >
     ggedit is aimed to interactively edit ggplot layers, scales and themes aesthetics
   description: >
-    ggedit is aimed to allows novice and expert ggplot2 users to interactively edit ggplot layers, scales and themes aesthetics, while returning objects and scripts of updated plots using shiny gadgets and modules.
+    ggedit is aimed to allow novice and expert ggplot2 users to interactively edit ggplot layers, scales and themes aesthetics, while returning objects and scripts of updated plots using shiny gadgets and modules.
 
 - name: ggpage
   thumbnail: images/ggpage.png
   url: https://emilhvitfeldt.github.io/ggpage/
   ghuser: emilhvitfeldt
   ghrepo: ggpage
-  tags: visualization,text
+  tags: [visualization, text]
   ghauthor: emilhvitfeldt
   short: >
     Creates Page Layout Visualizations.
@@ -138,13 +130,13 @@ widgets:
   url: https://cran.r-project.org/web/packages/ggpca/index.html
   ghuser: YaoxiangLi
   ghrepo: ggpca
-  tags: visualization,dimensionality_reduction,PCA,t-SNE,UMAP
-  ghauthor: Yaoxiang Li
+  tags: [visualization, dimensionality reduction, PCA, t-SNE, UMAP]
+  ghauthor: YaoxiangLi
   short: >
     Provides tools for creating publication-ready PCA, t-SNE, and UMAP plots.
   description: >
     `ggpca` offers publication-ready dimensionality reduction plots, including Principal Component Analysis (PCA),
-    t-Distributed Stochastic Neighbor Embedding (t-SNE), and Uniform Manifold Approximation and Projection (UMAP). 
+    t-Distributed Stochastic Neighbor Embedding (t-SNE), and Uniform Manifold Approximation and Projection (UMAP).
     Designed for high-dimensional data visualization, it includes options for custom labels, density plots, and faceting,
     and is built on the 'ggplot2' framework. Useful for researchers and data scientists in various fields for efficient
     and insightful data visualization.
@@ -154,7 +146,7 @@ widgets:
   url: https://github.com/YuLab-SMU/ggbreak
   ghuser: YuLab-SMU
   ghrepo: ggbreak
-  tags: visualization, geoms
+  tags: [visualization, geoms]
   ghauthor: YuLab-SMU
   short: >
     Set Axis Break for 'ggplot2'
@@ -163,11 +155,11 @@ widgets:
 
 - name: ggimg
   thumbnail: images/ggimg.png
-  url: https://github.com/statsmaths/ggimg
-  ghuser: statsmaths
+  url: https://cran.r-project.org/package=ggimg
+  ghuser: cran
   ghrepo: ggimg
-  tags: visualization, geoms
-  ghauthor: statsmaths
+  tags: [visualization, geoms]
+  ghauthor: taylor-arnold
   short: >
     Graphics Layers for Plotting Image Data with ggplot2.
   description: >
@@ -183,15 +175,15 @@ widgets:
   url: https://github.com/jespermaag/gganatogram
   ghuser: jespermaag
   ghrepo: gganatogram
-  tags: anatograms, tissue, visualization, anatomy, expression, pharmacology
+  tags: [anatograms, tissue, visualization, anatomy, expression, pharmacology]
   ghauthor: jespermaag
   short: >
-    gganatogram makes it possible to visualise tissues for different organisms 
+    gganatogram makes it possible to visualise tissues for different organisms
     or cell compartments.
   description: >
-    gganatogram is aimed to users who would like to visualise certain organs 
-    or cell compartments based on values, or to highlight tissues. This can be 
-    useful when the user easily want to display tissue information e.g. RNA-seq, 
+    gganatogram is aimed at users who would like to visualise certain organs
+    or cell compartments based on values, or to highlight tissues. This can be
+    useful when the user easily wants to display tissue information e.g. RNA-seq,
     pharmacology or mutations per tissue.
 
 - name: ggforce
@@ -199,7 +191,7 @@ widgets:
   url: https://github.com/thomasp85/ggforce
   ghuser: thomasp85
   ghrepo: ggforce
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: thomasp85
   short: >
     ggforce is aimed at providing missing functionality to ggplot2 through the extension system introduced with ggplot2 v2.0.0.
@@ -210,7 +202,7 @@ widgets:
   url: https://github.com/hrbrmstr/ggalt
   ghuser: hrbrmstr
   ghrepo: ggalt
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: hrbrmstr
   short: >
     A compendium of ‘geoms’, ‘coords’ and ‘stats’ for ‘ggplot2’.
@@ -222,7 +214,7 @@ widgets:
   url: https://github.com/davidgohel/ggiraph
   ghuser: davidgohel
   ghrepo: ggiraph
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: davidgohel
   short: >
     htmlwidget to make 'ggplot' graphics interactive.
@@ -233,7 +225,7 @@ widgets:
   url: https://cran.r-project.org/web/packages/ggmuller/index.html
   ghuser: robjohnnoble
   ghrepo: ggmuller
-  tags: visualization,evolution,dynamics
+  tags: [visualization, evolution, dynamics]
   ghauthor: robjohnnoble
   short: >
     Creates Muller plots for visualizing evolutionary dynamics.
@@ -246,7 +238,7 @@ widgets:
   url: https://github.com/lionel-/ggstance
   ghuser: lionel-
   ghrepo: ggstance
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: lionel-
   short: >
     ggstance implements horizontal versions of common ggplot2 geoms.
@@ -257,7 +249,7 @@ widgets:
   url: https://github.com/slowkow/ggrepel
   ghuser: slowkow
   ghrepo: ggrepel
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: slowkow
   short: >
     Repel overlapping text labels away from each other.
@@ -268,7 +260,7 @@ widgets:
   url: https://github.com/thomasp85/ggraph
   ghuser: thomasp85
   ghrepo: ggraph
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: thomasp85
   short: >
     ggraph is tailored at plotting graph-like data structures (graphs, networks, trees, hierarchies...).
@@ -279,15 +271,15 @@ widgets:
   url: https://docs.r4photobiology.info/gginnards
   ghuser: aphalo
   ghrepo: gginnards
-  tags: visualization,general,layer manipulation,debug
+  tags: [visualization, general, layer manipulation, debug]
   ghauthor: aphalo
   short: >
-    Find, delete, insert and move plot layers. Delete unused variables from 
+    Find, delete, insert and move plot layers. Delete unused variables from
     the data stored within a ggplot object. Dump data to the R console.
   description: >
-    Package ‘gginnards’ is a set of extensions to R package ‘ggplot2’ 
-    (>= 3.0.0). Provides tools making easy to edit and explore ggplot objects.
-    It also provides stats and geom that can be used to dump the data input 
+    Package ‘gginnards’ is a set of extensions to R package ‘ggplot2’
+    (>= 3.0.0). Provides tools making it easy to edit and explore ggplot objects.
+    It also provides stats and geoms that can be used to dump the data input
     to geoms and stats to the R console or to summarize it using arbitrary
     functions and then dumping the summary to the R console.
 
@@ -296,18 +288,18 @@ widgets:
   url: https://docs.r4photobiology.info/ggpp
   ghuser: aphalo
   ghrepo: ggpp
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: aphalo
   short: >
-    Plot annotations, data labels, plot insets, filter labels by local 
+    Plot annotations, data labels, plot insets, filter labels by local
     density (geoms, statistics, positions).
   description: >
-    Package ‘ggpp’ (Grammar Extensions) is a set of extensions to 
-    R package ‘ggplot2’ (>= 3.0.0). Provides `geom_plot()`, `geom_grob()`, 
-    `geom_table()` and `stat_fmt_tb()` for insets. Constructors ggplot.ts()` 
-    and `ggplot.xts()`. Geometries for margin annotations. Selective 
-    annotation of observations in high/low density plot regions and nudging  
-    away from lines or focal points, compatible with `geom_text_repel()` and 
+    Package ‘ggpp’ (Grammar Extensions) is a set of extensions to
+    R package ‘ggplot2’ (>= 3.0.0). Provides `geom_plot()`, `geom_grob()`,
+    `geom_table()` and `stat_fmt_tb()` for insets. Constructors `ggplot.ts()`
+    and `ggplot.xts()`. Geometries for margin annotations. Selective
+    annotation of observations in high/low density plot regions and nudging
+    away from lines or focal points, compatible with `geom_text_repel()` and
     `geom_label_repel()` from package ‘ggrepel’.
 
 - name: ggpmisc
@@ -315,16 +307,16 @@ widgets:
   url: https://docs.r4photobiology.info/ggpmisc
   ghuser: aphalo
   ghrepo: ggpmisc
-  tags: visualization,statistics,general
+  tags: [visualization, statistics, general]
   ghauthor: aphalo
   short: >
-    Model equation, line, residuals (lm, quantile, MA, rlm, etc.), P, F, AIC, 
-    BIC, n, correlation, ANOVA and summary tables, multiple comparisons, 
+    Model equation, line, residuals (lm, quantile, MA, rlm, etc.), P, F, AIC,
+    BIC, n, correlation, ANOVA and summary tables, multiple comparisons,
     peaks and valleys, centroid, data labels.
   description: >
     Package ‘ggpmisc’ (Miscellaneous Extensions to ‘ggplot2’) is a set of
     extensions to R package ‘ggplot2’ (>= 3.0.0) with emphasis on annotations
-    and highlighting related to fitted models and data summaries. scales
+    and highlighting related to fitted models and data summaries. Scales
     suitable for volcano and quadrant plots. Stats for locating peaks and
     valleys. See also packages 'gginnards' and 'ggpp' for functions previously
     included in 'ggpmisc'.
@@ -334,7 +326,7 @@ widgets:
   url: https://github.com/sctyner/geomnet
   ghuser: sctyner
   ghrepo: geomnet
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: sctyner
   short: >
     geomnet implements network visualizations in ggplot2 via geom_net.
@@ -345,7 +337,7 @@ widgets:
   url: https://github.com/daattali/ggExtra
   ghuser: daattali
   ghrepo: ggExtra
-  tags: histogram,marginal,density
+  tags: [histogram, marginal, density]
   ghauthor: daattali
   short: >
     ggExtra lets you add marginal density plots or histograms to ggplot2 scatterplots.
@@ -356,10 +348,10 @@ widgets:
   url: https://github.com/sinhrks/ggfortify
   ghuser: sinhrks
   ghrepo: ggfortify
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: terrytangyuan
   short: >
-    The unified interface to ggplot2 many popular statistical pakackage results.
+    Unified ggplot2 plotting interface for many popular statistical package results.
   description: >
     Unified plotting tools for statistics commonly used, such as GLM, time series,
     PCA families, clustering and survival analysis. The package offers a single
@@ -371,14 +363,14 @@ widgets:
   url: https://github.com/terrytangyuan/autoplotly
   ghuser: terrytangyuan
   ghrepo: autoplotly
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: terrytangyuan
   short: >
     Automatic generation of interactive visualizations for popular statistical results.
   description: >
     Automatically generate interactive visualizations for popular statistical results
     supported by 'ggfortify', such as time series, PCA, clustering and survival analysis,
-    with 'plotly.js' <https://plot.ly/>  and 'ggplot2' style. The generated visualizations
+    with 'plotly.js' <https://plotly.com/> and 'ggplot2' style. The generated visualizations
     can also be easily extended using 'ggplot2' and 'plotly' syntax while staying interactive.
 
 - name: gganimate
@@ -386,41 +378,41 @@ widgets:
   url: https://gganimate.com
   ghuser: thomasp85
   ghrepo: gganimate
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: thomasp85
   short: >
     A Grammar of Animated Graphics.
   description: >
     The grammar of graphics as implemented in the 'ggplot2' package has
-    been successful in providing a powerful API for creating static 
+    been successful in providing a powerful API for creating static
     visualisation. In order to extend the API for animated graphics this package
-    provides a completely new set of grammar, fully compatible with 'ggplot2' 
+    provides a completely new set of grammar, fully compatible with 'ggplot2'
     for specifying transitions and animations in a flexible and extensible way.
- 
+
 - name: ggfx
   thumbnail: images/ggfx.png
   url: https://ggfx.data-imaginist.com/
   ghuser: thomasp85
   ghrepo: ggfx
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: thomasp85
   short: >
     Pixel Filters for 'ggplot2' and 'grid'
   description: >
-    Provides a range of filters that can be applied to layers from the 
-    'ggplot2' package and its extensions, along with other graphic elements such 
-    as guides and theme elements. The filters are applied at render time and 
-    thus uses the exact pixel dimensions needed.
- 
+    Provides a range of filters that can be applied to layers from the
+    'ggplot2' package and its extensions, along with other graphic elements such
+    as guides and theme elements. The filters are applied at render time and
+    thus use the exact pixel dimensions needed.
+
 - name: plotROC
   thumbnail: images/plotROC.png
   url: https://github.com/sachsmc/plotROC
   ghuser: sachsmc
   ghrepo: plotROC
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: sachsmc
   short: >
-    plotROC provides functions to generate an interactive ROC curve plot 
+    plotROC provides functions to generate an interactive ROC curve plot
     for web use, and print versions.
   description: >
 
@@ -429,20 +421,20 @@ widgets:
   url: https://github.com/davidsjoberg/ggbump
   ghuser: davidsjoberg
   ghrepo: ggbump
-  tags: visualization,general,geoms
+  tags: [visualization, general, geoms]
   ghauthor: davidsjoberg
   short: >
     Bump Chart and Sigmoid Curves.
   description: >
-    A geom for ggplot to create bump plots. Can be good to use for showing 
+    A geom for ggplot to create bump plots. Can be good to use for showing
     rank over time.
-    
+
 - name: ggthemes
   thumbnail: images/ggthemes.png
   url: https://github.com/jrnold/ggthemes
   ghuser: jrnold
   ghrepo: ggthemes
-  tags: visualization,general,themes
+  tags: [visualization, general, themes]
   ghauthor: jrnold
   short: >
     Some extra geoms, scales, and themes for ggplot.
@@ -453,14 +445,14 @@ widgets:
   url: https://docs.r4photobiology.info/ggspectra
   ghuser: aphalo
   ghrepo: ggspectra
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: aphalo
   short: >
-    Plot light-related spectra, peaks, valleys, half maximum, labels with 
+    Plot light-related spectra, peaks, valleys, half maximum, labels with
     summaries and colours from spectral data (autoplot, stats, geoms, scales).
   description: >
     The goal of ‘ggspectra’ is to make it easy to plot radiation spectra and
-    similar data, such and transmittance, absorbance and reflectance spectra,
+    similar data, such as transmittance, absorbance and reflectance spectra,
     producing fully annotated publication- and presentation-ready plots.
     Package ‘ggspectra’ provides stats, geoms, scales and functions to be
     used for plotting radiation-related spectra and annotating the plots with
@@ -473,7 +465,7 @@ widgets:
   url: https://github.com/IndrajeetPatil/ggstatsplot
   ghuser: IndrajeetPatil
   ghrepo: ggstatsplot
-  tags: visualization,statistics
+  tags: [visualization, statistics]
   ghauthor: IndrajeetPatil
   short: >
     'ggstatsplot' provides a collection of functions to enhance 'ggplot2'
@@ -494,7 +486,7 @@ widgets:
   url: https://github.com/briatte/ggnetwork
   ghuser: briatte
   ghrepo: ggnetwork
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: briatte
   short: >
     The ggnetwork package provides a way to build network plots with ggplot2.
@@ -505,7 +497,7 @@ widgets:
   url: https://github.com/ricardo-bion/ggtech
   ghuser: ricardo-bion
   ghrepo: ggtech
-  tags: visualization,general,themes
+  tags: [visualization, general, themes]
   ghauthor: ricardo-bion
   short: >
     ggplot2 tech themes, scales, and geoms.
@@ -516,7 +508,7 @@ widgets:
   url: https://github.com/ricardo-bion/ggradar
   ghuser: ricardo-bion
   ghrepo: ggradar
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: ricardo-bion
   short: >
     ggradar allows you to build radar charts with ggplot2.
@@ -527,40 +519,40 @@ widgets:
   url: https://github.com/brandmaier/ggx
   ghuser: brandmaier
   ghrepo: ggx
-  tags: visualization,nlp
+  tags: [visualization, nlp]
   ghauthor: brandmaier
   short: >
     A Natural Language Interface to 'ggplot2'.
   description: >
-    The 'ggplot2' package is the state-of-the-art toolbox for 
-    creating and formatting graphs. However, it is easy to forget 
-    how certain formatting commands are named and sometimes users 
-    find themselves asking: How do you rotate the x-axis labels again? 
-    Or how do you hide the legend...? This package allows users to issue 
-    natural language commands related to theme-related styling of plots 
-    (colors, font size and such), which then are translated into valid 
+    The 'ggplot2' package is the state-of-the-art toolbox for
+    creating and formatting graphs. However, it is easy to forget
+    how certain formatting commands are named and sometimes users
+    find themselves asking: How do you rotate the x-axis labels again?
+    Or how do you hide the legend...? This package allows users to issue
+    natural language commands related to theme-related styling of plots
+    (colors, font size and such), which then are translated into valid
     'ggplot2' commands.
 
 - name: ggTimeSeries
   thumbnail: images/ggTimeSeries.png
-  url: https://github.com/Ather-Energy/ggTimeSeries
-  ghuser: Ather-Energy
+  url: https://github.com/AtherEnergy/ggTimeSeries
+  ghuser: AtherEnergy
   ghrepo: ggTimeSeries
-  tags: visualization,general
-  ghauthor: Ather-Energy
+  tags: [visualization, general]
+  ghauthor: AtherEnergy
   short: >
     This R package offers novel time series visualisations.
   description: >
 
 - name: ggtree
   thumbnail: images/ggtree.png
-  url: https://guangchuangyu.github.io/ggtree
-  ghuser: GuangchuangYu
+  url: https://www.bioconductor.org/packages/ggtree
+  ghuser: YuLab-SMU
   ghrepo: ggtree
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: GuangchuangYu
   short: >
-    gtree is designed for visualizing phylogenetic tree and different types of associated annotation data.
+    ggtree is designed for visualizing phylogenetic trees and different types of associated annotation data.
   description: >
 
 - name: ggseas
@@ -568,7 +560,7 @@ widgets:
   url: https://github.com/ellisp/ggseas
   ghuser: ellisp
   ghrepo: ggseas
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: ellisp
   short: >
     Seasonal adjustment on the fly extension for ggplot2.
@@ -577,12 +569,12 @@ widgets:
 - name: ggsci
   thumbnail: images/ggsci.png
   url: https://nanx.me/ggsci/
-  ghuser: road2stat
+  ghuser: nanxstats
   ghrepo: ggsci
-  tags: visualization,general
-  ghauthor: road2stat
+  tags: [visualization, general]
+  ghauthor: nanxstats
   short: >
-    A collection of ‘ggplot2’ color palettes inspired by scientific journals 
+    A collection of ‘ggplot2’ color palettes inspired by scientific journals
     and science fiction TV shows.
   description: >
 
@@ -592,7 +584,7 @@ widgets:
   url: https://github.com/haleyjeppson/ggmosaic
   ghuser: haleyjeppson
   ghrepo: ggmosaic
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: haleyjeppson
   short: >
     ggmosaic implements mosaic plots in ‘ggplot2’ via geom_mosaic.
@@ -600,17 +592,17 @@ widgets:
 
 - name: survminer
   thumbnail: images/survminer.png
-  url: https://www.sthda.com/english/rpkgs/survminer/
+  url: https://rpkgs.datanovia.com/survminer/
   ghuser: kassambara
   ghrepo: survminer
-  tags: visualization,survival
+  tags: [visualization, survival]
   ghauthor: kassambara
   short: >
     Drawing Survival Curves using 'ggplot2'
   description: >
-    Contains the function 'ggsurvplot()' for drawing easily beautiful and 
-    'ready-to-publish' survival curves with the 'number at risk' table. 
-    Other functions are also available for visual examinations of 'cox' model 
+    Contains the function 'ggsurvplot()' for drawing easily beautiful and
+    'ready-to-publish' survival curves with the 'number at risk' table.
+    Other functions are also available for visual examinations of 'cox' model
     assumptions.
 
 - name: ggeasy
@@ -618,12 +610,12 @@ widgets:
   url: https://jonocarroll.github.io/ggeasy/
   ghuser: jonocarroll
   ghrepo: ggeasy
-  tags: visualization,teaching
+  tags: [visualization, teaching]
   ghauthor: jonocarroll
   short: >
     Easy Access to 'ggplot2' Commands
   description: >
-    Provides a series of aliases to commonly used but difficult 
+    Provides a series of aliases to commonly used but difficult
     to remember 'ggplot2' sequences.
 
 - name: ggside
@@ -631,13 +623,13 @@ widgets:
   url: https://github.com/jtlandis/ggside
   ghuser: jtlandis
   ghrepo: ggside
-  tags: visualization,correlation
+  tags: [visualization, correlation]
   ghauthor: jtlandis
   short: >
     Side Grammar Graphics
   description: >
     The grammar of graphics as shown in 'ggplot2' has provided
-    an expressive API for users to build plots. 'ggside' extends 'ggplot2' 
+    an expressive API for users to build plots. 'ggside' extends 'ggplot2'
     by allowing users to add graphical information about one of the main panel's
     axis using a familiar 'ggplot2' style API with tidy data. This package is
     particularly useful for visualizing metadata on a discrete axis, or summary
@@ -648,7 +640,7 @@ widgets:
   url: https://rpkgs.datanovia.com/ggcorrplot/
   ghuser: kassambara
   ghrepo: ggcorrplot
-  tags: visualization,correlation
+  tags: [visualization, correlation]
   ghauthor: kassambara
   short: >
     Visualization of a correlation matrix using 'ggplot2'
@@ -663,13 +655,13 @@ widgets:
   url: https://rpkgs.datanovia.com/ggpubr/
   ghuser: kassambara
   ghrepo: ggpubr
-  tags: visualization,statistics
+  tags: [visualization, statistics]
   ghauthor: kassambara
   short: >
     ‘ggplot2’ Based Publication Ready Plots
   description: >
     The 'ggplot2' package is excellent and flexible for elegant data
-    visualization in R. However the default generated plots requires some formatting
+    visualization in R. However, the default generated plots require some formatting
     before we can send them for publication. Furthermore, to customize a 'ggplot',
     the syntax is opaque and this raises the level of difficulty for researchers
     with no advanced R programming skills. 'ggpubr' provides some easy-to-use
@@ -677,10 +669,10 @@ widgets:
 
 - name: ggthemr
   thumbnail: images/cttobin-ggthemr.png
-  url: https://github.com/cttobin/ggthemr
-  ghuser: cttobin
+  url: https://github.com/Mikata-Project/ggthemr
+  ghuser: Mikata-Project
   ghrepo: ggthemr
-  tags: visualization,general,themes
+  tags: [visualization, general, themes]
   ghauthor: cttobin
   short: >
    Themes for ggplot
@@ -692,7 +684,7 @@ widgets:
   url: https://ggobi.github.io/ggally/
   ghuser: ggobi
   ghrepo: ggally
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: ggobi
   short: >
      ggally extends 'ggplot2' by adding several functions to reduce the complexity of combining geometric objects with transformed data.
@@ -704,19 +696,19 @@ widgets:
   url: https://github.com/omarwagih/ggseqlogo
   ghuser: omarwagih
   ghrepo: ggseqlogo
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: omarwagih
   short: >
      Publication-ready sequence logos using ggplot2.
   description: >
-     ggseqlogo extends 'ggplot2' allowing users to flexibily plot sequence logos.
+    ggseqlogo extends 'ggplot2' allowing users to flexibly plot sequence logos.
 
 - name: ggChernoff
   thumbnail: images/ggChernoff.png
   url: https://github.com/Selbosh/ggChernoff
   ghuser: Selbosh
   ghrepo: ggChernoff
-  tags: visualization
+  tags: [visualization]
   ghauthor: Selbosh
   short: >
      Visualise multivariate data using human faces
@@ -727,9 +719,9 @@ widgets:
 - name: ggridges
   thumbnail: images/ggridges.png
   url: https://cran.r-project.org/web/packages/ggridges/vignettes/introduction.html
-  ghuser: clauswilke
+  ghuser: wilkelab
   ghrepo: ggridges
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: clauswilke
   short: >
     Ridgeline plot geoms for 'ggplot2'
@@ -741,8 +733,8 @@ widgets:
   url: https://github.com/stefanedwards/lemon
   ghuser: stefanedwards
   ghrepo: lemon
-  tags: visualization,brackets,axis
-  ghauthor: stenfanedwards
+  tags: [visualization, brackets, axis]
+  ghauthor: stefanedwards
   short: >
     Repositioning legends and adding brackets to axes to 'ggplot2'.
   description: >
@@ -753,31 +745,31 @@ widgets:
   url: https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html
   ghuser: wilkelab
   ghrepo: cowplot
-  tags: visualization,general,themes
+  tags: [visualization, general, themes]
   ghauthor: clauswilke
   short: >
     Streamlined plot theme and plot annotations for 'ggplot2'
   description: >
-    The package provides a streamlined and clean theme that is used in the Wilke lab, hence the package name, which stands for Claus O. Wilke's plot package. The package also provide functionality to combine multiple 'ggplot2' plots into one, align them, and label them with letters, e.g. A, B, C, etc., as is often required for scientific publications.
+    The package provides a streamlined and clean theme that is used in the Wilke lab, hence the package name, which stands for Claus O. Wilke's plot package. The package also provides functionality to combine multiple 'ggplot2' plots into one, align them, and label them with letters, e.g. A, B, C, etc., as is often required for scientific publications.
 
 - name: qqplotr
   thumbnail: images/qqplotr.png
   url: https://github.com/aloy/qqplotr
   ghuser: aloy
   ghrepo: qqplotr
-  tags: quantile-quantile,probability-probability
+  tags: [quantile-quantile, probability-probability]
   ghauthor: almeidaxan
   short: >
     Quantile-quantile and probability-probability plot extensions for 'ggplot2'
   description: >
-    The package extends some 'ggplot2' functionalities by permitting the drawing of quantile-quantile (Q-Q) and probability-probability (P-P) points, lines, and confidence bands. The functions of this package also allow the detrend adjustment, previously proposed in the literature to help reduce visual bias when assessing those type of plots.
+    The package extends some 'ggplot2' functionalities by permitting the drawing of quantile-quantile (Q-Q) and probability-probability (P-P) points, lines, and confidence bands. The functions of this package also allow the detrend adjustment, previously proposed in the literature to help reduce visual bias when assessing those types of plots.
 
 - name: ggalluvial
   thumbnail: images/ggalluvial.png
   url: https://github.com/corybrunson/ggalluvial
   ghuser: corybrunson
   ghrepo: ggalluvial
-  tags: visualization,categorical,time series
+  tags: [visualization, categorical, time series]
   ghauthor: corybrunson
   short: >
     A 'ggplot2' extension for alluvial diagrams.
@@ -789,24 +781,24 @@ widgets:
   url: https://github.com/thomasp85/patchwork#patchwork
   ghuser: thomasp85
   ghrepo: patchwork
-  tags: visualization,composition
+  tags: [visualization, composition]
   ghauthor: thomasp85
   short: >
     Easy composition of ggplot plots using arithmetic operators
   description: >
-    ggplot2 is concerned with single plots, facets notwithstanding, and does not provide a native way to compose multiple plots. patchwork extends the standard ggplot2 API to allow composition with the '+' operator as well as other the means to customize the layout and nest sub-arrangements.
+    ggplot2 is concerned with single plots, facets notwithstanding, and does not provide a native way to compose multiple plots. patchwork extends the standard ggplot2 API to allow composition with the '+' operator as well as other means to customize the layout and nest sub-arrangements.
 
 - name: ggquiver
   thumbnail: images/ggquiver.png
   url: https://github.com/mitchelloharawild/ggquiver
   ghuser: mitchelloharawild
   ghrepo: ggquiver
-  tags: visualization,quiver,velocity,vector
+  tags: [visualization, quiver, velocity, vector]
   ghauthor: mitchelloharawild
   short: >
     Quiver/velocity plots for 'ggplot2'.
   description: >
-    Quiver plots are common a common visualisation method for vector fields. 'ggquiver' provides a new geom which simplifies the creation of these plots, with scaling and centering functionality.
+    Quiver plots are a common visualisation method for vector fields. 'ggquiver' provides a new geom which simplifies the creation of these plots, with scaling and centering functionality.
 
 
 - name: ggsignif
@@ -814,7 +806,7 @@ widgets:
   url: https://github.com/const-ae/ggsignif
   ghuser: const-ae
   ghrepo: ggsignif
-  tags: visualization,multiple comparisons
+  tags: [visualization, multiple comparisons]
   ghauthor: const-ae and IndrajeetPatil
   short: >
     Significance Brackets for 'ggplot2'.
@@ -825,16 +817,16 @@ widgets:
     connecting the groups of interest which itself is annotated with the
     level of significance (NS, *, **, ***).  The package provides a single
     layer (geom_signif()) that takes the groups for comparison and the
-    test (t.test(), wilcox.text() etc.) as arguments and adds the
+    test (t.test(), wilcox.test() etc.) as arguments and adds the
     annotation to the plot.
 
 
 - name: ggdag
   thumbnail: images/ggdag.png
-  url: https://ggdag.malco.io/
-  ghuser: malcolmbarrett
+  url: https://r-causal.github.io/ggdag/
+  ghuser: r-causal
   ghrepo: ggdag
-  tags: visualization,dags,inference
+  tags: [visualization, dags, inference]
   ghauthor: malcolmbarrett
   short: >
     Causal directed acyclic graphs (DAGs) in `ggplot2`
@@ -843,10 +835,10 @@ widgets:
 
 - name: ggformula
   thumbnail: images/projectmosaic-ggformula.png
-  url: https://projectmosaic.github.io/ggformula/
+  url: https://www.mosaic-web.org/ggformula/
   ghuser: ProjectMOSAIC
   ghrepo: ggformula
-  tags: visualization,general,interface
+  tags: [visualization, general, interface]
   ghauthor: rpruim
   short: >
     `ggplot2` via formulas and pipes
@@ -858,19 +850,19 @@ widgets:
   url: https://github.com/eclarke/ggbeeswarm
   ghuser: eclarke
   ghrepo: ggbeeswarm
-  tags: visualization, beeswarm, categorical
+  tags: [visualization, beeswarm, categorical]
   ghauthor: Erik Clarke and Scott Sherrill-Mix
   short: >
-    Create beeswarm plots, which avoids overlapping datapoints.
+    Create beeswarm plots, which avoid overlapping datapoints.
   description: >
-    Beeswarm plots (aka column scatter plots or violin scatter plots) are a way of plotting points that would ordinarily overlap so that they fall next to each other instead. In addition to reducing overplotting, it helps visualize the density of the data at each point (similar to a violin plot), while still showing each data point. `ggbeeswarm `provides two different methods to create beeswarm-style plots using ggplot2. `geom_quasirandom()` uses a van der Corput sequence or Tukey texturing  o space the dots to avoid overplotting. `geom_beeswarm()` uses the Aron Ecklund's `beeswarm` library to do point-size based offset.
+    Beeswarm plots (aka column scatter plots or violin scatter plots) are a way of plotting points that would ordinarily overlap so that they fall next to each other instead. In addition to reducing overplotting, it helps visualize the density of the data at each point (similar to a violin plot), while still showing each data point. `ggbeeswarm` provides two different methods to create beeswarm-style plots using ggplot2. `geom_quasirandom()` uses a van der Corput sequence or Tukey texturing to space the dots to avoid overplotting. `geom_beeswarm()` uses Aron Eklund's `beeswarm` library to do point-size based offset.
 
 - name: ggperiodic
   thumbnail: images/ggperiodic-cos.png
   url: https://github.com/eliocamp/ggperiodic
   ghuser: eliocamp
   ghrepo: ggperiodic
-  tags: visualization,periodic
+  tags: [visualization, periodic]
   ghauthor: eliocamp
   short: >
     Automagically augment periodic data in `ggplot2`
@@ -882,7 +874,7 @@ widgets:
   url: https://github.com/erocoar/ggpol
   ghuser: erocoar
   ghrepo: ggpol
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: erocoar
   short: >
     ggpol adds parliament diagrams and several other geoms to ggplot2.
@@ -893,7 +885,7 @@ widgets:
   url: https://github.com/mikabr/ggpirate
   ghuser: mikabr
   ghrepo: ggpirate
-  tags: visualization
+  tags: [visualization]
   ghauthor: mikabr
   short: >
     Pirate plots for `ggplot2`
@@ -903,10 +895,10 @@ widgets:
 - name: esquisse
   thumbnail: images/esquisse.png
   url: https://github.com/dreamRs/esquisse
-  ghuser: dreamrs
+  ghuser: dreamRs
   ghrepo: esquisse
-  tags: visualization,interface
-  ghauthor: dreamrs
+  tags: [visualization, interface]
+  ghauthor: dreamRs
   short: >
     Explore and Visualize Your Data Interactively with `ggplot2`
   description: >
@@ -917,10 +909,10 @@ widgets:
   url: https://iamyannc.github.io/ggerror/
   ghuser: iamyannc
   ghrepo: ggerror
-  tags: errors, geom
+  tags: [errors, geoms]
   ghauthor: iamyannc
   short: >
-    Simplifying and extanding `ggplot2`'s error geoms
+    Simplifying and extending `ggplot2`'s error geoms
   description: >
     `ggerror` simplifies and extends `ggplot2`’s error geoms.
     Pass one aesthetic and let ggerror infer orientation, min and max values.
@@ -931,7 +923,7 @@ widgets:
   url: https://github.com/nsgrantham/ggdark
   ghuser: nsgrantham
   ghrepo: ggdark
-  tags: visualization,general,themes
+  tags: [visualization, general, themes]
   ghauthor: nsgrantham
   short: >
     Dark Mode for `ggplot2` Themes
@@ -940,10 +932,10 @@ widgets:
 
 - name: sugrrants
   thumbnail: images/sugrrants.png
-  url: https://pkg.earo.me/sugrrants
+  url: https://github.com/earowang/sugrrants
   ghuser: earowang
   ghrepo: sugrrants
-  tags: visualization,calendar,time-series
+  tags: [visualization, calendar, time series]
   ghauthor: earowang
   short: >
     Supporting Graphs for Analysing Temporal Data with `ggplot2`.
@@ -957,7 +949,7 @@ widgets:
   url: https://github.com/Ryo-N7/tvthemes
   ghuser: Ryo-N7
   ghrepo: tvthemes
-  tags: visualization,general,palettes,themes
+  tags: [visualization, general, palettes, themes]
   ghauthor: Ryo-N7
   short: >
     `ggplot2` Themes & Palettes from popular TV shows!
@@ -971,7 +963,7 @@ widgets:
   url: https://wilkox.org/ggfittext
   ghuser: wilkox
   ghrepo: ggfittext
-  tags: visualization,general,text
+  tags: [visualization, general, text]
   ghauthor: wilkox
   short: >
     `ggplot2` geoms to fit text in a box
@@ -984,7 +976,7 @@ widgets:
   url: https://github.com/martin-borkovec/ggparty
   ghuser: martin-borkovec
   ghrepo: ggparty
-  tags: visualization,tree,partykit
+  tags: [visualization, tree, partykit]
   ghauthor: martin-borkovec
   short: >
     `ggplot2` visualizations for the `partykit` package
@@ -998,7 +990,7 @@ widgets:
   url: https://wilkox.org/gggenes
   ghuser: wilkox
   ghrepo: gggenes
-  tags: visualization,general,genetics
+  tags: [visualization, general, genetics]
   ghauthor: wilkox
   short: >
     `ggplot2` geoms to draw gene arrow maps
@@ -1011,7 +1003,7 @@ widgets:
   url: https://thackl.github.io/gggenomes
   ghuser: thackl
   ghrepo: gggenomes
-  tags: visualization,genetics,genomics
+  tags: [visualization, genetics, genomics]
   ghauthor: thackl
   short: >
     a grammar of graphics for comparative genomics
@@ -1023,7 +1015,7 @@ widgets:
   url: https://wilkox.org/treemapify
   ghuser: wilkox
   ghrepo: treemapify
-  tags: visualization,general,treemap
+  tags: [visualization, general, treemap]
   ghauthor: wilkox
   short: >
     Draw treemaps in `ggplot2`
@@ -1036,7 +1028,7 @@ widgets:
   url: https://github.com/yeukyul/lindia
   ghuser: yeukyul
   ghrepo: lindia
-  tags: visualization,general,diagnostics,regression
+  tags: [visualization, general, diagnostics, regression]
   ghauthor: yeukyul
   short: >
     Create diagnostics plots for linear regression
@@ -1050,7 +1042,7 @@ widgets:
   url: https://github.com/erocoar/gghalves
   ghuser: erocoar
   ghrepo: gghalves
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: erocoar
   short: >
     gghalves adds half-geoms to `ggplot2`.
@@ -1060,23 +1052,23 @@ widgets:
 - name: ggrastr
   thumbnail: images/vpetukhov-ggrastr.png
   url: https://github.com/VPetukhov/ggrastr
-  ghuser: vpetukhov
+  ghuser: VPetukhov
   ghrepo: ggrastr
-  tags: visualization,raster
-  ghauthor: vpetukhov
+  tags: [visualization, raster]
+  ghauthor: VPetukhov
   short: >
     Rasterize only specific layers of your plot
   description: >
-    `ggrastr` provides set of geoms to rasterize only specific layers of the plot (e.g. large scatterplots)
-    keeping all labels and text in vector format. Allows to keep your plots within the reasonable size limit without
-    loosing vector properties of the scale-sensitive information.
+    `ggrastr` provides a set of geoms to rasterize only specific layers of the plot (e.g. large scatterplots)
+    keeping all labels and text in vector format. Allows you to keep your plots within a reasonable size limit without
+    losing vector properties of the scale-sensitive information.
 
 - name: ggpointdensity
   thumbnail: images/lkremer-ggpointdensity.png
   url: https://github.com/LKremer/ggpointdensity
   ghuser: LKremer
   ghrepo: ggpointdensity
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: LKremer
   short: >
     Introduces `geom_pointdensity()`: A cross between a scatter plot and a 2D density plot.
@@ -1093,66 +1085,66 @@ widgets:
   url: https://github.com/oldlipe/ggsom
   ghuser: oldlipe
   ghrepo: ggsom
-  tags: visualization,SOM,multi-dimensional,parallel-coordinates
+  tags: [visualization, SOM, multi-dimensional, parallel coordinates]
   ghauthor: oldlipe
   short: >
     The aim of this package is to offer more variability of graphics based on the self-organizing maps.
   description: >
     Analysis of multidimensional and time series data is useful and pertinent to several different applications, being a challenge due to the volume and complexity of the data.
-    A possible approach for analysis of this kind of data is use clustering algorithms to reduce the dimensionality of the data.
-    This package uses Self-Organizing Map to data dimensionality reduction. Use geom_class() to visualization in parallelel coordinates each neuron of the Self-Organizing Maps.
+    A possible approach for analysis of this kind of data is to use clustering algorithms to reduce the dimensionality of the data.
+    This package uses Self-Organizing Maps for data dimensionality reduction. Use geom_class() to visualize each neuron of the Self-Organizing Maps in parallel coordinates.
 
 - name: ggnewscale
   thumbnail: images/ggnewscale.png
   url: https://github.com/eliocamp/ggnewscale
   ghuser: eliocamp
   ghrepo: ggnewscale
-  tags: visualization,general,scales
+  tags: [visualization, general, scales]
   ghauthor: eliocamp
   short: >
     Use multiple fill and colour scales in 'ggplot2'.
   description: >
-    Attempts to solve the lack of multiple colour scales in ggplot2 using a intuitive and familiar interface.
+    Attempts to solve the lack of multiple colour scales in ggplot2 using an intuitive and familiar interface.
 
 - name: ggh4x
   thumbnail: images/teunbrand-ggh4x.png
   url: https://teunbrand.github.io/ggh4x/
   ghuser: teunbrand
   ghrepo: ggh4x
-  tags: visualization,general,scales,facets
+  tags: [visualization, general, scales, facets]
   ghauthor: teunbrand
   short: >
     Options for tailored facets, multiple colourscales and miscellaneous
   description: >
     Expands options for facetted plots, including nested facets, adjusting sizes and facet-wise position scales.
     Also hosts a small selection of geoms, stats and positions.
-    
+
 - name: ggarrow
   thumbnail: images/teunbrand-ggarrow.png
   url: https://teunbrand.github.io/ggarrow/
   ghuser: teunbrand
   ghrepo: ggarrow
-  tags: visualization, arrows, lines
+  tags: [visualization, arrows, lines]
   ghauthor: teunbrand
   short: >
     Arrow geoms and arrow theme element with customisation options
   description: >
     ggarrow provides a rich variant of paths with arrows. It includes options
-    for variable-width paths, customisable arrow heads, endpoint dodging, 
+    for variable-width paths, customisable arrow heads, endpoint dodging,
     and placing arrow heads along the path.
-    
+
 - name: legendry
   thumbnail: images/teunbrand-legendry.png
   url: https://github.com/teunbrand/legendry
   ghuser: teunbrand
   ghrepo: legendry
-  tags: visualization, guide, legend, axis
+  tags: [visualization, guide, legend, axis]
   ghauthor: teunbrand
   short: >
     Extended legends and axes
   description: >
-    A ggplot2 extension that focusses on expanding the plotter's arsenal of 
-    guides. Guides in ggplot2 include axes and legends. legendry offers new 
+    A ggplot2 extension that focusses on expanding the plotter's arsenal of
+    guides. Guides in ggplot2 include axes and legends. legendry offers new
     axes and annotation options, as well as new legends and colour displays.
 
 - name: ggcharts
@@ -1160,7 +1152,7 @@ widgets:
   url: https://thomas-neitmann.github.io/ggcharts/index.html
   ghuser: thomas-neitmann
   ghrepo: ggcharts
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: thomas-neitmann
   short: >
     Shorten the distance from data visualization idea to actual plot
@@ -1172,11 +1164,11 @@ widgets:
 
 - name: humapr
   thumbnail: images/humapr.png
-  url: https://github.com/benskov/humapr
-  ghuser: benskov
+  url: https://github.com/epiben/humapr
+  ghuser: epiben
   ghrepo: humapr
-  tags: visualization,general,tabulation,choropleth
-  ghauthor: benskov
+  tags: [visualization, general, tabulation, choropleth]
+  ghauthor: epiben
   short: >
     Visualise topographic human data with choropleths
   description: >
@@ -1192,7 +1184,7 @@ widgets:
   url: https://github.com/marcmenem/ggshadow
   ghuser: marcmenem
   ghrepo: ggshadow
-  tags: visualization,general
+  tags: [visualization, general]
   ghauthor: marcmenem
   short: >
     Draw a shadow below lines to make busy plots more aesthetically pleasing
@@ -1200,15 +1192,15 @@ widgets:
     A collection of geoms for R's 'ggplot2' library. geom_shadowpath(), geom_shadowline(),
     geom_shadowstep() and geom_shadowpoint() functions draw a shadow below lines to make
     busy plots more aesthetically pleasing. geom_glowpath(), geom_glowline(), geom_glowstep()
-    and geom_glowpoint() add a neon glow around lines to get a steampunk style. 
+    and geom_glowpoint() add a neon glow around lines to get a steampunk style.
 
 - name: ggseg
   thumbnail: images/ggseg-ext.png
-  url: https://github.com/LCBC-UiO/ggseg
-  ghuser: LCBC-UiO
+  url: https://ggsegverse.github.io/ggseg/
+  ghuser: ggsegverse
   ghrepo: ggseg
-  tags: visualization,brain imaging
-  ghauthor: Athanasiamo
+  tags: [visualization, brain imaging]
+  ghauthor: drmowinckels
   short: >
     Draw polygons of brain atlas segmentations
   description: >
@@ -1222,7 +1214,7 @@ widgets:
   url: https://github.com/thomas-neitmann/mdthemes
   ghuser: thomas-neitmann
   ghrepo: mdthemes
-  tags: visualization,themes
+  tags: [visualization, themes]
   ghauthor: thomas-neitmann
   short: >
     'ggplot2' themes that render text as markdown/HTML
@@ -1235,13 +1227,13 @@ widgets:
   url: https://lepennec.github.io/ggwordcloud/
   ghuser: lepennec
   ghrepo: ggwordcloud
-  tags: visualization,text
+  tags: [visualization, text]
   ghauthor: lepennec
   short: >
     A word cloud text geom for 'ggplot2'.
   description: >
     `ggwordcloud` provides a word cloud text geom for `ggplot2`.
-    The placement algorithm implemented in C++ is an hybrid between the one of `wordcloud`
+    The placement algorithm implemented in C++ is a hybrid between the one of `wordcloud`
     and the one of `wordcloud2.js`. The cloud can grow according to a shape and stay within a mask.
     The size aesthetic is used either to control the font size or the printed area of the words.
     `ggwordcloud` also supports arbitrary text rotation. The faceting scheme of `ggplot2` can also be used.
@@ -1253,7 +1245,7 @@ widgets:
   url: https://jhrcook.github.io/ggasym/index.html
   ghuser: jhrcook
   ghrepo: ggasym
-  tags: visualization,multi-dimensional,matrix,scales
+  tags: [visualization, multi-dimensional, matrix, scales]
   ghauthor: jhrcook
   short: >
     Asymmetric matrix plotting with multiple scales.
@@ -1266,7 +1258,7 @@ widgets:
   url: https://github.com/jjchern/gglorenz
   ghuser: jjchern
   ghrepo: gglorenz
-  tags: visualization,general,statistics
+  tags: [visualization, general, statistics]
   ghauthor: jjchern
   short: >
     Plotting Lorenz curves with the blessing of ggplot2.
@@ -1278,7 +1270,7 @@ widgets:
   url: https://github.com/hrbrmstr/hrbrthemes
   ghuser: hrbrmstr
   ghrepo: hrbrthemes
-  tags: theme,typography
+  tags: [themes, typography]
   ghauthor: hrbrmstr
   short: A compilation of extra {ggplot2} themes, scales and utilities, including a spell check function for plot label fields and an overall emphasis on typography.
   description: >
@@ -1291,7 +1283,7 @@ widgets:
   url: https://github.com/trevorld/ggpattern
   ghuser: trevorld
   ghrepo: ggpattern
-  tags: visualization,pattern
+  tags: [visualization, pattern]
   ghauthor: coolbutuseless
   short: Pattern fills for ggplot2 geoms.
   description: >
@@ -1301,10 +1293,10 @@ widgets:
 - name: ggtext
   thumbnail: images/ggtext.png
   url: https://wilkelab.org/ggtext/
-  ghuser: clauswilke
+  ghuser: wilkelab
   ghrepo: ggtext
-  tags: general,theme,typography
-  ghauthor: Claus Wilke
+  tags: [general, themes, typography]
+  ghauthor: clauswilke
   short: >
     Improved text rendering support for `ggplot2`
   description: >
@@ -1315,7 +1307,7 @@ widgets:
   url: https://r-coder.com/calendar-plot-r/
   ghuser: R-CoderDotCom
   ghrepo: calendR
-  tags: visualization, calendar, time-series
+  tags: [visualization, calendar, time series]
   ghauthor: R-CoderDotCom
   short: >
     Ready to Print Monthly and Yearly Calendars
@@ -1328,7 +1320,7 @@ widgets:
   url: https://davidchall.github.io/ggip/
   ghuser: davidchall
   ghrepo: ggip
-  tags: visualization, cyber, space-filling curves
+  tags: [visualization, cyber, space-filling curves]
   ghauthor: davidchall
   short: >
     Data visualization of IP addresses and networks
@@ -1339,10 +1331,10 @@ widgets:
 
 - name: gglm
   thumbnail: images/gglm.png
-  url: https://graysonwhite.github.io/gglm/
+  url: https://graysonwhite.com/gglm/
   ghuser: graysonwhite
   ghrepo: gglm
-  tags: visualization,modeling,diagnostic
+  tags: [visualization, modeling, diagnostics]
   ghauthor: graysonwhite
   short: >
     Grammar of Graphics for linear model diagnostic plots.
@@ -1359,7 +1351,7 @@ widgets:
   url: https://r-coder.com/economics-charts-r/
   ghuser: R-CoderDotCom
   ghrepo: econocharts
-  tags: economics, microeconomics, macroeconomics
+  tags: [economics, microeconomics, macroeconomics]
   ghauthor: R-CoderDotCom
   short: >
     Microeconomics and Macroeconomics Charts
@@ -1373,7 +1365,7 @@ widgets:
   url: https://github.com/krassowski/complex-upset
   ghuser: krassowski
   ghrepo: complex-upset
-  tags: visualization,venn,set,intersections,venn-diagram,upset
+  tags: [visualization, venn diagram, set, intersections, upset]
   ghauthor: krassowski
   short: >
     Visualize set intersections and add `ggplot2` annotations
@@ -1388,146 +1380,145 @@ widgets:
   url: https://teunbrand.github.io/ggchromatic/
   ghuser: teunbrand
   ghrepo: ggchromatic
-  tags: visualization,scales
+  tags: [visualization, scales]
   ghauthor: teunbrand
   short: >
     Colourspace Scales for 'ggplot2'
   description: >
-    The 'ggchromatic' package provides additional colour and fill scales to 
-    use with 'ggplot2'. Using the 'ggplot2' extension system, so called 
-    chromatic scales are introduced that map a mix of continuous and discrete 
-    variables to the channels of different colour spaces. 
-   
-- name: ggheatmap 
+    The 'ggchromatic' package provides additional colour and fill scales to
+    use with 'ggplot2'. Using the 'ggplot2' extension system, so called
+    chromatic scales are introduced that map a mix of continuous and discrete
+    variables to the channels of different colour spaces.
+
+- name: ggheatmap
   thumbnail: images/ggheatmap.png
   url: https://github.com/XiaoLuo-boy/ggheatmap
   ghuser: XiaoLuo-boy
   ghrepo: ggheatmap
-  tags: visualization, heatmap
+  tags: [visualization, heatmap]
   ghauthor: XiaoLuo-boy
   short: >
     ggplot2 version of heatmap
   description: >
-    The flexibility and excellence of 'ggplot2' is unquestionable, so many drawing 
-    tools basically need 'ggplot2' as the operating object. In order to develop a 
-    heatmap drawing system based on ggplot2, we developed this tool, mainly to solve 
-    the heatmap puzzle problem and the flexible connection between the heatmap and 
-    the 'ggplot2' object. 
-    The advantages of this tool are as follows: 
-    1. More flexible label settings; 
-    2. Realize the linkage of heatmap and 'ggplot2' drawing system, 
-       which is helpful for operations such as puzzles; 
-    3. Simple and easy to operate; 
-    4. Optimization of clustering tree visualization.
+    The flexibility and excellence of 'ggplot2' is unquestionable, so many drawing
+    tools basically need 'ggplot2' as the operating object. In order to develop a
+    heatmap drawing system based on ggplot2, we developed this tool, mainly to solve
+    the heatmap puzzle problem and the flexible connection between the heatmap and
+    the 'ggplot2' object.
+    The advantages of this tool are as follows:
+      1. More flexible label settings;
+      2. Realize the linkage of heatmap and 'ggplot2' drawing system, which is helpful for operations such as puzzles;
+      3. Simple and easy to operate;
+      4. Optimization of clustering tree visualization.
 
 - name: see
   thumbnail: images/see.png
   url: https://github.com/easystats/see
   ghuser: easystats
   ghrepo: see
-  tags: visualizations,statistics
+  tags: [visualization, statistics]
   ghauthor: easystats
   short: Visualisation Toolbox for 'easystats' and Extra Geoms, Themes and Color Palettes for 'ggplot2'
   description: >
     Provides plotting utilities supporting
     easystats-packages (<https://github.com/easystats/easystats>) and some
     extra themes, geoms, and scales for 'ggplot2'. Color scales are based
-    on <https://www.materialui.co/colors>.
+    on <https://materialui.co/colors>.
 
 - name: directlabels
   thumbnail: images/directlabels.png
   url: https://tdhock.github.io/directlabels
   ghuser: tdhock
   ghrepo: directlabels
-  tags: visualization, direct-labels, positioning, general, plot-labelling
+  tags: [visualization, direct labels, positioning, general, plot labelling]
   ghauthor: tdhock
   short: Framework for adding direct labels to lattice or ggplot2 plots.
   description: >
-    Modern plotting packages like lattice and ggplot2 show automatic legends 
+    Modern plotting packages like lattice and ggplot2 show automatic legends
     based on the variable specified for color, but these legends can be often
     confusing if there are too many colors. To help with this, the directlabels
     package provides direct variable-labelling on intuitively placed positions
-    which are a useful, clear and more attractive alternative to those confusing 
+    which are a useful, clear and more attractive alternative to those confusing
     legends observed in many common plots.
-    
+
 - name: ggHoriPlot
   thumbnail: images/ggHoriPlot.png
   url: https://github.com/rivasiker/ggHoriPlot
   ghuser: rivasiker
   ghrepo: ggHoriPlot
-  tags: visualization,general,horizon-plot,time-series
+  tags: [visualization, general, horizon plot, time series]
   ghauthor: rivasiker
   short: >
     Horizon Plots for `ggplot2`
   description: >
     `ggHoriPlot` is a user-friendly, highly customizable R package for building
-    horizon plots in `ggplot2`, where both the origin of the horizon plot and the 
-    cutpoints of the different intervals can be user-speficied for greater 
-    flexibility. 
+    horizon plots in `ggplot2`, where both the origin of the horizon plot and the
+    cutpoints of the different intervals can be user-specified for greater
+    flexibility.
 
 - name: ggtrace
   thumbnail: images/ggtrace.png
   url: https://rnabioco.github.io/ggtrace/
   ghuser: rnabioco
   ghrepo: ggtrace
-  tags: visualization
+  tags: [visualization]
   ghauthor: sheridar
   short: >
     Outline groups of data points using ggplot2
-  description: >    
+  description: >
     Provides 'ggplot2' geoms that allow groups of data points to be outlined or
     highlighted for emphasis. This is particularly useful when working with dense
     datasets that are prone to overplotting.
-  
+
 - name: ggESDA
   thumbnail: images/ggESDA.png
   url: https://github.com/kiangkiangkiang/ggESDA
   ghuser: kiangkiangkiang
   ghrepo: ggESDA
-  tags: visualization,symbolic data,interval-valued data
+  tags: [visualization, symbolic data, interval-valued data]
   ghauthor: kiangkiangkiang
   short: >
     Exploratory Symbolic Data Analysis with 'ggplot2'.
   description: >
-     The 'ggESDA' package provides the advanced graphic techniques including the 
+     The 'ggESDA' package provides the advanced graphic techniques including the
      multivariate visualization, exhibition with modal multi-valued and interval-valued,
      and classification by color mapping. Also, summarize the classical data into
-     symbolic data by various customized method.
+     symbolic data by various customized methods.
 
 - name: geomtextpath
   thumbnail: images/geomtextpath.png
   url: https://allancameron.github.io/geomtextpath/
   ghuser: AllanCameron
   ghrepo: geomtextpath
-  tags: typography,plot-labelling,visualization
+  tags: [typography, plot labelling, visualization]
   ghauthor: AllanCameron
   short: >
     Create curved text and directly label lines in `ggplot`
   description: >
-    Directly labelling your plots with text that follows the curves of your 
-    data not only makes for a pretty plot. It can function as an alternative 
-    to a legend, freeing up valuable space, and makes plots easier for a 
+    Directly labelling your plots with text that follows the curves of your
+    data not only makes for a pretty plot. It can function as an alternative
+    to a legend, freeing up valuable space, and makes plots easier for a
     general audience to understand. With support for bidirectional text,
     richtext, plotmath and even simple feature (sf) maps, `geomtextpath`
     aims to make annotating plots simple and accessible.
-    
+
 - name: ggdensity
   thumbnail: images/ggdensity.png
   url: https://jamesotto852.github.io/ggdensity
   ghuser: jamesotto852
   ghrepo: ggdensity
-  tags: visualization,density-estimation
+  tags: [visualization, density estimation]
   ghauthor: jamesotto852
   short: >
     Interpretable bivariate density visualization with highest density regions
   description: >
     `ggdensity` provides `geom_hdr()` and `geom_hdr_lines()` as drop-in
     replacements for `ggplot2` functions `geom_density_2d_filled()` and
-    `geom_density_2d()`, facilitating the plotting of highest density regions 
+    `geom_density_2d()`, facilitating the plotting of highest density regions
     (HDRs) in place of arbitrary density contours. A variety of statistically
     rigorous density estimators are available, as well as helper functions
-    `geom_hdr_fun()` and `geom_hdr_lines_fun()` for plotting HDRs of 
-    (potentially un-normalized) user-specified bivariate probability 
+    `geom_hdr_fun()` and `geom_hdr_lines_fun()` for plotting HDRs of
+    (potentially un-normalized) user-specified bivariate probability
     density functions.
 
 - name: ggtranscript
@@ -1535,19 +1526,19 @@ widgets:
   url: https://dzhang32.github.io/ggtranscript/
   ghuser: dzhang32
   ghrepo: ggtranscript
-  tags: visualization,genetics,genomics,transcripts,annotation
+  tags: [visualization, genetics, genomics, transcripts, annotation]
   ghauthor: dzhang32
   short: >
     Visualizing transcript structure and annotation using `ggplot2`
   description: >
-    The goal of ggtranscript is the simplify the process of visualizing 
-    transcript structure and annotation. To achieve this, ggtranscript 
-    introduces 5 new geoms (geom_range(), geom_half_range(), geom_intron(), 
+    The goal of ggtranscript is to simplify the process of visualizing
+    transcript structure and annotation. To achieve this, ggtranscript
+    introduces 5 new geoms (geom_range(), geom_half_range(), geom_intron(),
     geom_junction() and geom_junction_label_repel()) as well as several helper
-    functions. As a ggplot2 extension, ggtranscript inherits ggplot2's 
-    familiarity and flexibility, enabling users to intuitively adjust 
-    aesthetics, parameters, scales etc as well as complement ggtranscript 
-    geoms with existing ggplot2 geoms to create informative, publication-ready 
+    functions. As a ggplot2 extension, ggtranscript inherits ggplot2's
+    familiarity and flexibility, enabling users to intuitively adjust
+    aesthetics, parameters, scales etc as well as complement ggtranscript
+    geoms with existing ggplot2 geoms to create informative, publication-ready
     plots.
 
 - name: piecepackr
@@ -1555,7 +1546,7 @@ widgets:
   url: https://trevorldavis.com/piecepackr
   ghuser: piecepackr
   ghrepo: piecepackr
-  tags: board games, geoms
+  tags: [board games, geoms]
   ghauthor: trevorld
   short: >
     Board game graphics
@@ -1567,7 +1558,7 @@ widgets:
   url: https://trevorldavis.com/R/oblicubes
   ghuser: trevorld
   ghrepo: oblicubes
-  tags: visualization, geoms
+  tags: [visualization, geoms]
   ghauthor: trevorld
   short: >
     3D Rendering Using Obliquely Projected Cubes and Cuboids
@@ -1579,36 +1570,36 @@ widgets:
   url: https://github.com/PursuitOfDataScience/ggDoubleHeat
   ghuser: PursuitOfDataScience
   ghrepo: ggDoubleHeat
-  tags: visualization, geoms
+  tags: [visualization, geoms]
   ghauthor: PursuitOfDataScience
   short: >
     A heatmap-like visualization tool
   description: >
-    A data visualization design that provides comparison between 
-    two (Double) data sources (usually on a par with each other) on one 
-    reformed heatmap, while inheriting 'ggplot2' features.  
+    A data visualization design that provides comparison between
+    two (Double) data sources (usually on a par with each other) on one
+    reformed heatmap, while inheriting 'ggplot2' features.
 
 - name: nflplotR
   thumbnail: images/nflplotR.png
   url: https://nflplotr.nflverse.com
   ghuser: nflverse
   ghrepo: nflplotR
-  tags: general,scales,geoms,images,theme,elements
+  tags: [general, scales, geoms, images, themes, elements]
   ghauthor: mrcaseb
   short: >
     'nflplotR' provides a set of functions to visualize National Football League analysis in 'ggplot2'.
   description: >
-    The goal of 'nflplotR' is to provide functions and geoms that help 
-    visualization of images and NFL related analysis. It provides 'ggplot2' 
-    geoms and theme elements that do the heavy lifting of plotting images in 
+    The goal of 'nflplotR' is to provide functions and geoms that help
+    visualization of images and NFL related analysis. It provides 'ggplot2'
+    geoms and theme elements that do the heavy lifting of plotting images in
     high quality, with correct aspect ratio and other image modification functions.
-    
+
 - name: ggbraid
   thumbnail: images/ggbraid.png
   url: https://nsgrantham.github.io/ggbraid
   ghuser: nsgrantham
   ghrepo: ggbraid
-  tags: visualization,general,geoms
+  tags: [visualization, general, geoms]
   ghauthor: nsgrantham
   short: >
     Braid ribbons in `ggplot2`.
@@ -1622,36 +1613,36 @@ widgets:
   url: https://davidhodge931.github.io/ggblanket/articles/ggblanket.html
   ghuser: davidhodge931
   ghrepo: ggblanket
-  tags: visualization
+  tags: [visualization]
   ghauthor: davidhodge931
   short: >
     Simplify ggplot2 visualisation
   description: >
-    Simplify ggplot2 visualisation with ggblanket wrapper functions.  
+    Simplify ggplot2 visualisation with ggblanket wrapper functions.
 - name: ggpie
   thumbnail: images/ggpie.png
   url: https://github.com/showteeth/ggpie
   ghuser: showteeth
   ghrepo: ggpie
-  tags: visualization,general,pie,donut,rose pie
+  tags: [visualization, general, pie, donut, rose pie]
   ghauthor: showteeth
   short: >
     Create pie and donut plot using `ggplot2`.
   description: >
-    `ggpie` aims to create **pie (2D and 3D)**, **donut** and **rose pie** plot with the `ggplot2` plotting system 
-    which implemented the grammar of graphics. It contains four main functions:
-    1. `ggpie`: Create 2D pie plot with single group variable.
-    2. `ggdonut`: Create 2D donut plot with single group variable.
-    3. `ggnestedpie`: Create 2D nested pie plot with two group variables.
-    4. `ggpie3D`: Create 3D pie plot with single group variable. 
-    5. `ggrosepie`: Create rose pie plot with single or two group variables.
+    `ggpie` aims to create pie (2D and 3D), donut and rose pie plots with the `ggplot2` plotting system
+    which implements the grammar of graphics. It contains five main functions:
+      1. `ggpie`: Create 2D pie plot with single group variable.
+      2. `ggdonut`: Create 2D donut plot with single group variable.
+      3. `ggnestedpie`: Create 2D nested pie plot with two group variables.
+      4. `ggpie3D`: Create 3D pie plot with single group variable.
+      5. `ggrosepie`: Create rose pie plot with single or two group variables.
 
 - name: ggstar
   thumbnail: images/ggstar.png
   url: https://github.com/xiangpin/ggstar
   ghuser: xiangpin
   ghrepo: ggstar
-  tags: visualization, different shape points
+  tags: [visualization, shapes]
   ghauthor: xiangpin
   short: >
     Multiple Geometric Shape Point Layer for 'ggplot2'
@@ -1664,7 +1655,7 @@ widgets:
   url: https://github.com/mdhall272/ggarchery
   ghuser: mdhall272
   ghrepo: ggarchery
-  tags: visualization, arrows
+  tags: [visualization, arrows]
   ghauthor: mdhall272
   short: >
     Flexible segment geoms with arrows for 'ggplot2'
@@ -1676,7 +1667,7 @@ widgets:
   url: https://github.com/dieghernan/tidyterra
   ghuser: dieghernan
   ghrepo: tidyterra
-  tags: visualization, raster, spatial
+  tags: [visualization, raster, spatial]
   ghauthor: dieghernan
   short: >
     'ggplot2' geoms for  'terra' rasters and vectors
@@ -1689,15 +1680,15 @@ widgets:
   url: https://maraab23.github.io/ggseqplot
   ghuser: maraab23
   ghrepo: ggseqplot
-  tags: visualization,sequence analysis
+  tags: [visualization, sequence analysis]
   ghauthor: maraab23
   short: >
     'ggseqplot' renders sequence plots using ggplot2.
   description: >
-    'ggseqplot' provides a set of functions that reproduce some of the sequence plots from 
-    'TraMineR::seqplot' and 'TraMineRextras' using 'ggplot2'. These plots are produced on 
-    the basis of a sequence object defined with 'TraMineR::seqdef'. The package automates 
-    the reshaping and plotting of sequence data. Resulting plots are of class ggplot, i.e. 
+    'ggseqplot' provides a set of functions that reproduce some of the sequence plots from
+    'TraMineR::seqplot' and 'TraMineRextras' using 'ggplot2'. These plots are produced on
+    the basis of a sequence object defined with 'TraMineR::seqdef'. The package automates
+    the reshaping and plotting of sequence data. Resulting plots are of class ggplot, i.e.
     components can be added and tweaked using '+' and regular ggplot2 functions.
 
 - name: ggsurvfit
@@ -1705,7 +1696,7 @@ widgets:
   url: https://www.danieldsjoberg.com/ggsurvfit/
   ghuser: pharmaverse
   ghrepo: ggsurvfit
-  tags: visualization,survival,statistics
+  tags: [visualization, survival, statistics]
   ghauthor: ddsjoberg
   short: >
     Flexible Time-to-Event Figures
@@ -1716,14 +1707,14 @@ widgets:
     proper 'ggplot2' geoms or stat methods, allowing the functions from
     this package to be combined with any function or customization from
     'ggplot2' and other 'ggplot2' extension packages.
-    
+
 
 - name: ggsector
   thumbnail: images/ggsector.png
   url: https://github.com/yanpd01/ggsector
   ghuser: yanpd01
   ghrepo: ggsector
-  tags: visualization, geoms, sector, fan
+  tags: [visualization, geoms, sector, fan]
   ghauthor: yanpd01
   short: >
     Create sector plots using `ggplot2`.
@@ -1739,7 +1730,7 @@ widgets:
   url: https://github.com/mivalek/ggterrorbar
   ghuser: mivalek
   ghrepo: ggterrorbar
-  tags: visualization, geoms
+  tags: [visualization, geoms]
   ghauthor: mivalek
   short: >
     Create T-errorbars like in THAT paper
@@ -1753,7 +1744,7 @@ widgets:
   url: https://mikmart.github.io/ggragged/
   ghuser: mikmart
   ghrepo: ggragged
-  tags: facets
+  tags: [facets]
   ghauthor: mikmart
   short: >
     Facets for panel layouts with ragged edges
@@ -1766,7 +1757,7 @@ widgets:
   url: https://cidm-ph.github.io/ggmapinset/
   ghuser: cidm-ph
   ghrepo: ggmapinset
-  tags: visualization,spatial
+  tags: [visualization, spatial]
   ghauthor: arcresu
   short: >
     Add zoomed inset panels to your ggplot maps
@@ -1780,14 +1771,14 @@ widgets:
   url: https://github.com/hughjonesd/ggmagnify
   ghuser: hughjonesd
   ghrepo: ggmagnify
-  tags: visualization,geoms,inset,zoom,magnification
+  tags: [visualization, geoms, inset, zoom, magnification]
   ghauthor: hughjonesd
   short: >
-    Create a magnified inset of part of a ggplot object. 
+    Create a magnified inset of part of a ggplot object.
   description: >
-    ggmagnify creates a magnified inset of part of a ggplot object. Borders can be drawn around the target 
-    area and the inset, along with projection lines from one to the other. The inset can have a drop shadow. 
-    The magnified area can be a rectangle, an ellipse or an arbitrary shape. Maps, faceting and non-standard 
+    ggmagnify creates a magnified inset of part of a ggplot object. Borders can be drawn around the target
+    area and the inset, along with projection lines from one to the other. The inset can have a drop shadow.
+    The magnified area can be a rectangle, an ellipse or an arbitrary shape. Maps, faceting and non-standard
     scales are supported.
 
 - name: ggblend
@@ -1795,7 +1786,7 @@ widgets:
   url: https://mjskay.github.io/ggblend/
   ghuser: mjskay
   ghrepo: ggblend
-  tags: visualization,blending,affine transformation,layer algebra,compositing
+  tags: [visualization, blending, affine transformation, layer algebra, compositing]
   ghauthor: mjskay
   short: >
     Algebra of operations for blending, copying, adjusting, transforming, and
@@ -1809,23 +1800,23 @@ widgets:
     blend modes, like multiply and darken). Blend mode support is particularly
     useful for creating plots with overlapping groups where the layer drawing
     order does not change the output.
-    
+
 - name: ggflowchart
   thumbnail: images/nrennie-ggflowchart.png
-  url: https://nrennie.github.io/ggflowchart/
+  url: https://nrennie.rbind.io/ggflowchart/
   ghuser: nrennie
   ghrepo: ggflowchart
-  tags: visualization,flowchart,network,diagram
+  tags: [visualization, flowchart, network, diagram]
   ghauthor: nrennie
   short: >
     Create flowcharts using `ggplot2`.
   description: >
-    Flowcharts can be a useful way to visualise complex processes. This package 
-    uses the layered grammar of graphics of 'ggplot2' to create simple flowcharts. 
-    It supports changing the outline and fill colour of nodes based on node 
-    attributes, custom node labels, ability to add arrow labels, and tree-based 
-    or user-specified layouts. It is compatible with 'ggplot2' 
-    functions, and those from existing 'ggplot2' extension packages, 
+    Flowcharts can be a useful way to visualise complex processes. This package
+    uses the layered grammar of graphics of 'ggplot2' to create simple flowcharts.
+    It supports changing the outline and fill colour of nodes based on node
+    attributes, custom node labels, ability to add arrow labels, and tree-based
+    or user-specified layouts. It is compatible with 'ggplot2'
+    functions, and those from existing 'ggplot2' extension packages,
     allowing extensive customisation.
 
 - name: ggrain
@@ -1833,20 +1824,20 @@ widgets:
   url: https://github.com/njudd/ggrain
   ghuser: njudd
   ghrepo: ggrain
-  tags: visualization, general
+  tags: [visualization, general]
   ghauthor: njudd
   short: >
     Raincloud geom for 'ggplot2'
   description: >
     Raincloud plots are a visualization tool which puts the raw data next to a box plot and a violin plot.
-    This allows you to immediately visualize the full distribution of your data! 
+    This allows you to immediately visualize the full distribution of your data!
     Our package offers the function ‘geom_rain()’ to make rainclouds, it can make multiple groups and connect observations over time.
 - name: ggoutlierscatterplot
   thumbnail: images/ggoutlierscatterplot.png
   url: https://github.com/lukastay/ggoutlierscatterplot
   ghuser: lukastay
   ghrepo: ggoutlierscatterplot
-  tags: visualization,outlier,outliers,scatterplot,algorithms,algorithm,regression
+  tags: [visualization, outliers, scatterplot, algorithms, regression]
   ghauthor: lukastay
   short: >
     Visualize multidimensional outlier detection algorithms
@@ -1859,7 +1850,7 @@ widgets:
   url: https://github.com/lukastay/ggautothemes/tree/master
   ghuser: lukastay
   ghrepo: ggautothemes
-  tags: visualization,theme,themeing,color,fill,hue,ggthemes
+  tags: [visualization, themes, color, fill, hue]
   ghauthor: lukastay
   short: >
     Quickly see how different themes will look on your ggplot visual.
@@ -1870,15 +1861,15 @@ widgets:
 
 - name: AMR
   thumbnail: images/amr.png
-  url: https://msberends.github.io/AMR/
+  url: https://amr-for-r.org/
   ghuser: msberends
   ghrepo: AMR
-  tags: visualization,epidemiology,color,fill
+  tags: [visualization, epidemiology, color, fill]
   ghauthor: msberends
   short: >
     Plotting AMR results for SIR categories, MIC values, and disk diffusion diameters
   description: >
-    Specialized for visualizing antimicrobial resistance data, it offers intuitive, it offers intuitive, customizable plots
+    Specialized for visualizing antimicrobial resistance data, it offers intuitive, customizable plots
     for SIR categorizations, MIC distributions, and disk diffusion data, simplifying complex microbiological analyses.
 
 - name: ichimoku
@@ -1886,7 +1877,7 @@ widgets:
   url: https://shikokuchuo.net/ichimoku/
   ghuser: shikokuchuo
   ghrepo: ichimoku
-  tags: visualization,time-series,finance,trading,candlestick
+  tags: [visualization, time series, finance, trading, candlestick]
   ghauthor: shikokuchuo
   short: >
     Visualization and Tools for Ichimoku Kinko Hyo Strategies
@@ -1896,20 +1887,20 @@ widgets:
     on candlestick charting, originating from Japan and now in widespread use in
     technical analysis worldwide. Translating as ‘one-glance equilibrium chart’, it
     allows the price action and market structure of financial securities to be
-    determined ‘at-a-glance’. 
- 
+    determined ‘at-a-glance’.
+
 - name: eheat
   thumbnail: images/eheat.png
   url: https://github.com/Yunuuuu/eheat
   ghuser: Yunuuuu
   ghrepo: eheat
-  tags: visualization,heatmap
+  tags: [visualization, heatmap]
   ghauthor: Yunuuuu
   short: >
     Extended ComplexHeatmap with ggplot2
   description: >
-    This package serves as a bridge between the ggplot2 and ComplexHeatmap packages. 
-    Essentially, all ggplot2 geometries and operations can be utilized in ComplexHeatmap through the eheat package, 
+    This package serves as a bridge between the ggplot2 and ComplexHeatmap packages.
+    Essentially, all ggplot2 geometries and operations can be utilized in ComplexHeatmap through the eheat package,
     with the exception of facet operations (and you shouldn’t do it in eheat package). Fortunately, ComplexHeatmap
     is capable of handling these operations independently, rendering them unnecessary.
 
@@ -1918,12 +1909,12 @@ widgets:
   url: https://larmarange.github.io/ggstats/
   ghuser: larmarange
   ghrepo: ggstats
-  tags: visualization,p-values,forest plot,geoms,positions,statistics,Likert
+  tags: [visualization, p-values, forest plot, geoms, positions, statistics, likert]
   ghauthor: larmarange
   short: >
     Forest plots of model coefficients, Likert plots and custom proportions
   description: >
-    This package provides new statistics, new geometries and new positions for 'ggplot2' 
+    This package provides new statistics, new geometries and new positions for 'ggplot2'
     and a suite of functions to facilitate the creation of statistical plots such as
     forest plots of model coefficients, bar plots for Likert-type items, custom
     proportions or survey data.
@@ -1933,7 +1924,7 @@ widgets:
   url: https://cgoo4.github.io/ggfoundry/
   ghuser: cgoo4
   ghrepo: ggfoundry
-  tags: visualization,geoms,color,fill,shapes
+  tags: [visualization, geoms, color, fill, shapes]
   ghauthor: cgoo4
   short: >
     Shape Foundry & Geom for 'ggplot2'.
@@ -1945,12 +1936,12 @@ widgets:
   url: https://yunuuuu.github.io/ggalign/
   ghuser: Yunuuuu
   ghrepo: ggalign
-  tags: visualization,composition,heatmap
+  tags: [visualization, composition, heatmap]
   ghauthor: Yunuuuu
   short: >
     A 'ggplot2' Extension for Consistent Axis Alignment
   description: >
-    A 'ggplot2' extension offers various tools the creation of complex,
+    A 'ggplot2' extension that offers various tools for the creation of complex,
     multi-plot visualizations. Built on the familiar grammar of graphics, it
     provides intuitive tools to align and organize plots, making it ideal for
     complex visualizations. It excels in multi-omics research—such as genomics
@@ -1961,10 +1952,10 @@ widgets:
 
 - name: ggreveal
   thumbnail: images/ggreveal.png
-  url: https://weverthon.com/ggreveal/
+  url: https://www.weverthon.com/ggreveal/
   ghuser: weverthonmachado
   ghrepo: ggreveal
-  tags: visualization,presentation,slides
+  tags: [visualization, presentation, slides]
   ghauthor: weverthonmachado
   short: >
     Reveal a 'ggplot' Incrementally
@@ -1979,7 +1970,7 @@ widgets:
   url: https://hafen.github.io/geofacet/
   ghuser: hafen
   ghrepo: geofacet
-  tags: visualization,facet,facets,geo,geography,composition
+  tags: [visualization, facets, geography, composition]
   ghauthor: hafen
   short: >
     Easy faceting according to geographic position
@@ -1991,31 +1982,31 @@ widgets:
   url: https://tidyplots.org
   ghuser: jbengler
   ghrepo: tidyplots
-  tags: visualization,general,theme,color,statistics
+  tags: [visualization, general, themes, color, statistics]
   ghauthor: jbengler
   short: >
     Tidy plots for scientific papers
   description: >
-    The goal of tidyplots is to streamline the creation of publication-ready plots for scientific papers. It allows to gradually add, remove and adjust plot components using a consistent and intuitive syntax.
+    The goal of tidyplots is to streamline the creation of publication-ready plots for scientific papers. It allows you to gradually add, remove and adjust plot components using a consistent and intuitive syntax.
 
 - name: rphylopic
   thumbnail: images/rphylopic.png
   url: https://rphylopic.palaeoverse.org/
   ghuser: palaeoverse
   ghrepo: rphylopic
-  tags: visualization,silhouettes,images,biology
+  tags: [visualization, silhouettes, images, biology]
   ghauthor: willgearty
   short: >
     Get and use silhouettes of organisms from PhyloPic
   description: >
-    Work with the PhyloPic Web Service (<http://api-docs.phylopic.org/v2/>) to fetch silhouette images of organisms. Includes functions for adding silhouettes to both base R plots and ggplot2 plots.
+    Work with the PhyloPic Web Service (<https://api-docs.phylopic.org/v2/index.html>) to fetch silhouette images of organisms. Includes functions for adding silhouettes to both base R plots and ggplot2 plots.
 
 - name: deeptime
   thumbnail: images/deeptime.png
   url: https://williamgearty.com/deeptime
   ghuser: willgearty
   ghrepo: deeptime
-  tags: visualization,earth sciences,phylogenetics,pattern,color,time-series
+  tags: [visualization, earth sciences, phylogenetics, pattern, color, time series]
   ghauthor: willgearty
   short: >
     Plotting tools for anyone working in deep time
@@ -2027,14 +2018,14 @@ widgets:
   url: https://github.com/heike/ggpcp
   ghuser: heike
   ghrepo: ggpcp
-  tags: visualization,parallel coordinate plot,multivariate, categorical
+  tags: [visualization, parallel coordinates, multivariate, categorical]
   ghauthor: heike
   short: >
     Generalized Parallel Coordinate Plots in ggplot2
   description: >
     Parallel coordinate plots (PCP) are good for visualizing observations across multiple
     dimensions by placing variables side-by-side and connecting values from the same observation
-    with a line segment. Generalized Parallel Coordinate Plots can also seamlessly deal with 
+    with a line segment. Generalized Parallel Coordinate Plots can also seamlessly deal with
     a mix of categorical and numeric variables in a single plot.
 
 - name: ggvolcano
@@ -2042,13 +2033,13 @@ widgets:
   url: https://cran.r-project.org/web/packages/ggvolcano/index.html
   ghuser: YaoxiangLi
   ghrepo: ggvolcano
-  tags: visualization,volcano_plot,differential_expression
-  ghauthor: Yaoxiang Li
+  tags: [visualization, volcano plot, differential expression]
+  ghauthor: YaoxiangLi
   short: >
     Provides tools for creating publication-ready volcano plots.
   description: >
-    `ggvolcano` offers Provides publication-ready volcano plots for visualizing differential expression results, 
-    commonly used in RNA-seq and similar analyses. This tool helps create high-quality visual representations 
+    `ggvolcano` provides publication-ready volcano plots for visualizing differential expression results,
+    commonly used in RNA-seq and similar analyses. This tool helps create high-quality visual representations
     of data using the 'ggplot2' framework Wickham (2016) <doi:10.1007/978-3-319-24277-4>.
 
 - name: ggfootball
@@ -2056,21 +2047,21 @@ widgets:
   url: https://aymennasri.github.io/ggfootball/
   ghuser: aymennasri
   ghrepo: ggfootball
-  tags: general,football,interactive,visualization
+  tags: [general, football, interactive, visualization]
   ghauthor: aymennasri
   short: >
-    'Plotting Football matches Expected Goals (xG) Stats with 'Understat' Data'.
+    Plotting football match Expected Goals (xG) stats with 'Understat' data.
   description: >
-    Scrapes footbal match shots data from 'Understat' <https://understat.com/> and visualizes it using interactive plots:
-    - A detailed shot map displaying the location, type, and xG value of shots taken by both teams.
-    - An xG timeline chart showing the cumulative xG for each team over time, annotated with the details of scored goals.
+    Scrapes football match shots data from 'Understat' <https://understat.com/> and visualizes it using interactive plots:
+      - A detailed shot map displaying the location, type, and xG value of shots taken by both teams.
+      - An xG timeline chart showing the cumulative xG for each team over time, annotated with the details of scored goals.
 
 - name: ggfields
   thumbnail: images/pepijn-devries-ggfields.png
   url: https://pepijn-devries.github.io/ggfields/
   ghuser: pepijn-devries
   ghrepo: ggfields
-  tags: visualization,vector,velocity,angle,spatial,fields
+  tags: [visualization, vector, velocity, angle, spatial, fields]
   ghauthor: pepijn-devries
   short: >
     Plot arrows or arrow fields, with accompanying scales and guides.
@@ -2085,7 +2076,7 @@ widgets:
   url: https://pepijn-devries.github.io/ggsankeyfier/
   ghuser: pepijn-devries
   ghrepo: ggsankeyfier
-  tags: visualization,Sankey,alluvial,diagram,flow,network
+  tags: [visualization, sankey, alluvial, diagram, flows, network]
   ghauthor: pepijn-devries
   short: >
     visualise your data as Sankey or Alluvial diagrams
@@ -2093,7 +2084,7 @@ widgets:
     A Sankey diagram is essentially a stacked bar plot, where the bands connect bars
     across stages (on the x-axis), to show how quantities flow between them.
     The package allows the user to add Sankey diagram layers to a ggplot. It also
-    provides stat_* and position_* functions that allows users to add all sorts of
+    provides stat_* and position_* functions that allow users to add all sorts of
     other layers, such as text and labels. The data model used by the package allows
     you to visualise flows that skip stages or even feedback loops.
 
@@ -2102,13 +2093,13 @@ widgets:
   url: https://mrcaseb.github.io/ggpath/
   ghuser: mrcaseb
   ghrepo: ggpath
-  tags: general,geoms,images,theme,elements
+  tags: [general, geoms, images, themes, elements]
   ghauthor: mrcaseb
   short: >
     Robust Image Rendering Support for 'ggplot2'.
   description: >
-    ggpath is a ‘ggplot2’ extension that enables robust image grobs in panels and 
-    theme elements. This means it helps plotting images (from local paths, from 
+    ggpath is a ‘ggplot2’ extension that enables robust image grobs in panels and
+    theme elements. This means it helps plotting images (from local paths, from
     urls or from raw image data) in nearly every part of a ggplot.
 
 - name: gglinedensity
@@ -2116,7 +2107,7 @@ widgets:
   url: https://hrryt.github.io/gglinedensity/
   ghuser: hrryt
   ghrepo: gglinedensity
-  tags: visualization,general,heatmap,time-series,density-estimation
+  tags: [visualization, general, heatmap, time series, density estimation]
   ghauthor: hrryt
   short: >
     Make heatmaps of line density using the DenseLines algorithm
@@ -2131,7 +2122,7 @@ widgets:
   url: https://ggsurveillance.biostats.dev/
   ghuser: biostats-dev
   ghrepo: ggsurveillance
-  tags: visualization,general,scales,time-series,diverging bar charts,population pyramids,epicurves,epigantt
+  tags: [visualization, general, scales, time series, diverging bar charts, population pyramids, epicurves, epigantt]
   ghauthor: ndevln
   short: >
     Visualisations for Outbreak Investigation and Infectious Disease Surveillance
@@ -2139,24 +2130,24 @@ widgets:
     Create epicurves, epigantt or diverging bar charts in 'ggplot2'. Prepare
     data for visualisation or other reporting for infectious disease
     surveillance and outbreak investigation (time series data). Includes tidy functions to solve
-    date based transformations for common reporting tasks, like 
-    (A) seasonal date alignment for respiratory disease surveillance, 
+    date based transformations for common reporting tasks, like
+    (A) seasonal date alignment for respiratory disease surveillance,
     (B) date-based case binning based on specified time intervals like
     isoweek, epiweek, month and more, (C) automated detection and marking
     of the new year based on the date/datetime axis of the 'ggplot2', (D)
     labelling of the last value of a time-series.
-    
+
 - name: gguapo
   thumbnail: images/gguapo-example.png
   url: https://eliansoutu.github.io/gguapo/
   ghuser: eliansoutu
   ghrepo: gguapo
-  tags: themes,art,styles,general,visualization
+  tags: [themes, art, styles, general, visualization]
   ghauthor: eliansoutu
   short: >
     Charts with unique styles inspired by renowned artists
   description: >
-    gguapo allows you to create basic charts (columns, lines, points and maps) quickly and with high visual impact, by applying 
+    gguapo allows you to create basic charts (columns, lines, points and maps) quickly and with high visual impact, by applying
     (a) unique styles inspired by great artists from history and their works
     (b) package owned styles with customizable parameters
 
@@ -2165,36 +2156,36 @@ widgets:
   url: https://ejade42.github.io/ggDNAvis/
   ghuser: ejade42
   ghrepo: ggDNAvis
-  tags: DNA,RNA,genetics,biology,visualization,visualisation,customisable,customizable,medicine,methylation,sequence,FASTQ
+  tags: [DNA, RNA, genetics, biology, visualization, customizable, medicine, methylation, sequence, FASTQ]
   ghauthor: ejade42
   short: >
     'ggplot2'-Based Tools for Visualising DNA Sequences and Modifications
   description: >
-    Uses 'ggplot2' to visualise either: 
-    (a) a single DNA/RNA sequence split across multiple lines, 
-    (b) multiple DNA/RNA sequences, each occupying a whole line, or 
+    Uses 'ggplot2' to visualise either:
+    (a) a single DNA/RNA sequence split across multiple lines,
+    (b) multiple DNA/RNA sequences, each occupying a whole line, or
     (c) base modifications such as DNA methylation called by modified bases models in Dorado or Guppy.
-    
+
 - name: ggdibbler
   thumbnail: images/harriet-mason-ggdibbler.png
   url: https://harriet-mason.github.io/ggdibbler/
   ghuser: harriet-mason
   ghrepo: ggdibbler
-  tags: uncertainty, visualization, general, statistics
+  tags: [uncertainty, visualization, general, statistics]
   ghauthor: harriet-mason
   short: >
-    Uncertainty visualisation for signal supression
+    Uncertainty visualisation for signal suppression
   description: >
-    For information to be passed into `ggplot2`, or any visualisation software, 
-    it needs to be expressed as deterministic data. This restriction can prevent 
-    us from visualising inputs that are too uncertain to be expressed as single 
-    data values. This can include things like estimates, model predictions, 
-    bounded values or observations with large measurement error. The`ggdibbler` 
-    extension allows you top pass random variables to `ggplot2`. Any geom, 
+    For information to be passed into `ggplot2`, or any visualisation software,
+    it needs to be expressed as deterministic data. This restriction can prevent
+    us from visualising inputs that are too uncertain to be expressed as single
+    data values. This can include things like estimates, model predictions,
+    bounded values or observations with large measurement error. The `ggdibbler`
+    extension allows you to pass random variables to `ggplot2`. Any geom,
     any aesthetic (except groups and facets), they all accept random variables
-    when accessed through `ggdibbler`. You simply replace a vector of data with 
-    a vector of random variables created using distributional and visualise 
-    these inputs using syntax that is nearly identical to your original ggplot2 
+    when accessed through `ggdibbler`. You simply replace a vector of data with
+    a vector of random variables created using distributional and visualise
+    these inputs using syntax that is nearly identical to your original ggplot2
     code.
 
 - name: ggprop.test
@@ -2202,14 +2193,14 @@ widgets:
   url: https://github.com/EvaMaeRey/ggprop.test
   ghuser: EvaMaeRey
   ghrepo: ggprop.test
-  tags: ggplot2 syntax, longform graphical poems
+  tags: [ggplot2 syntax, longform graphical poems]
   ghauthor: EvaMaeRey
   short: >
     A ggplot2 extension package to teach/learn the logic of the prop test.
   description: >
-   ggprop.test has functionality to allow you to walk through the logic of the prop test step-by-step: 1. Draw bar chart (stacks) for each category (false and true case). 
-   2. Draw theoretical limits for proportion (0 to 1). 3. Calculate proportion and place it in the logical limits (i.e. the balancing point for stacks).  
-   4. Place null within the logical limits  5. Draw distribution for NULL and standard deviations within the distribution.  6. determine the z-score (where does observed prop fit into NULL distributions) 
+   ggprop.test has functionality to allow you to walk through the logic of the prop test step-by-step: 1. Draw bar chart (stacks) for each category (false and true case).
+   2. Draw theoretical limits for proportion (0 to 1). 3. Calculate proportion and place it in the logical limits (i.e. the balancing point for stacks).
+   4. Place null within the logical limits.  5. Draw distribution for NULL and standard deviations within the distribution.  6. Determine the z-score (where does observed prop fit into NULL distributions)
    (i.e. how many standard deviations fit between .5 and .67)
 
 - name: ggsky
@@ -2217,7 +2208,7 @@ widgets:
   url: https://uskovgs.github.io/ggsky
   ghuser: uskovgs
   ghrepo: ggsky
-  tags: visualization,astronomy,coordinates,projection,axis
+  tags: [visualization, astronomy, coordinates, projection, axis]
   ghauthor: uskovgs
   short: >
     Draw all-sky maps in Galactic or equatorial coordinates with a Hammer-Aitoff projection
@@ -2230,10 +2221,10 @@ widgets:
   url: https://jurjoroa.github.io/ggpop
   ghuser: jurjoroa
   ghrepo: ggpop
-  tags: visualization,population,icons,fontawesome,isotype
+  tags: [visualization, population, icons, fontawesome, isotype]
   ghauthor: jurjoroa
   short: >
-    Create icon-based representative population and geomcharts with Font Awesome icons
+    Create icon-based representative population and geom charts with Font Awesome icons
   description: >
     ggpop extends ggplot2 with `geom_pop()` for representative population (isotype)
     charts where each icon stands for a fixed number of individuals, and
@@ -2241,13 +2232,13 @@ widgets:
     a drop-in replacement for `geom_point()`. It includes `scale_legend_icon()` for
     icon-based legends, `theme_pop()` for polished chart defaults, and `fa_icons()`
     to search and preview the full Font Awesome library.
-    
+
 - name: ggpointless
   thumbnail: images/ggpointless.png
   url: https://flrd.github.io/ggpointless/
   ghuser: flrd
   ghrepo: ggpointless
-  tags: visualisation, general
+  tags: [visualization, general]
   ghauthor: flrd
   short: >
     A Collection of Geometries, and Stats for 'ggplot2'
@@ -2255,20 +2246,20 @@ widgets:
     A collection of layers for 'ggplot2'. Provides geoms built on
     linear and radial gradients, giving areas, bars, paths,
     rectangles, and ridgelines a fading or glowing visual effect.
-    Also includes mathematically driven layers — catenary curves, 
+    Also includes mathematically driven layers — catenary curves,
     Chaikin's corner-cutting smoothing, and Fourier-series
     reconstruction — plus Lexis diagrams, isotype bar charts and
     more.
 
 - name: ggincerta
   thumbnail: images/ggincerta.png
-  url: 	https://github.com/maggiexma/ggincerta
+  url: https://github.com/maggiexma/ggincerta
   ghuser: maggiexma
   ghrepo: ggincerta
-  tags: uncertainty,spatial,sf,maps,visualization
+  tags: [uncertainty, spatial, sf, maps, visualization]
   ghauthor: maggiexma
   short: >
-    Visualise uncertainty in spatial areal data through bivariate colour palettes, pixelation and glyphs 
+    Visualise uncertainty in spatial areal data through bivariate colour palettes, pixelation and glyphs
   description: >
     ggincerta extends ggplot2 with tools for visualising uncertainty in spatial areal data.
     It provides custom geoms, scales, guides, and palettes for uncertainty-aware thematic maps,
@@ -2280,7 +2271,7 @@ widgets:
   url: https://github.com/ehrlinger/ggRandomForests
   ghuser: ehrlinger
   ghrepo: ggRandomForests
-  tags: visualization,random forests,randomForestSRC,survival,regression,classification
+  tags: [visualization, random forests, randomForestSRC, survival, regression, classification]
   ghauthor: ehrlinger
   short: >
     Visually exploring random forests from the randomForestSRC package with ggplot2.
@@ -2297,23 +2288,22 @@ widgets:
   url: https://matthewkling.github.io/ggcube/
   ghuser: matthewkling
   ghrepo: ggcube
-  tags: visualization,general,3D
+  tags: [visualization, general, 3D]
   ghauthor: matthewkling
   short: >
     Create 3D ggplots by combining a 3D coordinate specification with 3D layer functions.
   description: >
-    ggcube lets you make 3D figures with ggplot2. Specify a `z` aesthetic, choose a 
-    3D-specific stat/geom function for points, surfaces, prisms, or lines, and add 
+    ggcube lets you make 3D figures with ggplot2. Specify a `z` aesthetic, choose a
+    3D-specific stat/geom function for points, surfaces, prisms, or lines, and add
     `coord_3d()` to your plot to control the 3D perspective projection.
 
 - name: ggtaichi
   thumbnail: images/PursuitOfDataScience-ggtaichi.png
-  url: https://github.com/PursuitOfDataScience/ggtaichi
+  url: https://pursuitofdatascience.github.io/ggtaichi/
   ghuser: PursuitOfDataScience
   ghrepo: ggtaichi
-  tags: visualization,geoms
+  tags: [visualization, geoms]
   ghauthor: PursuitOfDataScience
-  examples: https://pursuitofdatascience.github.io/ggtaichi/articles/ggtaichi.html
   short: >
     Compare two data sources on a single grid of taichi (yin-yang) diagrams.
   description: >
@@ -2326,12 +2316,12 @@ widgets:
   url: https://github.com/nrennie/ggchord2
   ghuser: nrennie
   ghrepo: ggchord2
-  tags: visualization,chords,arcs,flows,general,categorical
+  tags: [visualization, chords, arcs, flows, general, categorical]
   ghauthor: nrennie
   short: >
     Create chord diagrams with 'ggplot2'.
   description: >
-    A 'ggplot2' extension that provides functions for drawing chord diagrams for visualising flows between categories. 
+    A 'ggplot2' extension that provides functions for drawing chord diagrams for visualising flows between categories.
     The package extends 'ggplot2' by adding geoms and stats for drawing chord sectors, arcs, and labels.
 
 
@@ -2340,7 +2330,7 @@ widgets:
   url: https://github.com/wkumler/ggtintshade
   ghuser: wkumler
   ghrepo: ggtintshade
-  tags: visualization,color,tint,shade,value,saturation,lightness,aesthetic
+  tags: [visualization, color, tint, shade, value, saturation, lightness, aesthetic]
   ghauthor: wkumler
   short: >
     Tinting and Shading Aesthetics for 'ggplot2'.
@@ -2356,7 +2346,7 @@ widgets:
   url: https://glycoverse.github.io/glydraw/
   ghuser: glycoverse
   ghrepo: glydraw
-  tags: glycan,SNFG,biology,scales
+  tags: [glycan, SNFG, biology, scales]
   ghauthor: fubin1999
   short: >
     Draw customizable SNFG glycan cartoons in ggplot2 plots from structures or text notations.
@@ -2365,10 +2355,10 @@ widgets:
 
 - name: ggmultiglyph
   thumbnail: images/ggmultiglyph.png
-  url: https://github.com/nrennie/ggmultiglyph
+  url: https://aravind-j.github.io/ggmultiglyph/
   ghuser: aravind-j
   ghrepo: ggmultiglyph
-  tags: visualization,multivariate,glyphs,geoms
+  tags: [visualization, multivariate, glyphs, geoms]
   ghauthor: aravind-j
   short: >
     Multivariate Data Visualization using Glyphs.
@@ -2380,7 +2370,7 @@ widgets:
   url: https://www.thinkermahmud.com/clockplot/index.html
   ghuser: mahmudstat
   ghrepo: clockplot
-  tags: visualization, temporal, time-series, clock, circular, ggplot2
+  tags: [visualization, temporal, time series, clock, circular]
   ghauthor: mahmudstat
   short: >
     A novel visualization technique for plotting timestamped events on a 24-hour circular clock face.
@@ -2392,7 +2382,7 @@ widgets:
   url: https://gavinklorfine.com/ggfourfold/
   ghuser: gklorfine
   ghrepo: ggfourfold
-  tags: visualization,categorical,statistics,geoms,themes
+  tags: [visualization, categorical, statistics, geoms, themes]
   ghauthor: gklorfine
   short: >
     Fourfold displays for visualizing odds ratios in contingency tables.
@@ -2407,7 +2397,7 @@ widgets:
   url: https://friendly.github.io/ggmosaic2/
   ghuser: friendly
   ghrepo: ggmosaic2
-  tags: visualization,categorical,mosaic,statistics,geoms,themes
+  tags: [visualization, categorical, mosaic, statistics, geoms, themes]
   ghauthor: friendly
   short: >
     Mosaic plots for frequency tables, extending 'ggmosaic'.
@@ -2423,7 +2413,7 @@ widgets:
   url: https://github.com/joellattmann/gganimslide
   ghuser: joellattmann
   ghrepo: gganimslide
-  tags: visualization,animation,presentation,powerpoint,beamer
+  tags: [visualization, animation, presentation, powerpoint, beamer]
   ghauthor: joellattmann
   short: >
     Reveal ggplot2 layers step by step on click in PowerPoint and LaTeX beamer slides.
