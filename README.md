@@ -18,7 +18,7 @@ If you are a ggplot2 extension developer, you can add your extension by doing th
 - `url`: URL to the desired landing page for the extension (homepage, vignette, or GitHub page as fallback)
 - `ghuser`: the GitHub user/org where the repository resides (required)
 - `ghrepo`: the GitHub repository name where the extension resides (required)
-- `tags`: YAML list of tags that describe the extension (e.g., `[visualization, geoms]`)
+- `tags`: YAML list of tags that describe the extension (e.g., `[geoms, themes]`)
 - `ghauthor`: the GitHub handle for the primary author of the extension
 - `short`: a short (preferably one-sentence) description displayed on the gallery card
 - `description`: a longer-form description displayed in the extension detail modal

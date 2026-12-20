@@ -17,7 +17,7 @@ widgets:
   url: https://github.com/rcorty/ggQQunif
   ghuser: rcorty
   ghrepo: ggQQunif
-  tags: [visualization, quantiles, p-values, statistics, big data]
+  tags: [quantiles, p-values, statistics, big data]
   ghauthor: rcorty
   short: >
     Make QQ plots for big data expected to be uniformly distributed, e.g. p-values.
@@ -31,7 +31,7 @@ widgets:
   url: https://github.com/const-ae/ggupset
   ghuser: const-ae
   ghrepo: ggupset
-  tags: [visualization, upset, combination matrix]
+  tags: [upset, combination matrix]
   ghauthor: const-ae
   short: >
     Combination Matrix Axis for 'ggplot2' to Create 'UpSet' Plots
@@ -48,7 +48,7 @@ widgets:
   url: https://github.com/Zanidean/xmrr
   ghuser: Zanidean
   ghrepo: xmrr
-  tags: [XmR, visualization, control charts, QC, XBar]
+  tags: [XmR, control charts, QC, XBar]
   ghauthor: Zanidean
   short: >
     Generate XMR Control Chart Data from Time-Series Data.
@@ -60,7 +60,7 @@ widgets:
   url: https://github.com/AckerDWM/gg3D
   ghuser: AckerDWM
   ghrepo: gg3D
-  tags: [3D, visualization]
+  tags: [3D]
   ghauthor: AckerDWM
   short: >
     3D perspective plots for ggplot2
@@ -72,7 +72,7 @@ widgets:
   url: https://github.com/kenithgrey/ggQC
   ghuser: kenithgrey
   ghrepo: ggQC
-  tags: [QC, XmR, XbarR, six sigma, visualization]
+  tags: [QC, XmR, XbarR, six sigma]
   ghauthor: kenithgrey
   short: >
     Use ggQC to plot single, faceted and multi-layered quality control charts.
@@ -84,7 +84,7 @@ widgets:
   url: https://mjskay.github.io/ggdist
   ghuser: mjskay
   ghrepo: ggdist
-  tags: [visualization, uncertainty, confidence, probability]
+  tags: [uncertainty, confidence, probability]
   ghauthor: mjskay
   short: >
     'ggdist' provides stats and geoms for visualizing distributions and uncertainty.
@@ -103,7 +103,7 @@ widgets:
   url: https://github.com/yonicd/ggedit
   ghuser: yonicd
   ghrepo: ggedit
-  tags: [visualization, interactive, shiny, general, themes]
+  tags: [interactive, shiny, general, themes]
   ghauthor: yonicd
   short: >
     ggedit is aimed to interactively edit ggplot layers, scales and themes aesthetics
@@ -115,7 +115,7 @@ widgets:
   url: https://emilhvitfeldt.github.io/ggpage/
   ghuser: emilhvitfeldt
   ghrepo: ggpage
-  tags: [visualization, text]
+  tags: [text]
   ghauthor: emilhvitfeldt
   short: >
     Creates Page Layout Visualizations.
@@ -130,7 +130,7 @@ widgets:
   url: https://cran.r-project.org/web/packages/ggpca/index.html
   ghuser: YaoxiangLi
   ghrepo: ggpca
-  tags: [visualization, dimensionality reduction, PCA, t-SNE, UMAP]
+  tags: [dimensionality reduction, PCA, t-SNE, UMAP]
   ghauthor: YaoxiangLi
   short: >
     Provides tools for creating publication-ready PCA, t-SNE, and UMAP plots.
@@ -146,7 +146,7 @@ widgets:
   url: https://github.com/YuLab-SMU/ggbreak
   ghuser: YuLab-SMU
   ghrepo: ggbreak
-  tags: [visualization, geoms]
+  tags: [geoms]
   ghauthor: YuLab-SMU
   short: >
     Set Axis Break for 'ggplot2'
@@ -158,7 +158,7 @@ widgets:
   url: https://cran.r-project.org/package=ggimg
   ghuser: cran
   ghrepo: ggimg
-  tags: [visualization, geoms]
+  tags: [geoms]
   ghauthor: taylor-arnold
   short: >
     Graphics Layers for Plotting Image Data with ggplot2.
@@ -175,7 +175,7 @@ widgets:
   url: https://github.com/jespermaag/gganatogram
   ghuser: jespermaag
   ghrepo: gganatogram
-  tags: [anatograms, tissue, visualization, anatomy, expression, pharmacology]
+  tags: [anatograms, tissue, anatomy, expression, pharmacology]
   ghauthor: jespermaag
   short: >
     gganatogram makes it possible to visualise tissues for different organisms
@@ -191,7 +191,7 @@ widgets:
   url: https://github.com/thomasp85/ggforce
   ghuser: thomasp85
   ghrepo: ggforce
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: thomasp85
   short: >
     ggforce is aimed at providing missing functionality to ggplot2 through the extension system introduced with ggplot2 v2.0.0.
@@ -202,7 +202,7 @@ widgets:
   url: https://github.com/hrbrmstr/ggalt
   ghuser: hrbrmstr
   ghrepo: ggalt
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: hrbrmstr
   short: >
     A compendium of ‘geoms’, ‘coords’ and ‘stats’ for ‘ggplot2’.
@@ -214,7 +214,7 @@ widgets:
   url: https://github.com/davidgohel/ggiraph
   ghuser: davidgohel
   ghrepo: ggiraph
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: davidgohel
   short: >
     htmlwidget to make 'ggplot' graphics interactive.
@@ -225,7 +225,7 @@ widgets:
   url: https://cran.r-project.org/web/packages/ggmuller/index.html
   ghuser: robjohnnoble
   ghrepo: ggmuller
-  tags: [visualization, evolution, dynamics]
+  tags: [evolution, dynamics]
   ghauthor: robjohnnoble
   short: >
     Creates Muller plots for visualizing evolutionary dynamics.
@@ -238,7 +238,7 @@ widgets:
   url: https://github.com/lionel-/ggstance
   ghuser: lionel-
   ghrepo: ggstance
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: lionel-
   short: >
     ggstance implements horizontal versions of common ggplot2 geoms.
@@ -249,7 +249,7 @@ widgets:
   url: https://github.com/slowkow/ggrepel
   ghuser: slowkow
   ghrepo: ggrepel
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: slowkow
   short: >
     Repel overlapping text labels away from each other.
@@ -260,7 +260,7 @@ widgets:
   url: https://github.com/thomasp85/ggraph
   ghuser: thomasp85
   ghrepo: ggraph
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: thomasp85
   short: >
     ggraph is tailored at plotting graph-like data structures (graphs, networks, trees, hierarchies...).
@@ -271,7 +271,7 @@ widgets:
   url: https://docs.r4photobiology.info/gginnards
   ghuser: aphalo
   ghrepo: gginnards
-  tags: [visualization, general, layer manipulation, debug]
+  tags: [general, layer manipulation, debug]
   ghauthor: aphalo
   short: >
     Find, delete, insert and move plot layers. Delete unused variables from
@@ -288,7 +288,7 @@ widgets:
   url: https://docs.r4photobiology.info/ggpp
   ghuser: aphalo
   ghrepo: ggpp
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: aphalo
   short: >
     Plot annotations, data labels, plot insets, filter labels by local
@@ -307,7 +307,7 @@ widgets:
   url: https://docs.r4photobiology.info/ggpmisc
   ghuser: aphalo
   ghrepo: ggpmisc
-  tags: [visualization, statistics, general]
+  tags: [statistics, general]
   ghauthor: aphalo
   short: >
     Model equation, line, residuals (lm, quantile, MA, rlm, etc.), P, F, AIC,
@@ -326,7 +326,7 @@ widgets:
   url: https://github.com/sctyner/geomnet
   ghuser: sctyner
   ghrepo: geomnet
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: sctyner
   short: >
     geomnet implements network visualizations in ggplot2 via geom_net.
@@ -348,7 +348,7 @@ widgets:
   url: https://github.com/sinhrks/ggfortify
   ghuser: sinhrks
   ghrepo: ggfortify
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: terrytangyuan
   short: >
     Unified ggplot2 plotting interface for many popular statistical package results.
@@ -363,7 +363,7 @@ widgets:
   url: https://github.com/terrytangyuan/autoplotly
   ghuser: terrytangyuan
   ghrepo: autoplotly
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: terrytangyuan
   short: >
     Automatic generation of interactive visualizations for popular statistical results.
@@ -378,7 +378,7 @@ widgets:
   url: https://gganimate.com
   ghuser: thomasp85
   ghrepo: gganimate
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: thomasp85
   short: >
     A Grammar of Animated Graphics.
@@ -394,7 +394,7 @@ widgets:
   url: https://ggfx.data-imaginist.com/
   ghuser: thomasp85
   ghrepo: ggfx
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: thomasp85
   short: >
     Pixel Filters for 'ggplot2' and 'grid'
@@ -409,7 +409,7 @@ widgets:
   url: https://github.com/sachsmc/plotROC
   ghuser: sachsmc
   ghrepo: plotROC
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: sachsmc
   short: >
     plotROC provides functions to generate an interactive ROC curve plot
@@ -421,7 +421,7 @@ widgets:
   url: https://github.com/davidsjoberg/ggbump
   ghuser: davidsjoberg
   ghrepo: ggbump
-  tags: [visualization, general, geoms]
+  tags: [general, geoms]
   ghauthor: davidsjoberg
   short: >
     Bump Chart and Sigmoid Curves.
@@ -434,7 +434,7 @@ widgets:
   url: https://github.com/jrnold/ggthemes
   ghuser: jrnold
   ghrepo: ggthemes
-  tags: [visualization, general, themes]
+  tags: [general, themes]
   ghauthor: jrnold
   short: >
     Some extra geoms, scales, and themes for ggplot.
@@ -445,7 +445,7 @@ widgets:
   url: https://docs.r4photobiology.info/ggspectra
   ghuser: aphalo
   ghrepo: ggspectra
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: aphalo
   short: >
     Plot light-related spectra, peaks, valleys, half maximum, labels with
@@ -465,7 +465,7 @@ widgets:
   url: https://github.com/IndrajeetPatil/ggstatsplot
   ghuser: IndrajeetPatil
   ghrepo: ggstatsplot
-  tags: [visualization, statistics]
+  tags: [statistics]
   ghauthor: IndrajeetPatil
   short: >
     'ggstatsplot' provides a collection of functions to enhance 'ggplot2'
@@ -486,7 +486,7 @@ widgets:
   url: https://github.com/briatte/ggnetwork
   ghuser: briatte
   ghrepo: ggnetwork
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: briatte
   short: >
     The ggnetwork package provides a way to build network plots with ggplot2.
@@ -497,7 +497,7 @@ widgets:
   url: https://github.com/ricardo-bion/ggtech
   ghuser: ricardo-bion
   ghrepo: ggtech
-  tags: [visualization, general, themes]
+  tags: [general, themes]
   ghauthor: ricardo-bion
   short: >
     ggplot2 tech themes, scales, and geoms.
@@ -508,7 +508,7 @@ widgets:
   url: https://github.com/ricardo-bion/ggradar
   ghuser: ricardo-bion
   ghrepo: ggradar
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: ricardo-bion
   short: >
     ggradar allows you to build radar charts with ggplot2.
@@ -519,7 +519,7 @@ widgets:
   url: https://github.com/brandmaier/ggx
   ghuser: brandmaier
   ghrepo: ggx
-  tags: [visualization, nlp]
+  tags: [nlp]
   ghauthor: brandmaier
   short: >
     A Natural Language Interface to 'ggplot2'.
@@ -538,7 +538,7 @@ widgets:
   url: https://github.com/AtherEnergy/ggTimeSeries
   ghuser: AtherEnergy
   ghrepo: ggTimeSeries
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: AtherEnergy
   short: >
     This R package offers novel time series visualisations.
@@ -549,7 +549,7 @@ widgets:
   url: https://www.bioconductor.org/packages/ggtree
   ghuser: YuLab-SMU
   ghrepo: ggtree
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: GuangchuangYu
   short: >
     ggtree is designed for visualizing phylogenetic trees and different types of associated annotation data.
@@ -560,7 +560,7 @@ widgets:
   url: https://github.com/ellisp/ggseas
   ghuser: ellisp
   ghrepo: ggseas
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: ellisp
   short: >
     Seasonal adjustment on the fly extension for ggplot2.
@@ -571,7 +571,7 @@ widgets:
   url: https://nanx.me/ggsci/
   ghuser: nanxstats
   ghrepo: ggsci
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: nanxstats
   short: >
     A collection of ‘ggplot2’ color palettes inspired by scientific journals
@@ -584,7 +584,7 @@ widgets:
   url: https://github.com/haleyjeppson/ggmosaic
   ghuser: haleyjeppson
   ghrepo: ggmosaic
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: haleyjeppson
   short: >
     ggmosaic implements mosaic plots in ‘ggplot2’ via geom_mosaic.
@@ -595,7 +595,7 @@ widgets:
   url: https://rpkgs.datanovia.com/survminer/
   ghuser: kassambara
   ghrepo: survminer
-  tags: [visualization, survival]
+  tags: [survival]
   ghauthor: kassambara
   short: >
     Drawing Survival Curves using 'ggplot2'
@@ -610,7 +610,7 @@ widgets:
   url: https://jonocarroll.github.io/ggeasy/
   ghuser: jonocarroll
   ghrepo: ggeasy
-  tags: [visualization, teaching]
+  tags: [teaching]
   ghauthor: jonocarroll
   short: >
     Easy Access to 'ggplot2' Commands
@@ -623,7 +623,7 @@ widgets:
   url: https://github.com/jtlandis/ggside
   ghuser: jtlandis
   ghrepo: ggside
-  tags: [visualization, correlation]
+  tags: [correlation]
   ghauthor: jtlandis
   short: >
     Side Grammar Graphics
@@ -640,7 +640,7 @@ widgets:
   url: https://rpkgs.datanovia.com/ggcorrplot/
   ghuser: kassambara
   ghrepo: ggcorrplot
-  tags: [visualization, correlation]
+  tags: [correlation]
   ghauthor: kassambara
   short: >
     Visualization of a correlation matrix using 'ggplot2'
@@ -655,7 +655,7 @@ widgets:
   url: https://rpkgs.datanovia.com/ggpubr/
   ghuser: kassambara
   ghrepo: ggpubr
-  tags: [visualization, statistics]
+  tags: [statistics]
   ghauthor: kassambara
   short: >
     ‘ggplot2’ Based Publication Ready Plots
@@ -672,7 +672,7 @@ widgets:
   url: https://github.com/Mikata-Project/ggthemr
   ghuser: Mikata-Project
   ghrepo: ggthemr
-  tags: [visualization, general, themes]
+  tags: [general, themes]
   ghauthor: cttobin
   short: >
    Themes for ggplot
@@ -684,7 +684,7 @@ widgets:
   url: https://ggobi.github.io/ggally/
   ghuser: ggobi
   ghrepo: ggally
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: ggobi
   short: >
      ggally extends 'ggplot2' by adding several functions to reduce the complexity of combining geometric objects with transformed data.
@@ -696,7 +696,7 @@ widgets:
   url: https://github.com/omarwagih/ggseqlogo
   ghuser: omarwagih
   ghrepo: ggseqlogo
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: omarwagih
   short: >
      Publication-ready sequence logos using ggplot2.
@@ -708,7 +708,7 @@ widgets:
   url: https://github.com/Selbosh/ggChernoff
   ghuser: Selbosh
   ghrepo: ggChernoff
-  tags: [visualization]
+  tags: []
   ghauthor: Selbosh
   short: >
      Visualise multivariate data using human faces
@@ -721,7 +721,7 @@ widgets:
   url: https://cran.r-project.org/web/packages/ggridges/vignettes/introduction.html
   ghuser: wilkelab
   ghrepo: ggridges
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: clauswilke
   short: >
     Ridgeline plot geoms for 'ggplot2'
@@ -733,7 +733,7 @@ widgets:
   url: https://github.com/stefanedwards/lemon
   ghuser: stefanedwards
   ghrepo: lemon
-  tags: [visualization, brackets, axis]
+  tags: [brackets, axis]
   ghauthor: stefanedwards
   short: >
     Repositioning legends and adding brackets to axes to 'ggplot2'.
@@ -745,7 +745,7 @@ widgets:
   url: https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html
   ghuser: wilkelab
   ghrepo: cowplot
-  tags: [visualization, general, themes]
+  tags: [general, themes]
   ghauthor: clauswilke
   short: >
     Streamlined plot theme and plot annotations for 'ggplot2'
@@ -769,7 +769,7 @@ widgets:
   url: https://github.com/corybrunson/ggalluvial
   ghuser: corybrunson
   ghrepo: ggalluvial
-  tags: [visualization, categorical, time series]
+  tags: [categorical, time series]
   ghauthor: corybrunson
   short: >
     A 'ggplot2' extension for alluvial diagrams.
@@ -781,7 +781,7 @@ widgets:
   url: https://github.com/thomasp85/patchwork#patchwork
   ghuser: thomasp85
   ghrepo: patchwork
-  tags: [visualization, composition]
+  tags: [composition]
   ghauthor: thomasp85
   short: >
     Easy composition of ggplot plots using arithmetic operators
@@ -793,7 +793,7 @@ widgets:
   url: https://github.com/mitchelloharawild/ggquiver
   ghuser: mitchelloharawild
   ghrepo: ggquiver
-  tags: [visualization, quiver, velocity, vector]
+  tags: [quiver, velocity, vector]
   ghauthor: mitchelloharawild
   short: >
     Quiver/velocity plots for 'ggplot2'.
@@ -806,7 +806,7 @@ widgets:
   url: https://github.com/const-ae/ggsignif
   ghuser: const-ae
   ghrepo: ggsignif
-  tags: [visualization, multiple comparisons]
+  tags: [multiple comparisons]
   ghauthor: const-ae and IndrajeetPatil
   short: >
     Significance Brackets for 'ggplot2'.
@@ -826,7 +826,7 @@ widgets:
   url: https://r-causal.github.io/ggdag/
   ghuser: r-causal
   ghrepo: ggdag
-  tags: [visualization, dags, inference]
+  tags: [dags, inference]
   ghauthor: malcolmbarrett
   short: >
     Causal directed acyclic graphs (DAGs) in `ggplot2`
@@ -838,7 +838,7 @@ widgets:
   url: https://www.mosaic-web.org/ggformula/
   ghuser: ProjectMOSAIC
   ghrepo: ggformula
-  tags: [visualization, general, interface]
+  tags: [general, interface]
   ghauthor: rpruim
   short: >
     `ggplot2` via formulas and pipes
@@ -850,7 +850,7 @@ widgets:
   url: https://github.com/eclarke/ggbeeswarm
   ghuser: eclarke
   ghrepo: ggbeeswarm
-  tags: [visualization, beeswarm, categorical]
+  tags: [beeswarm, categorical]
   ghauthor: Erik Clarke and Scott Sherrill-Mix
   short: >
     Create beeswarm plots, which avoid overlapping datapoints.
@@ -862,7 +862,7 @@ widgets:
   url: https://github.com/eliocamp/ggperiodic
   ghuser: eliocamp
   ghrepo: ggperiodic
-  tags: [visualization, periodic]
+  tags: [periodic]
   ghauthor: eliocamp
   short: >
     Automagically augment periodic data in `ggplot2`
@@ -874,7 +874,7 @@ widgets:
   url: https://github.com/erocoar/ggpol
   ghuser: erocoar
   ghrepo: ggpol
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: erocoar
   short: >
     ggpol adds parliament diagrams and several other geoms to ggplot2.
@@ -885,7 +885,7 @@ widgets:
   url: https://github.com/mikabr/ggpirate
   ghuser: mikabr
   ghrepo: ggpirate
-  tags: [visualization]
+  tags: []
   ghauthor: mikabr
   short: >
     Pirate plots for `ggplot2`
@@ -897,7 +897,7 @@ widgets:
   url: https://github.com/dreamRs/esquisse
   ghuser: dreamRs
   ghrepo: esquisse
-  tags: [visualization, interface]
+  tags: [interface]
   ghauthor: dreamRs
   short: >
     Explore and Visualize Your Data Interactively with `ggplot2`
@@ -923,7 +923,7 @@ widgets:
   url: https://github.com/nsgrantham/ggdark
   ghuser: nsgrantham
   ghrepo: ggdark
-  tags: [visualization, general, themes]
+  tags: [general, themes]
   ghauthor: nsgrantham
   short: >
     Dark Mode for `ggplot2` Themes
@@ -935,7 +935,7 @@ widgets:
   url: https://github.com/earowang/sugrrants
   ghuser: earowang
   ghrepo: sugrrants
-  tags: [visualization, calendar, time series]
+  tags: [calendar, time series]
   ghauthor: earowang
   short: >
     Supporting Graphs for Analysing Temporal Data with `ggplot2`.
@@ -949,7 +949,7 @@ widgets:
   url: https://github.com/Ryo-N7/tvthemes
   ghuser: Ryo-N7
   ghrepo: tvthemes
-  tags: [visualization, general, palettes, themes]
+  tags: [general, palettes, themes]
   ghauthor: Ryo-N7
   short: >
     `ggplot2` Themes & Palettes from popular TV shows!
@@ -963,7 +963,7 @@ widgets:
   url: https://wilkox.org/ggfittext
   ghuser: wilkox
   ghrepo: ggfittext
-  tags: [visualization, general, text]
+  tags: [general, text]
   ghauthor: wilkox
   short: >
     `ggplot2` geoms to fit text in a box
@@ -976,7 +976,7 @@ widgets:
   url: https://github.com/martin-borkovec/ggparty
   ghuser: martin-borkovec
   ghrepo: ggparty
-  tags: [visualization, tree, partykit]
+  tags: [tree, partykit]
   ghauthor: martin-borkovec
   short: >
     `ggplot2` visualizations for the `partykit` package
@@ -990,7 +990,7 @@ widgets:
   url: https://wilkox.org/gggenes
   ghuser: wilkox
   ghrepo: gggenes
-  tags: [visualization, general, genetics]
+  tags: [general, genetics]
   ghauthor: wilkox
   short: >
     `ggplot2` geoms to draw gene arrow maps
@@ -1003,7 +1003,7 @@ widgets:
   url: https://thackl.github.io/gggenomes
   ghuser: thackl
   ghrepo: gggenomes
-  tags: [visualization, genetics, genomics]
+  tags: [genetics, genomics]
   ghauthor: thackl
   short: >
     a grammar of graphics for comparative genomics
@@ -1015,7 +1015,7 @@ widgets:
   url: https://wilkox.org/treemapify
   ghuser: wilkox
   ghrepo: treemapify
-  tags: [visualization, general, treemap]
+  tags: [general, treemap]
   ghauthor: wilkox
   short: >
     Draw treemaps in `ggplot2`
@@ -1028,7 +1028,7 @@ widgets:
   url: https://github.com/yeukyul/lindia
   ghuser: yeukyul
   ghrepo: lindia
-  tags: [visualization, general, diagnostics, regression]
+  tags: [general, diagnostics, regression]
   ghauthor: yeukyul
   short: >
     Create diagnostics plots for linear regression
@@ -1042,7 +1042,7 @@ widgets:
   url: https://github.com/erocoar/gghalves
   ghuser: erocoar
   ghrepo: gghalves
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: erocoar
   short: >
     gghalves adds half-geoms to `ggplot2`.
@@ -1054,7 +1054,7 @@ widgets:
   url: https://github.com/VPetukhov/ggrastr
   ghuser: VPetukhov
   ghrepo: ggrastr
-  tags: [visualization, raster]
+  tags: [raster]
   ghauthor: VPetukhov
   short: >
     Rasterize only specific layers of your plot
@@ -1068,7 +1068,7 @@ widgets:
   url: https://github.com/LKremer/ggpointdensity
   ghuser: LKremer
   ghrepo: ggpointdensity
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: LKremer
   short: >
     Introduces `geom_pointdensity()`: A cross between a scatter plot and a 2D density plot.
@@ -1085,7 +1085,7 @@ widgets:
   url: https://github.com/oldlipe/ggsom
   ghuser: oldlipe
   ghrepo: ggsom
-  tags: [visualization, SOM, multi-dimensional, parallel coordinates]
+  tags: [SOM, multi-dimensional, parallel coordinates]
   ghauthor: oldlipe
   short: >
     The aim of this package is to offer more variability of graphics based on the self-organizing maps.
@@ -1099,7 +1099,7 @@ widgets:
   url: https://github.com/eliocamp/ggnewscale
   ghuser: eliocamp
   ghrepo: ggnewscale
-  tags: [visualization, general, scales]
+  tags: [general, scales]
   ghauthor: eliocamp
   short: >
     Use multiple fill and colour scales in 'ggplot2'.
@@ -1111,7 +1111,7 @@ widgets:
   url: https://teunbrand.github.io/ggh4x/
   ghuser: teunbrand
   ghrepo: ggh4x
-  tags: [visualization, general, scales, facets]
+  tags: [general, scales, facets]
   ghauthor: teunbrand
   short: >
     Options for tailored facets, multiple colourscales and miscellaneous
@@ -1124,7 +1124,7 @@ widgets:
   url: https://teunbrand.github.io/ggarrow/
   ghuser: teunbrand
   ghrepo: ggarrow
-  tags: [visualization, arrows, lines]
+  tags: [arrows, lines]
   ghauthor: teunbrand
   short: >
     Arrow geoms and arrow theme element with customisation options
@@ -1138,7 +1138,7 @@ widgets:
   url: https://github.com/teunbrand/legendry
   ghuser: teunbrand
   ghrepo: legendry
-  tags: [visualization, guide, legend, axis]
+  tags: [guide, legend, axis]
   ghauthor: teunbrand
   short: >
     Extended legends and axes
@@ -1152,7 +1152,7 @@ widgets:
   url: https://thomas-neitmann.github.io/ggcharts/index.html
   ghuser: thomas-neitmann
   ghrepo: ggcharts
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: thomas-neitmann
   short: >
     Shorten the distance from data visualization idea to actual plot
@@ -1167,7 +1167,7 @@ widgets:
   url: https://github.com/epiben/humapr
   ghuser: epiben
   ghrepo: humapr
-  tags: [visualization, general, tabulation, choropleth]
+  tags: [general, tabulation, choropleth]
   ghauthor: epiben
   short: >
     Visualise topographic human data with choropleths
@@ -1184,7 +1184,7 @@ widgets:
   url: https://github.com/marcmenem/ggshadow
   ghuser: marcmenem
   ghrepo: ggshadow
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: marcmenem
   short: >
     Draw a shadow below lines to make busy plots more aesthetically pleasing
@@ -1199,7 +1199,7 @@ widgets:
   url: https://ggsegverse.github.io/ggseg/
   ghuser: ggsegverse
   ghrepo: ggseg
-  tags: [visualization, brain imaging]
+  tags: [brain imaging]
   ghauthor: drmowinckels
   short: >
     Draw polygons of brain atlas segmentations
@@ -1214,7 +1214,7 @@ widgets:
   url: https://github.com/thomas-neitmann/mdthemes
   ghuser: thomas-neitmann
   ghrepo: mdthemes
-  tags: [visualization, themes]
+  tags: [themes]
   ghauthor: thomas-neitmann
   short: >
     'ggplot2' themes that render text as markdown/HTML
@@ -1227,7 +1227,7 @@ widgets:
   url: https://lepennec.github.io/ggwordcloud/
   ghuser: lepennec
   ghrepo: ggwordcloud
-  tags: [visualization, text]
+  tags: [text]
   ghauthor: lepennec
   short: >
     A word cloud text geom for 'ggplot2'.
@@ -1245,7 +1245,7 @@ widgets:
   url: https://jhrcook.github.io/ggasym/index.html
   ghuser: jhrcook
   ghrepo: ggasym
-  tags: [visualization, multi-dimensional, matrix, scales]
+  tags: [multi-dimensional, matrix, scales]
   ghauthor: jhrcook
   short: >
     Asymmetric matrix plotting with multiple scales.
@@ -1258,7 +1258,7 @@ widgets:
   url: https://github.com/jjchern/gglorenz
   ghuser: jjchern
   ghrepo: gglorenz
-  tags: [visualization, general, statistics]
+  tags: [general, statistics]
   ghauthor: jjchern
   short: >
     Plotting Lorenz curves with the blessing of ggplot2.
@@ -1283,7 +1283,7 @@ widgets:
   url: https://github.com/trevorld/ggpattern
   ghuser: trevorld
   ghrepo: ggpattern
-  tags: [visualization, pattern]
+  tags: [pattern]
   ghauthor: coolbutuseless
   short: Pattern fills for ggplot2 geoms.
   description: >
@@ -1307,7 +1307,7 @@ widgets:
   url: https://r-coder.com/calendar-plot-r/
   ghuser: R-CoderDotCom
   ghrepo: calendR
-  tags: [visualization, calendar, time series]
+  tags: [calendar, time series]
   ghauthor: R-CoderDotCom
   short: >
     Ready to Print Monthly and Yearly Calendars
@@ -1320,7 +1320,7 @@ widgets:
   url: https://davidchall.github.io/ggip/
   ghuser: davidchall
   ghrepo: ggip
-  tags: [visualization, cyber, space-filling curves]
+  tags: [cyber, space-filling curves]
   ghauthor: davidchall
   short: >
     Data visualization of IP addresses and networks
@@ -1334,7 +1334,7 @@ widgets:
   url: https://graysonwhite.com/gglm/
   ghuser: graysonwhite
   ghrepo: gglm
-  tags: [visualization, modeling, diagnostics]
+  tags: [modeling, diagnostics]
   ghauthor: graysonwhite
   short: >
     Grammar of Graphics for linear model diagnostic plots.
@@ -1365,7 +1365,7 @@ widgets:
   url: https://github.com/krassowski/complex-upset
   ghuser: krassowski
   ghrepo: complex-upset
-  tags: [visualization, venn diagram, set, intersections, upset]
+  tags: [venn diagram, set, intersections, upset]
   ghauthor: krassowski
   short: >
     Visualize set intersections and add `ggplot2` annotations
@@ -1380,7 +1380,7 @@ widgets:
   url: https://teunbrand.github.io/ggchromatic/
   ghuser: teunbrand
   ghrepo: ggchromatic
-  tags: [visualization, scales]
+  tags: [scales]
   ghauthor: teunbrand
   short: >
     Colourspace Scales for 'ggplot2'
@@ -1395,7 +1395,7 @@ widgets:
   url: https://github.com/XiaoLuo-boy/ggheatmap
   ghuser: XiaoLuo-boy
   ghrepo: ggheatmap
-  tags: [visualization, heatmap]
+  tags: [heatmap]
   ghauthor: XiaoLuo-boy
   short: >
     ggplot2 version of heatmap
@@ -1416,7 +1416,7 @@ widgets:
   url: https://github.com/easystats/see
   ghuser: easystats
   ghrepo: see
-  tags: [visualization, statistics]
+  tags: [statistics]
   ghauthor: easystats
   short: Visualisation Toolbox for 'easystats' and Extra Geoms, Themes and Color Palettes for 'ggplot2'
   description: >
@@ -1430,7 +1430,7 @@ widgets:
   url: https://tdhock.github.io/directlabels
   ghuser: tdhock
   ghrepo: directlabels
-  tags: [visualization, direct labels, positioning, general, plot labelling]
+  tags: [direct labels, positioning, general, plot labelling]
   ghauthor: tdhock
   short: Framework for adding direct labels to lattice or ggplot2 plots.
   description: >
@@ -1446,7 +1446,7 @@ widgets:
   url: https://github.com/rivasiker/ggHoriPlot
   ghuser: rivasiker
   ghrepo: ggHoriPlot
-  tags: [visualization, general, horizon plot, time series]
+  tags: [general, horizon plot, time series]
   ghauthor: rivasiker
   short: >
     Horizon Plots for `ggplot2`
@@ -1461,7 +1461,7 @@ widgets:
   url: https://rnabioco.github.io/ggtrace/
   ghuser: rnabioco
   ghrepo: ggtrace
-  tags: [visualization]
+  tags: []
   ghauthor: sheridar
   short: >
     Outline groups of data points using ggplot2
@@ -1475,7 +1475,7 @@ widgets:
   url: https://github.com/kiangkiangkiang/ggESDA
   ghuser: kiangkiangkiang
   ghrepo: ggESDA
-  tags: [visualization, symbolic data, interval-valued data]
+  tags: [symbolic data, interval-valued data]
   ghauthor: kiangkiangkiang
   short: >
     Exploratory Symbolic Data Analysis with 'ggplot2'.
@@ -1490,7 +1490,7 @@ widgets:
   url: https://allancameron.github.io/geomtextpath/
   ghuser: AllanCameron
   ghrepo: geomtextpath
-  tags: [typography, plot labelling, visualization]
+  tags: [typography, plot labelling]
   ghauthor: AllanCameron
   short: >
     Create curved text and directly label lines in `ggplot`
@@ -1507,7 +1507,7 @@ widgets:
   url: https://jamesotto852.github.io/ggdensity
   ghuser: jamesotto852
   ghrepo: ggdensity
-  tags: [visualization, density estimation]
+  tags: [density estimation]
   ghauthor: jamesotto852
   short: >
     Interpretable bivariate density visualization with highest density regions
@@ -1526,7 +1526,7 @@ widgets:
   url: https://dzhang32.github.io/ggtranscript/
   ghuser: dzhang32
   ghrepo: ggtranscript
-  tags: [visualization, genetics, genomics, transcripts, annotation]
+  tags: [genetics, genomics, transcripts, annotation]
   ghauthor: dzhang32
   short: >
     Visualizing transcript structure and annotation using `ggplot2`
@@ -1558,7 +1558,7 @@ widgets:
   url: https://trevorldavis.com/R/oblicubes
   ghuser: trevorld
   ghrepo: oblicubes
-  tags: [visualization, geoms]
+  tags: [geoms]
   ghauthor: trevorld
   short: >
     3D Rendering Using Obliquely Projected Cubes and Cuboids
@@ -1570,7 +1570,7 @@ widgets:
   url: https://github.com/PursuitOfDataScience/ggDoubleHeat
   ghuser: PursuitOfDataScience
   ghrepo: ggDoubleHeat
-  tags: [visualization, geoms]
+  tags: [geoms]
   ghauthor: PursuitOfDataScience
   short: >
     A heatmap-like visualization tool
@@ -1599,7 +1599,7 @@ widgets:
   url: https://nsgrantham.github.io/ggbraid
   ghuser: nsgrantham
   ghrepo: ggbraid
-  tags: [visualization, general, geoms]
+  tags: [general, geoms]
   ghauthor: nsgrantham
   short: >
     Braid ribbons in `ggplot2`.
@@ -1613,7 +1613,7 @@ widgets:
   url: https://davidhodge931.github.io/ggblanket/articles/ggblanket.html
   ghuser: davidhodge931
   ghrepo: ggblanket
-  tags: [visualization]
+  tags: []
   ghauthor: davidhodge931
   short: >
     Simplify ggplot2 visualisation
@@ -1624,7 +1624,7 @@ widgets:
   url: https://github.com/showteeth/ggpie
   ghuser: showteeth
   ghrepo: ggpie
-  tags: [visualization, general, pie, donut, rose pie]
+  tags: [general, pie, donut, rose pie]
   ghauthor: showteeth
   short: >
     Create pie and donut plot using `ggplot2`.
@@ -1642,7 +1642,7 @@ widgets:
   url: https://github.com/xiangpin/ggstar
   ghuser: xiangpin
   ghrepo: ggstar
-  tags: [visualization, shapes]
+  tags: [shapes]
   ghauthor: xiangpin
   short: >
     Multiple Geometric Shape Point Layer for 'ggplot2'
@@ -1655,7 +1655,7 @@ widgets:
   url: https://github.com/mdhall272/ggarchery
   ghuser: mdhall272
   ghrepo: ggarchery
-  tags: [visualization, arrows]
+  tags: [arrows]
   ghauthor: mdhall272
   short: >
     Flexible segment geoms with arrows for 'ggplot2'
@@ -1667,7 +1667,7 @@ widgets:
   url: https://github.com/dieghernan/tidyterra
   ghuser: dieghernan
   ghrepo: tidyterra
-  tags: [visualization, raster, spatial]
+  tags: [raster, spatial]
   ghauthor: dieghernan
   short: >
     'ggplot2' geoms for  'terra' rasters and vectors
@@ -1680,7 +1680,7 @@ widgets:
   url: https://maraab23.github.io/ggseqplot
   ghuser: maraab23
   ghrepo: ggseqplot
-  tags: [visualization, sequence analysis]
+  tags: [sequence analysis]
   ghauthor: maraab23
   short: >
     'ggseqplot' renders sequence plots using ggplot2.
@@ -1696,7 +1696,7 @@ widgets:
   url: https://www.danieldsjoberg.com/ggsurvfit/
   ghuser: pharmaverse
   ghrepo: ggsurvfit
-  tags: [visualization, survival, statistics]
+  tags: [survival, statistics]
   ghauthor: ddsjoberg
   short: >
     Flexible Time-to-Event Figures
@@ -1714,7 +1714,7 @@ widgets:
   url: https://github.com/yanpd01/ggsector
   ghuser: yanpd01
   ghrepo: ggsector
-  tags: [visualization, geoms, sector, fan]
+  tags: [geoms, sector, fan]
   ghauthor: yanpd01
   short: >
     Create sector plots using `ggplot2`.
@@ -1730,7 +1730,7 @@ widgets:
   url: https://github.com/mivalek/ggterrorbar
   ghuser: mivalek
   ghrepo: ggterrorbar
-  tags: [visualization, geoms]
+  tags: [geoms]
   ghauthor: mivalek
   short: >
     Create T-errorbars like in THAT paper
@@ -1757,7 +1757,7 @@ widgets:
   url: https://cidm-ph.github.io/ggmapinset/
   ghuser: cidm-ph
   ghrepo: ggmapinset
-  tags: [visualization, spatial]
+  tags: [spatial]
   ghauthor: arcresu
   short: >
     Add zoomed inset panels to your ggplot maps
@@ -1771,7 +1771,7 @@ widgets:
   url: https://github.com/hughjonesd/ggmagnify
   ghuser: hughjonesd
   ghrepo: ggmagnify
-  tags: [visualization, geoms, inset, zoom, magnification]
+  tags: [geoms, inset, zoom, magnification]
   ghauthor: hughjonesd
   short: >
     Create a magnified inset of part of a ggplot object.
@@ -1786,7 +1786,7 @@ widgets:
   url: https://mjskay.github.io/ggblend/
   ghuser: mjskay
   ghrepo: ggblend
-  tags: [visualization, blending, affine transformation, layer algebra, compositing]
+  tags: [blending, affine transformation, layer algebra, compositing]
   ghauthor: mjskay
   short: >
     Algebra of operations for blending, copying, adjusting, transforming, and
@@ -1806,7 +1806,7 @@ widgets:
   url: https://nrennie.rbind.io/ggflowchart/
   ghuser: nrennie
   ghrepo: ggflowchart
-  tags: [visualization, flowchart, network, diagram]
+  tags: [flowchart, network, diagram]
   ghauthor: nrennie
   short: >
     Create flowcharts using `ggplot2`.
@@ -1824,7 +1824,7 @@ widgets:
   url: https://github.com/njudd/ggrain
   ghuser: njudd
   ghrepo: ggrain
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: njudd
   short: >
     Raincloud geom for 'ggplot2'
@@ -1837,7 +1837,7 @@ widgets:
   url: https://github.com/lukastay/ggoutlierscatterplot
   ghuser: lukastay
   ghrepo: ggoutlierscatterplot
-  tags: [visualization, outliers, scatterplot, algorithms, regression]
+  tags: [outliers, scatterplot, algorithms, regression]
   ghauthor: lukastay
   short: >
     Visualize multidimensional outlier detection algorithms
@@ -1850,7 +1850,7 @@ widgets:
   url: https://github.com/lukastay/ggautothemes/tree/master
   ghuser: lukastay
   ghrepo: ggautothemes
-  tags: [visualization, themes, color, fill, hue]
+  tags: [themes, color, fill, hue]
   ghauthor: lukastay
   short: >
     Quickly see how different themes will look on your ggplot visual.
@@ -1864,7 +1864,7 @@ widgets:
   url: https://amr-for-r.org/
   ghuser: msberends
   ghrepo: AMR
-  tags: [visualization, epidemiology, color, fill]
+  tags: [epidemiology, color, fill]
   ghauthor: msberends
   short: >
     Plotting AMR results for SIR categories, MIC values, and disk diffusion diameters
@@ -1877,7 +1877,7 @@ widgets:
   url: https://shikokuchuo.net/ichimoku/
   ghuser: shikokuchuo
   ghrepo: ichimoku
-  tags: [visualization, time series, finance, trading, candlestick]
+  tags: [time series, finance, trading, candlestick]
   ghauthor: shikokuchuo
   short: >
     Visualization and Tools for Ichimoku Kinko Hyo Strategies
@@ -1894,7 +1894,7 @@ widgets:
   url: https://github.com/Yunuuuu/eheat
   ghuser: Yunuuuu
   ghrepo: eheat
-  tags: [visualization, heatmap]
+  tags: [heatmap]
   ghauthor: Yunuuuu
   short: >
     Extended ComplexHeatmap with ggplot2
@@ -1909,7 +1909,7 @@ widgets:
   url: https://larmarange.github.io/ggstats/
   ghuser: larmarange
   ghrepo: ggstats
-  tags: [visualization, p-values, forest plot, geoms, positions, statistics, likert]
+  tags: [p-values, forest plot, geoms, positions, statistics, likert]
   ghauthor: larmarange
   short: >
     Forest plots of model coefficients, Likert plots and custom proportions
@@ -1924,7 +1924,7 @@ widgets:
   url: https://cgoo4.github.io/ggfoundry/
   ghuser: cgoo4
   ghrepo: ggfoundry
-  tags: [visualization, geoms, color, fill, shapes]
+  tags: [geoms, color, fill, shapes]
   ghauthor: cgoo4
   short: >
     Shape Foundry & Geom for 'ggplot2'.
@@ -1936,7 +1936,7 @@ widgets:
   url: https://yunuuuu.github.io/ggalign/
   ghuser: Yunuuuu
   ghrepo: ggalign
-  tags: [visualization, composition, heatmap]
+  tags: [composition, heatmap]
   ghauthor: Yunuuuu
   short: >
     A 'ggplot2' Extension for Consistent Axis Alignment
@@ -1955,7 +1955,7 @@ widgets:
   url: https://www.weverthon.com/ggreveal/
   ghuser: weverthonmachado
   ghrepo: ggreveal
-  tags: [visualization, presentation, slides]
+  tags: [presentation, slides]
   ghauthor: weverthonmachado
   short: >
     Reveal a 'ggplot' Incrementally
@@ -1970,7 +1970,7 @@ widgets:
   url: https://hafen.github.io/geofacet/
   ghuser: hafen
   ghrepo: geofacet
-  tags: [visualization, facets, geography, composition]
+  tags: [facets, geography, composition]
   ghauthor: hafen
   short: >
     Easy faceting according to geographic position
@@ -1982,7 +1982,7 @@ widgets:
   url: https://tidyplots.org
   ghuser: jbengler
   ghrepo: tidyplots
-  tags: [visualization, general, themes, color, statistics]
+  tags: [general, themes, color, statistics]
   ghauthor: jbengler
   short: >
     Tidy plots for scientific papers
@@ -1994,7 +1994,7 @@ widgets:
   url: https://rphylopic.palaeoverse.org/
   ghuser: palaeoverse
   ghrepo: rphylopic
-  tags: [visualization, silhouettes, images, biology]
+  tags: [silhouettes, images, biology]
   ghauthor: willgearty
   short: >
     Get and use silhouettes of organisms from PhyloPic
@@ -2006,7 +2006,7 @@ widgets:
   url: https://williamgearty.com/deeptime
   ghuser: willgearty
   ghrepo: deeptime
-  tags: [visualization, earth sciences, phylogenetics, pattern, color, time series]
+  tags: [earth sciences, phylogenetics, pattern, color, time series]
   ghauthor: willgearty
   short: >
     Plotting tools for anyone working in deep time
@@ -2018,7 +2018,7 @@ widgets:
   url: https://github.com/heike/ggpcp
   ghuser: heike
   ghrepo: ggpcp
-  tags: [visualization, parallel coordinates, multivariate, categorical]
+  tags: [parallel coordinates, multivariate, categorical]
   ghauthor: heike
   short: >
     Generalized Parallel Coordinate Plots in ggplot2
@@ -2033,7 +2033,7 @@ widgets:
   url: https://cran.r-project.org/web/packages/ggvolcano/index.html
   ghuser: YaoxiangLi
   ghrepo: ggvolcano
-  tags: [visualization, volcano plot, differential expression]
+  tags: [volcano plot, differential expression]
   ghauthor: YaoxiangLi
   short: >
     Provides tools for creating publication-ready volcano plots.
@@ -2047,7 +2047,7 @@ widgets:
   url: https://aymennasri.github.io/ggfootball/
   ghuser: aymennasri
   ghrepo: ggfootball
-  tags: [general, football, interactive, visualization]
+  tags: [general, football, interactive]
   ghauthor: aymennasri
   short: >
     Plotting football match Expected Goals (xG) stats with 'Understat' data.
@@ -2061,7 +2061,7 @@ widgets:
   url: https://pepijn-devries.github.io/ggfields/
   ghuser: pepijn-devries
   ghrepo: ggfields
-  tags: [visualization, vector, velocity, angle, spatial, fields]
+  tags: [vector, velocity, angle, spatial, fields]
   ghauthor: pepijn-devries
   short: >
     Plot arrows or arrow fields, with accompanying scales and guides.
@@ -2076,7 +2076,7 @@ widgets:
   url: https://pepijn-devries.github.io/ggsankeyfier/
   ghuser: pepijn-devries
   ghrepo: ggsankeyfier
-  tags: [visualization, sankey, alluvial, diagram, flows, network]
+  tags: [sankey, alluvial, diagram, flows, network]
   ghauthor: pepijn-devries
   short: >
     visualise your data as Sankey or Alluvial diagrams
@@ -2107,7 +2107,7 @@ widgets:
   url: https://hrryt.github.io/gglinedensity/
   ghuser: hrryt
   ghrepo: gglinedensity
-  tags: [visualization, general, heatmap, time series, density estimation]
+  tags: [general, heatmap, time series, density estimation]
   ghauthor: hrryt
   short: >
     Make heatmaps of line density using the DenseLines algorithm
@@ -2122,7 +2122,7 @@ widgets:
   url: https://ggsurveillance.biostats.dev/
   ghuser: biostats-dev
   ghrepo: ggsurveillance
-  tags: [visualization, general, scales, time series, diverging bar charts, population pyramids, epicurves, epigantt]
+  tags: [general, scales, time series, diverging bar charts, population pyramids, epicurves, epigantt]
   ghauthor: ndevln
   short: >
     Visualisations for Outbreak Investigation and Infectious Disease Surveillance
@@ -2142,7 +2142,7 @@ widgets:
   url: https://eliansoutu.github.io/gguapo/
   ghuser: eliansoutu
   ghrepo: gguapo
-  tags: [themes, art, styles, general, visualization]
+  tags: [themes, art, styles, general]
   ghauthor: eliansoutu
   short: >
     Charts with unique styles inspired by renowned artists
@@ -2156,7 +2156,7 @@ widgets:
   url: https://ejade42.github.io/ggDNAvis/
   ghuser: ejade42
   ghrepo: ggDNAvis
-  tags: [DNA, RNA, genetics, biology, visualization, customizable, medicine, methylation, sequence, FASTQ]
+  tags: [DNA, RNA, genetics, biology, customizable, medicine, methylation, sequence, FASTQ]
   ghauthor: ejade42
   short: >
     'ggplot2'-Based Tools for Visualising DNA Sequences and Modifications
@@ -2171,7 +2171,7 @@ widgets:
   url: https://harriet-mason.github.io/ggdibbler/
   ghuser: harriet-mason
   ghrepo: ggdibbler
-  tags: [uncertainty, visualization, general, statistics]
+  tags: [uncertainty, general, statistics]
   ghauthor: harriet-mason
   short: >
     Uncertainty visualisation for signal suppression
@@ -2208,7 +2208,7 @@ widgets:
   url: https://uskovgs.github.io/ggsky
   ghuser: uskovgs
   ghrepo: ggsky
-  tags: [visualization, astronomy, coordinates, projection, axis]
+  tags: [astronomy, coordinates, projection, axis]
   ghauthor: uskovgs
   short: >
     Draw all-sky maps in Galactic or equatorial coordinates with a Hammer-Aitoff projection
@@ -2221,7 +2221,7 @@ widgets:
   url: https://jurjoroa.github.io/ggpop
   ghuser: jurjoroa
   ghrepo: ggpop
-  tags: [visualization, population, icons, fontawesome, isotype]
+  tags: [population, icons, fontawesome, isotype]
   ghauthor: jurjoroa
   short: >
     Create icon-based representative population and geom charts with Font Awesome icons
@@ -2238,7 +2238,7 @@ widgets:
   url: https://flrd.github.io/ggpointless/
   ghuser: flrd
   ghrepo: ggpointless
-  tags: [visualization, general]
+  tags: [general]
   ghauthor: flrd
   short: >
     A Collection of Geometries, and Stats for 'ggplot2'
@@ -2256,7 +2256,7 @@ widgets:
   url: https://github.com/maggiexma/ggincerta
   ghuser: maggiexma
   ghrepo: ggincerta
-  tags: [uncertainty, spatial, sf, maps, visualization]
+  tags: [uncertainty, spatial, sf, maps]
   ghauthor: maggiexma
   short: >
     Visualise uncertainty in spatial areal data through bivariate colour palettes, pixelation and glyphs
@@ -2271,7 +2271,7 @@ widgets:
   url: https://github.com/ehrlinger/ggRandomForests
   ghuser: ehrlinger
   ghrepo: ggRandomForests
-  tags: [visualization, random forests, randomForestSRC, survival, regression, classification]
+  tags: [random forests, randomForestSRC, survival, regression, classification]
   ghauthor: ehrlinger
   short: >
     Visually exploring random forests from the randomForestSRC package with ggplot2.
@@ -2288,7 +2288,7 @@ widgets:
   url: https://matthewkling.github.io/ggcube/
   ghuser: matthewkling
   ghrepo: ggcube
-  tags: [visualization, general, 3D]
+  tags: [general, 3D]
   ghauthor: matthewkling
   short: >
     Create 3D ggplots by combining a 3D coordinate specification with 3D layer functions.
@@ -2302,7 +2302,7 @@ widgets:
   url: https://pursuitofdatascience.github.io/ggtaichi/
   ghuser: PursuitOfDataScience
   ghrepo: ggtaichi
-  tags: [visualization, geoms]
+  tags: [geoms]
   ghauthor: PursuitOfDataScience
   short: >
     Compare two data sources on a single grid of taichi (yin-yang) diagrams.
@@ -2316,7 +2316,7 @@ widgets:
   url: https://github.com/nrennie/ggchord2
   ghuser: nrennie
   ghrepo: ggchord2
-  tags: [visualization, chords, arcs, flows, general, categorical]
+  tags: [chords, arcs, flows, general, categorical]
   ghauthor: nrennie
   short: >
     Create chord diagrams with 'ggplot2'.
@@ -2330,7 +2330,7 @@ widgets:
   url: https://github.com/wkumler/ggtintshade
   ghuser: wkumler
   ghrepo: ggtintshade
-  tags: [visualization, color, tint, shade, value, saturation, lightness, aesthetic]
+  tags: [color, tint, shade, value, saturation, lightness, aesthetic]
   ghauthor: wkumler
   short: >
     Tinting and Shading Aesthetics for 'ggplot2'.
@@ -2358,7 +2358,7 @@ widgets:
   url: https://aravind-j.github.io/ggmultiglyph/
   ghuser: aravind-j
   ghrepo: ggmultiglyph
-  tags: [visualization, multivariate, glyphs, geoms]
+  tags: [multivariate, glyphs, geoms]
   ghauthor: aravind-j
   short: >
     Multivariate Data Visualization using Glyphs.
@@ -2370,7 +2370,7 @@ widgets:
   url: https://www.thinkermahmud.com/clockplot/index.html
   ghuser: mahmudstat
   ghrepo: clockplot
-  tags: [visualization, temporal, time series, clock, circular]
+  tags: [temporal, time series, clock, circular]
   ghauthor: mahmudstat
   short: >
     A novel visualization technique for plotting timestamped events on a 24-hour circular clock face.
@@ -2382,7 +2382,7 @@ widgets:
   url: https://gavinklorfine.com/ggfourfold/
   ghuser: gklorfine
   ghrepo: ggfourfold
-  tags: [visualization, categorical, statistics, geoms, themes]
+  tags: [categorical, statistics, geoms, themes]
   ghauthor: gklorfine
   short: >
     Fourfold displays for visualizing odds ratios in contingency tables.
@@ -2397,7 +2397,7 @@ widgets:
   url: https://friendly.github.io/ggmosaic2/
   ghuser: friendly
   ghrepo: ggmosaic2
-  tags: [visualization, categorical, mosaic, statistics, geoms, themes]
+  tags: [categorical, mosaic, statistics, geoms, themes]
   ghauthor: friendly
   short: >
     Mosaic plots for frequency tables, extending 'ggmosaic'.
@@ -2413,7 +2413,7 @@ widgets:
   url: https://github.com/joellattmann/gganimslide
   ghuser: joellattmann
   ghrepo: gganimslide
-  tags: [visualization, animation, presentation, powerpoint, beamer]
+  tags: [animation, presentation, powerpoint, beamer]
   ghauthor: joellattmann
   short: >
     Reveal ggplot2 layers step by step on click in PowerPoint and LaTeX beamer slides.

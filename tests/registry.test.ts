@@ -35,12 +35,13 @@ describe("ggplot2 extensions registry", () => {
 
   it("normalizes whitespace and case duplicates across tags", () => {
     const xmrr = extensions.find((e) => e.name === "xmrr");
-    expect(xmrr?.tags).toContain("visualization");
-    expect(xmrr?.tags).not.toContain("Visualization");
+    expect(xmrr?.tags).toContain("control charts");
+    expect(xmrr?.tags).not.toContain("Control Charts");
     for (const ext of extensions) {
       for (const tag of ext.tags) {
         expect(tag).toBe(tag.trim());
         expect(tag.length).toBeGreaterThan(0);
+        expect(tag.toLowerCase()).not.toBe("visualization");
       }
     }
   });
