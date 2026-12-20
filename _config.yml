@@ -2424,3 +2424,19 @@ widgets:
     shapes and native entrance and exit animations (appear, fade, wipe);
     ggtex() writes a multi-page PDF plus beamer overlay code. All steps are
     cut from one rendered plot, so axes and layers never shift between steps.
+
+- name: ggforma
+  thumbnail: images/shanlong-who-ggforma.png
+  url: https://shanlong-who.github.io/ggforma/articles/composition.html
+  ghuser: shanlong-who
+  ghrepo: ggforma
+  tags: [layout, typography, composition, labels]
+  ghauthor: shanlong-who
+  short: >
+    Align ggplot2 panels with lattice and base R plots in one figure.
+  description: >
+    Use ggplus() to line up plotting regions when labels and margins differ.
+    The example pairs a ggplot2 histogram of Old Faithful eruption durations
+    with a lattice scatterplot of the wait until the next eruption.
+    Both panels share the same horizontal limits. ggforma also supports
+    multilingual labels and mathematical annotations.
