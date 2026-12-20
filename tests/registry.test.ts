@@ -14,6 +14,7 @@ describe("ggplot2 extensions registry", () => {
     expect(extensions.length).toBeGreaterThanOrEqual(170);
     for (const widget of rawConfig.widgets) {
       expect(widget).not.toHaveProperty("cran");
+      expect(Array.isArray(widget.tags)).toBe(true);
     }
     for (const ext of extensions) {
       expect(ext.name.length).toBeGreaterThan(0);
@@ -34,12 +35,13 @@ describe("ggplot2 extensions registry", () => {
 
   it("normalizes whitespace and case duplicates across tags", () => {
     const xmrr = extensions.find((e) => e.name === "xmrr");
-    expect(xmrr?.tags).toContain("visualization");
-    expect(xmrr?.tags).not.toContain("Visualization");
+    expect(xmrr?.tags).toContain("control charts");
+    expect(xmrr?.tags).not.toContain("Control Charts");
     for (const ext of extensions) {
       for (const tag of ext.tags) {
         expect(tag).toBe(tag.trim());
         expect(tag.length).toBeGreaterThan(0);
+        expect(tag.toLowerCase()).not.toBe("visualization");
       }
     }
   });
@@ -49,9 +51,9 @@ describe("ggplot2 extensions registry", () => {
     expect(isValidGithubHandle("Claus Wilke")).toBe(false);
     expect(isValidGithubHandle("const-ae and IndrajeetPatil")).toBe(false);
 
-    const ggtext = extensions.find((e) => e.name === "ggtext");
-    expect(ggtext?.ghauthor).toBe("Claus Wilke");
-    expect(ggtext?.authorUrl).toBe(`https://github.com/${ggtext?.ghuser}`);
+    const ggsignif = extensions.find((e) => e.name === "ggsignif");
+    expect(ggsignif?.ghauthor).toBe("const-ae and IndrajeetPatil");
+    expect(ggsignif?.authorUrl).toBe(`https://github.com/${ggsignif?.ghuser}`);
   });
 
   it("derives CRAN status from github_meta.json and defaults to false when absent", () => {
