@@ -4,8 +4,12 @@ on:
       - gh-pages
   schedule:
     - cron: '15 14 * * *'
+  workflow_dispatch:
 
 name: "Update github_meta.json"
+
+permissions:
+  contents: write
 
 jobs:
   update_github_meta:

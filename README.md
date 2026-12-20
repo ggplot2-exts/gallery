@@ -19,10 +19,11 @@ If you are a ggplot2 extension developer, you can add your extension by doing th
 - `ghuser`: the GitHub user/org where the repository resides (required)
 - `ghrepo`: the GitHub repository name where the extension resides (required)
 - `tags`: comma-separated list of tags that describe the extension
-- `cran`: `true` if the package is on CRAN, else `false` (live CRAN availability is also refreshed daily via `github_meta.json`)
 - `ghauthor`: the GitHub handle for the primary author of the extension
 - `short`: a short (preferably one-sentence) description displayed on the gallery card
 - `description`: a longer-form description displayed in the extension detail modal
+
+CRAN availability and GitHub statistics (stars, forks, open issues) do not need to be set in `_config.yml`; they are automatically fetched from CRAN and GitHub into `github_meta.json` on merge and refreshed daily by CI.
 
 ## Local development
 
@@ -50,4 +51,4 @@ vp preview
 
 ## Deployment
 
-GitHub Pages is deployed automatically via `.github/workflows/deploy.yml` (configure repository Settings → Pages → Source: **GitHub Actions**). GitHub stars, forks, issues, and CRAN availability continue to be refreshed daily by `.github/workflows/update_github_meta.yaml`.
+GitHub Pages is deployed automatically via `.github/workflows/deploy.yml` (configure repository Settings → Pages → Source: **GitHub Actions**). GitHub stars, forks, issues, and live CRAN availability are refreshed daily (and on every merge to `gh-pages`) by `.github/workflows/update_github_meta.yaml`, which automatically triggers a fresh deployment upon completion.
