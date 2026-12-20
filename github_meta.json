@@ -218,10 +218,10 @@
   },
   "ggthemes_stars": {
     "cran": true,
-    "stargazers_count": 1355,
+    "stargazers_count": 1354,
     "open_issues_count": 2,
     "forks_count": 223,
-    "watchers_count": 1355
+    "watchers_count": 1354
   },
   "ggspectra_stars": {
     "cran": true,
@@ -618,7 +618,7 @@
   "ggseg_stars": {
     "cran": true,
     "stargazers_count": 280,
-    "open_issues_count": 2,
+    "open_issues_count": 1,
     "forks_count": 35,
     "watchers_count": 280
   },
