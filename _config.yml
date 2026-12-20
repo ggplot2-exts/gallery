@@ -13,7 +13,6 @@ widgets:
   ghuser: EvaMaeRey
   ghrepo: ggram
   tags: ggplot2 syntax,graphical poems
-  cran: false
   ghauthor: EvaMaeRey
   short: >
     Create a side-by-side code-plot display by clearing your history, executing your plot code, and then executing `ggram()`. 
@@ -27,7 +26,6 @@ widgets:
   ghuser: rcorty
   ghrepo: ggQQunif
   tags: visualization,quantiles,p-values,statistics,big data
-  cran: true
   ghauthor: rcorty
   short: >
     Make QQ plots for big data expected to be uniformly distributed, e.g. p-values.
@@ -42,7 +40,6 @@ widgets:
   ghuser: const-ae
   ghrepo: ggupset
   tags: visualization,upset,combination matrix
-  cran: true
   ghauthor: const-ae
   short: >
     Combination Matrix Axis for 'ggplot2' to Create 'UpSet' Plots
@@ -60,7 +57,6 @@ widgets:
   ghuser: Zanidean
   ghrepo: xmrr
   tags: XmR, Visualization, Control Charts, QC, XBar
-  cran: true
   ghauthor: Alex Zanidean
   short: >
     Generate XMR Control Chart Data from Time-Series Data.
@@ -73,7 +69,6 @@ widgets:
   ghuser: AckerDWM
   ghrepo: gg3D
   tags: 3D, Visualization
-  cran: false
   ghauthor: Daniel Acker
   short: >
     3D perspective plots for ggplot2
@@ -86,7 +81,6 @@ widgets:
   ghuser: kenithgrey
   ghrepo: ggQC
   tags: QC, XmR, XbarR, SixSigma, Visualization
-  cran: true
   ghauthor: Kenith Grey
   short: >
     Use ggQC to plot single, faceted and multi-layered quality control charts .
@@ -99,7 +93,6 @@ widgets:
   ghuser: mjskay
   ghrepo: ggdist
   tags: visualization,uncertainty,confidence,probability
-  cran: true
   ghauthor: mjskay
   short: >
     'ggdist' provides stats and geoms for visualizing distributions and uncertainty.
@@ -119,7 +112,6 @@ widgets:
   ghuser: metrumresearchgroup
   ghrepo: ggedit
   tags: visualization, interactive, shiny, general,themes
-  cran: true
   ghauthor: yonicd
   short: >
     ggedit is aimed to interactively edit ggplot layers, scales and themes aesthetics
@@ -132,7 +124,6 @@ widgets:
   ghuser: emilhvitfeldt
   ghrepo: ggpage
   tags: visualization,text
-  cran: true
   ghauthor: emilhvitfeldt
   short: >
     Creates Page Layout Visualizations.
@@ -148,7 +139,6 @@ widgets:
   ghuser: YaoxiangLi
   ghrepo: ggpca
   tags: visualization,dimensionality_reduction,PCA,t-SNE,UMAP
-  cran: true
   ghauthor: Yaoxiang Li
   short: >
     Provides tools for creating publication-ready PCA, t-SNE, and UMAP plots.
@@ -165,7 +155,6 @@ widgets:
   ghuser: YuLab-SMU
   ghrepo: ggbreak
   tags: visualization, geoms
-  cran: true
   ghauthor: YuLab-SMU
   short: >
     Set Axis Break for 'ggplot2'
@@ -178,7 +167,6 @@ widgets:
   ghuser: statsmaths
   ghrepo: ggimg
   tags: visualization, geoms
-  cran: true
   ghauthor: statsmaths
   short: >
     Graphics Layers for Plotting Image Data with ggplot2.
@@ -196,7 +184,6 @@ widgets:
   ghuser: jespermaag
   ghrepo: gganatogram
   tags: anatograms, tissue, visualization, anatomy, expression, pharmacology
-  cran: false
   ghauthor: jespermaag
   short: >
     gganatogram makes it possible to visualise tissues for different organisms 
@@ -213,7 +200,6 @@ widgets:
   ghuser: thomasp85
   ghrepo: ggforce
   tags: visualization,general
-  cran: true
   ghauthor: thomasp85
   short: >
     ggforce is aimed at providing missing functionality to ggplot2 through the extension system introduced with ggplot2 v2.0.0.
@@ -225,7 +211,6 @@ widgets:
   ghuser: hrbrmstr
   ghrepo: ggalt
   tags: visualization,general
-  cran: true
   ghauthor: hrbrmstr
   short: >
     A compendium of ‘geoms’, ‘coords’ and ‘stats’ for ‘ggplot2’.
@@ -238,7 +223,6 @@ widgets:
   ghuser: davidgohel
   ghrepo: ggiraph
   tags: visualization,general
-  cran: true
   ghauthor: davidgohel
   short: >
     htmlwidget to make 'ggplot' graphics interactive.
@@ -250,7 +234,6 @@ widgets:
   ghuser: robjohnnoble
   ghrepo: ggmuller
   tags: visualization,evolution,dynamics
-  cran: true
   ghauthor: robjohnnoble
   short: >
     Creates Muller plots for visualizing evolutionary dynamics.
@@ -264,7 +247,6 @@ widgets:
   ghuser: lionel-
   ghrepo: ggstance
   tags: visualization,general
-  cran: true
   ghauthor: lionel-
   short: >
     ggstance implements horizontal versions of common ggplot2 geoms.
@@ -276,7 +258,6 @@ widgets:
   ghuser: slowkow
   ghrepo: ggrepel
   tags: visualization,general
-  cran: true
   ghauthor: slowkow
   short: >
     Repel overlapping text labels away from each other.
@@ -288,7 +269,6 @@ widgets:
   ghuser: thomasp85
   ghrepo: ggraph
   tags: visualization,general
-  cran: true
   ghauthor: thomasp85
   short: >
     ggraph is tailored at plotting graph-like data structures (graphs, networks, trees, hierarchies...).
@@ -300,7 +280,6 @@ widgets:
   ghuser: aphalo
   ghrepo: gginnards
   tags: visualization,general,layer manipulation,debug
-  cran: true
   ghauthor: aphalo
   short: >
     Find, delete, insert and move plot layers. Delete unused variables from 
@@ -318,7 +297,6 @@ widgets:
   ghuser: aphalo
   ghrepo: ggpp
   tags: visualization,general
-  cran: true
   ghauthor: aphalo
   short: >
     Plot annotations, data labels, plot insets, filter labels by local 
@@ -338,7 +316,6 @@ widgets:
   ghuser: aphalo
   ghrepo: ggpmisc
   tags: visualization,statistics,general
-  cran: true
   ghauthor: aphalo
   short: >
     Model equation, line, residuals (lm, quantile, MA, rlm, etc.), P, F, AIC, 
@@ -358,7 +335,6 @@ widgets:
   ghuser: sctyner
   ghrepo: geomnet
   tags: visualization,general
-  cran: false
   ghauthor: sctyner
   short: >
     geomnet implements network visualizations in ggplot2 via geom_net.
@@ -370,7 +346,6 @@ widgets:
   ghuser: daattali
   ghrepo: ggExtra
   tags: histogram,marginal,density
-  cran: true
   ghauthor: daattali
   short: >
     ggExtra lets you add marginal density plots or histograms to ggplot2 scatterplots.
@@ -382,7 +357,6 @@ widgets:
   ghuser: sinhrks
   ghrepo: ggfortify
   tags: visualization,general
-  cran: true
   ghauthor: terrytangyuan
   short: >
     The unified interface to ggplot2 many popular statistical pakackage results.
@@ -398,7 +372,6 @@ widgets:
   ghuser: terrytangyuan
   ghrepo: autoplotly
   tags: visualization,general
-  cran: true
   ghauthor: terrytangyuan
   short: >
     Automatic generation of interactive visualizations for popular statistical results.
@@ -414,7 +387,6 @@ widgets:
   ghuser: thomasp85
   ghrepo: gganimate
   tags: visualization,general
-  cran: true
   ghauthor: thomasp85
   short: >
     A Grammar of Animated Graphics.
@@ -431,7 +403,6 @@ widgets:
   ghuser: thomasp85
   ghrepo: ggfx
   tags: visualization,general
-  cran: true
   ghauthor: thomasp85
   short: >
     Pixel Filters for 'ggplot2' and 'grid'
@@ -447,7 +418,6 @@ widgets:
   ghuser: sachsmc
   ghrepo: plotROC
   tags: visualization,general
-  cran: true
   ghauthor: sachsmc
   short: >
     plotROC provides functions to generate an interactive ROC curve plot 
@@ -460,7 +430,6 @@ widgets:
   ghuser: davidsjoberg
   ghrepo: ggbump
   tags: visualization,general,geoms
-  cran: true
   ghauthor: davidsjoberg
   short: >
     Bump Chart and Sigmoid Curves.
@@ -474,7 +443,6 @@ widgets:
   ghuser: jrnold
   ghrepo: ggthemes
   tags: visualization,general,themes
-  cran: true
   ghauthor: jrnold
   short: >
     Some extra geoms, scales, and themes for ggplot.
@@ -486,7 +454,6 @@ widgets:
   ghuser: aphalo
   ghrepo: ggspectra
   tags: visualization,general
-  cran: true
   ghauthor: aphalo
   short: >
     Plot light-related spectra, peaks, valleys, half maximum, labels with 
@@ -507,7 +474,6 @@ widgets:
   ghuser: IndrajeetPatil
   ghrepo: ggstatsplot
   tags: visualization,statistics
-  cran: true
   ghauthor: IndrajeetPatil
   short: >
     'ggstatsplot' provides a collection of functions to enhance 'ggplot2'
@@ -529,7 +495,6 @@ widgets:
   ghuser: briatte
   ghrepo: ggnetwork
   tags: visualization,general
-  cran: true
   ghauthor: briatte
   short: >
     The ggnetwork package provides a way to build network plots with ggplot2.
@@ -541,7 +506,6 @@ widgets:
   ghuser: ricardo-bion
   ghrepo: ggtech
   tags: visualization,general,themes
-  cran: false
   ghauthor: ricardo-bion
   short: >
     ggplot2 tech themes, scales, and geoms.
@@ -553,7 +517,6 @@ widgets:
   ghuser: ricardo-bion
   ghrepo: ggradar
   tags: visualization,general
-  cran: false
   ghauthor: ricardo-bion
   short: >
     ggradar allows you to build radar charts with ggplot2.
@@ -565,7 +528,6 @@ widgets:
   ghuser: brandmaier
   ghrepo: ggx
   tags: visualization,nlp
-  cran: true
   ghauthor: brandmaier
   short: >
     A Natural Language Interface to 'ggplot2'.
@@ -585,7 +547,6 @@ widgets:
   ghuser: Ather-Energy
   ghrepo: ggTimeSeries
   tags: visualization,general
-  cran: true
   ghauthor: Ather-Energy
   short: >
     This R package offers novel time series visualisations.
@@ -597,7 +558,6 @@ widgets:
   ghuser: GuangchuangYu
   ghrepo: ggtree
   tags: visualization,general
-  cran: false
   ghauthor: GuangchuangYu
   short: >
     gtree is designed for visualizing phylogenetic tree and different types of associated annotation data.
@@ -609,7 +569,6 @@ widgets:
   ghuser: ellisp
   ghrepo: ggseas
   tags: visualization,general
-  cran: true
   ghauthor: ellisp
   short: >
     Seasonal adjustment on the fly extension for ggplot2.
@@ -621,7 +580,6 @@ widgets:
   ghuser: road2stat
   ghrepo: ggsci
   tags: visualization,general
-  cran: true
   ghauthor: road2stat
   short: >
     A collection of ‘ggplot2’ color palettes inspired by scientific journals 
@@ -635,7 +593,6 @@ widgets:
   ghuser: haleyjeppson
   ghrepo: ggmosaic
   tags: visualization,general
-  cran: true
   ghauthor: haleyjeppson
   short: >
     ggmosaic implements mosaic plots in ‘ggplot2’ via geom_mosaic.
@@ -647,7 +604,6 @@ widgets:
   ghuser: kassambara
   ghrepo: survminer
   tags: visualization,survival
-  cran: true
   ghauthor: kassambara
   short: >
     Drawing Survival Curves using 'ggplot2'
@@ -663,7 +619,6 @@ widgets:
   ghuser: jonocarroll
   ghrepo: ggeasy
   tags: visualization,teaching
-  cran: true
   ghauthor: jonocarroll
   short: >
     Easy Access to 'ggplot2' Commands
@@ -677,7 +632,6 @@ widgets:
   ghuser: jtlandis
   ghrepo: ggside
   tags: visualization,correlation
-  cran: true
   ghauthor: jtlandis
   short: >
     Side Grammar Graphics
@@ -695,7 +649,6 @@ widgets:
   ghuser: kassambara
   ghrepo: ggcorrplot
   tags: visualization,correlation
-  cran: true
   ghauthor: kassambara
   short: >
     Visualization of a correlation matrix using 'ggplot2'
@@ -711,7 +664,6 @@ widgets:
   ghuser: kassambara
   ghrepo: ggpubr
   tags: visualization,statistics
-  cran: true
   ghauthor: kassambara
   short: >
     ‘ggplot2’ Based Publication Ready Plots
@@ -729,7 +681,6 @@ widgets:
   ghuser: cttobin
   ghrepo: ggthemr
   tags: visualization,general,themes
-  cran: false
   ghauthor: cttobin
   short: >
    Themes for ggplot
@@ -742,7 +693,6 @@ widgets:
   ghuser: ggobi
   ghrepo: ggally
   tags: visualization,general
-  cran: true
   ghauthor: ggobi
   short: >
      ggally extends 'ggplot2' by adding several functions to reduce the complexity of combining geometric objects with transformed data.
@@ -755,7 +705,6 @@ widgets:
   ghuser: omarwagih
   ghrepo: ggseqlogo
   tags: visualization,general
-  cran: true
   ghauthor: omarwagih
   short: >
      Publication-ready sequence logos using ggplot2.
@@ -768,7 +717,6 @@ widgets:
   ghuser: Selbosh
   ghrepo: ggChernoff
   tags: visualization
-  cran: true
   ghauthor: Selbosh
   short: >
      Visualise multivariate data using human faces
@@ -782,7 +730,6 @@ widgets:
   ghuser: clauswilke
   ghrepo: ggridges
   tags: visualization,general
-  cran: true
   ghauthor: clauswilke
   short: >
     Ridgeline plot geoms for 'ggplot2'
@@ -795,7 +742,6 @@ widgets:
   ghuser: stefanedwards
   ghrepo: lemon
   tags: visualization,brackets,axis
-  cran: true
   ghauthor: stenfanedwards
   short: >
     Repositioning legends and adding brackets to axes to 'ggplot2'.
@@ -808,7 +754,6 @@ widgets:
   ghuser: wilkelab
   ghrepo: cowplot
   tags: visualization,general,themes
-  cran: true
   ghauthor: clauswilke
   short: >
     Streamlined plot theme and plot annotations for 'ggplot2'
@@ -821,7 +766,6 @@ widgets:
   ghuser: aloy
   ghrepo: qqplotr
   tags: quantile-quantile,probability-probability
-  cran: true
   ghauthor: almeidaxan
   short: >
     Quantile-quantile and probability-probability plot extensions for 'ggplot2'
@@ -834,7 +778,6 @@ widgets:
   ghuser: corybrunson
   ghrepo: ggalluvial
   tags: visualization,categorical,time series
-  cran: true
   ghauthor: corybrunson
   short: >
     A 'ggplot2' extension for alluvial diagrams.
@@ -847,7 +790,6 @@ widgets:
   ghuser: thomasp85
   ghrepo: patchwork
   tags: visualization,composition
-  cran: true
   ghauthor: thomasp85
   short: >
     Easy composition of ggplot plots using arithmetic operators
@@ -860,7 +802,6 @@ widgets:
   ghuser: mitchelloharawild
   ghrepo: ggquiver
   tags: visualization,quiver,velocity,vector
-  cran: true
   ghauthor: mitchelloharawild
   short: >
     Quiver/velocity plots for 'ggplot2'.
@@ -874,7 +815,6 @@ widgets:
   ghuser: const-ae
   ghrepo: ggsignif
   tags: visualization,multiple comparisons
-  cran: true
   ghauthor: const-ae and IndrajeetPatil
   short: >
     Significance Brackets for 'ggplot2'.
@@ -895,7 +835,6 @@ widgets:
   ghuser: malcolmbarrett
   ghrepo: ggdag
   tags: visualization,dags,inference
-  cran: true
   ghauthor: malcolmbarrett
   short: >
     Causal directed acyclic graphs (DAGs) in `ggplot2`
@@ -908,7 +847,6 @@ widgets:
   ghuser: ProjectMOSAIC
   ghrepo: ggformula
   tags: visualization,general,interface
-  cran: true
   ghauthor: rpruim
   short: >
     `ggplot2` via formulas and pipes
@@ -921,7 +859,6 @@ widgets:
   ghuser: eclarke
   ghrepo: ggbeeswarm
   tags: visualization, beeswarm, categorical
-  cran: true
   ghauthor: Erik Clarke and Scott Sherrill-Mix
   short: >
     Create beeswarm plots, which avoids overlapping datapoints.
@@ -934,7 +871,6 @@ widgets:
   ghuser: eliocamp
   ghrepo: ggperiodic
   tags: visualization,periodic
-  cran: true
   ghauthor: eliocamp
   short: >
     Automagically augment periodic data in `ggplot2`
@@ -947,7 +883,6 @@ widgets:
   ghuser: erocoar
   ghrepo: ggpol
   tags: visualization,general
-  cran: true
   ghauthor: erocoar
   short: >
     ggpol adds parliament diagrams and several other geoms to ggplot2.
@@ -959,7 +894,6 @@ widgets:
   ghuser: mikabr
   ghrepo: ggpirate
   tags: visualization
-  cran: false
   ghauthor: mikabr
   short: >
     Pirate plots for `ggplot2`
@@ -972,7 +906,6 @@ widgets:
   ghuser: dreamrs
   ghrepo: esquisse
   tags: visualization,interface
-  cran: true
   ghauthor: dreamrs
   short: >
     Explore and Visualize Your Data Interactively with `ggplot2`
@@ -985,7 +918,6 @@ widgets:
   ghuser: iamyannc
   ghrepo: ggerror
   tags: errors, geom
-  cran: true
   ghauthor: iamyannc
   short: >
     Simplifying and extanding `ggplot2`'s error geoms
@@ -1000,7 +932,6 @@ widgets:
   ghuser: nsgrantham
   ghrepo: ggdark
   tags: visualization,general,themes
-  cran: true
   ghauthor: nsgrantham
   short: >
     Dark Mode for `ggplot2` Themes
@@ -1013,7 +944,6 @@ widgets:
   ghuser: earowang
   ghrepo: sugrrants
   tags: visualization,calendar,time-series
-  cran: true
   ghauthor: earowang
   short: >
     Supporting Graphs for Analysing Temporal Data with `ggplot2`.
@@ -1028,7 +958,6 @@ widgets:
   ghuser: Ryo-N7
   ghrepo: tvthemes
   tags: visualization,general,palettes,themes
-  cran: true
   ghauthor: Ryo-N7
   short: >
     `ggplot2` Themes & Palettes from popular TV shows!
@@ -1043,7 +972,6 @@ widgets:
   ghuser: wilkox
   ghrepo: ggfittext
   tags: visualization,general,text
-  cran: true
   ghauthor: wilkox
   short: >
     `ggplot2` geoms to fit text in a box
@@ -1057,7 +985,6 @@ widgets:
   ghuser: martin-borkovec
   ghrepo: ggparty
   tags: visualization,tree,partykit
-  cran: true
   ghauthor: martin-borkovec
   short: >
     `ggplot2` visualizations for the `partykit` package
@@ -1072,7 +999,6 @@ widgets:
   ghuser: wilkox
   ghrepo: gggenes
   tags: visualization,general,genetics
-  cran: true
   ghauthor: wilkox
   short: >
     `ggplot2` geoms to draw gene arrow maps
@@ -1086,7 +1012,6 @@ widgets:
   ghuser: thackl
   ghrepo: gggenomes
   tags: visualization,genetics,genomics
-  cran: true
   ghauthor: thackl
   short: >
     a grammar of graphics for comparative genomics
@@ -1099,7 +1024,6 @@ widgets:
   ghuser: wilkox
   ghrepo: treemapify
   tags: visualization,general,treemap
-  cran: true
   ghauthor: wilkox
   short: >
     Draw treemaps in `ggplot2`
@@ -1113,7 +1037,6 @@ widgets:
   ghuser: yeukyul
   ghrepo: lindia
   tags: visualization,general,diagnostics,regression
-  cran: true
   ghauthor: yeukyul
   short: >
     Create diagnostics plots for linear regression
@@ -1128,7 +1051,6 @@ widgets:
   ghuser: erocoar
   ghrepo: gghalves
   tags: visualization,general
-  cran: true
   ghauthor: erocoar
   short: >
     gghalves adds half-geoms to `ggplot2`.
@@ -1141,7 +1063,6 @@ widgets:
   ghuser: vpetukhov
   ghrepo: ggrastr
   tags: visualization,raster
-  cran: true
   ghauthor: vpetukhov
   short: >
     Rasterize only specific layers of your plot
@@ -1156,7 +1077,6 @@ widgets:
   ghuser: LKremer
   ghrepo: ggpointdensity
   tags: visualization,general
-  cran: true
   ghauthor: LKremer
   short: >
     Introduces `geom_pointdensity()`: A cross between a scatter plot and a 2D density plot.
@@ -1174,7 +1094,6 @@ widgets:
   ghuser: oldlipe
   ghrepo: ggsom
   tags: visualization,SOM,multi-dimensional,parallel-coordinates
-  cran: true
   ghauthor: oldlipe
   short: >
     The aim of this package is to offer more variability of graphics based on the self-organizing maps.
@@ -1189,7 +1108,6 @@ widgets:
   ghuser: eliocamp
   ghrepo: ggnewscale
   tags: visualization,general,scales
-  cran: true
   ghauthor: eliocamp
   short: >
     Use multiple fill and colour scales in 'ggplot2'.
@@ -1202,7 +1120,6 @@ widgets:
   ghuser: teunbrand
   ghrepo: ggh4x
   tags: visualization,general,scales,facets
-  cran: true
   ghauthor: teunbrand
   short: >
     Options for tailored facets, multiple colourscales and miscellaneous
@@ -1216,7 +1133,6 @@ widgets:
   ghuser: teunbrand
   ghrepo: ggarrow
   tags: visualization, arrows, lines
-  cran: true
   ghauthor: teunbrand
   short: >
     Arrow geoms and arrow theme element with customisation options
@@ -1231,7 +1147,6 @@ widgets:
   ghuser: teunbrand
   ghrepo: legendry
   tags: visualization, guide, legend, axis
-  cran: true
   ghauthor: teunbrand
   short: >
     Extended legends and axes
@@ -1246,7 +1161,6 @@ widgets:
   ghuser: thomas-neitmann
   ghrepo: ggcharts
   tags: visualization,general
-  cran: true
   ghauthor: thomas-neitmann
   short: >
     Shorten the distance from data visualization idea to actual plot
@@ -1262,7 +1176,6 @@ widgets:
   ghuser: benskov
   ghrepo: humapr
   tags: visualization,general,tabulation,choropleth
-  cran: false
   ghauthor: benskov
   short: >
     Visualise topographic human data with choropleths
@@ -1280,7 +1193,6 @@ widgets:
   ghuser: marcmenem
   ghrepo: ggshadow
   tags: visualization,general
-  cran: true
   ghauthor: marcmenem
   short: >
     Draw a shadow below lines to make busy plots more aesthetically pleasing
@@ -1296,7 +1208,6 @@ widgets:
   ghuser: LCBC-UiO
   ghrepo: ggseg
   tags: visualization,brain imaging
-  cran: true
   ghauthor: Athanasiamo
   short: >
     Draw polygons of brain atlas segmentations
@@ -1312,7 +1223,6 @@ widgets:
   ghuser: thomas-neitmann
   ghrepo: mdthemes
   tags: visualization,themes
-  cran: false
   ghauthor: thomas-neitmann
   short: >
     'ggplot2' themes that render text as markdown/HTML
@@ -1326,7 +1236,6 @@ widgets:
   ghuser: lepennec
   ghrepo: ggwordcloud
   tags: visualization,text
-  cran: true
   ghauthor: lepennec
   short: >
     A word cloud text geom for 'ggplot2'.
@@ -1345,7 +1254,6 @@ widgets:
   ghuser: jhrcook
   ghrepo: ggasym
   tags: visualization,multi-dimensional,matrix,scales
-  cran: false
   ghauthor: jhrcook
   short: >
     Asymmetric matrix plotting with multiple scales.
@@ -1359,7 +1267,6 @@ widgets:
   ghuser: jjchern
   ghrepo: gglorenz
   tags: visualization,general,statistics
-  cran: true
   ghauthor: jjchern
   short: >
     Plotting Lorenz curves with the blessing of ggplot2.
@@ -1372,7 +1279,6 @@ widgets:
   ghuser: hrbrmstr
   ghrepo: hrbrthemes
   tags: theme,typography
-  cran: true
   ghauthor: hrbrmstr
   short: A compilation of extra {ggplot2} themes, scales and utilities, including a spell check function for plot label fields and an overall emphasis on typography.
   description: >
@@ -1386,7 +1292,6 @@ widgets:
   ghuser: trevorld
   ghrepo: ggpattern
   tags: visualization,pattern
-  cran: true
   ghauthor: coolbutuseless
   short: Pattern fills for ggplot2 geoms.
   description: >
@@ -1399,7 +1304,6 @@ widgets:
   ghuser: clauswilke
   ghrepo: ggtext
   tags: general,theme,typography
-  cran: true
   ghauthor: Claus Wilke
   short: >
     Improved text rendering support for `ggplot2`
@@ -1412,7 +1316,6 @@ widgets:
   ghuser: R-CoderDotCom
   ghrepo: calendR
   tags: visualization, calendar, time-series
-  cran: true
   ghauthor: R-CoderDotCom
   short: >
     Ready to Print Monthly and Yearly Calendars
@@ -1426,7 +1329,6 @@ widgets:
   ghuser: davidchall
   ghrepo: ggip
   tags: visualization, cyber, space-filling curves
-  cran: true
   ghauthor: davidchall
   short: >
     Data visualization of IP addresses and networks
@@ -1441,7 +1343,6 @@ widgets:
   ghuser: graysonwhite
   ghrepo: gglm
   tags: visualization,modeling,diagnostic
-  cran: true
   ghauthor: graysonwhite
   short: >
     Grammar of Graphics for linear model diagnostic plots.
@@ -1459,7 +1360,6 @@ widgets:
   ghuser: R-CoderDotCom
   ghrepo: econocharts
   tags: economics, microeconomics, macroeconomics
-  cran: false
   ghauthor: R-CoderDotCom
   short: >
     Microeconomics and Macroeconomics Charts
@@ -1474,7 +1374,6 @@ widgets:
   ghuser: krassowski
   ghrepo: complex-upset
   tags: visualization,venn,set,intersections,venn-diagram,upset
-  cran: true
   ghauthor: krassowski
   short: >
     Visualize set intersections and add `ggplot2` annotations
@@ -1490,7 +1389,6 @@ widgets:
   ghuser: teunbrand
   ghrepo: ggchromatic
   tags: visualization,scales
-  cran: false
   ghauthor: teunbrand
   short: >
     Colourspace Scales for 'ggplot2'
@@ -1506,7 +1404,6 @@ widgets:
   ghuser: XiaoLuo-boy
   ghrepo: ggheatmap
   tags: visualization, heatmap
-  cran: true
   ghauthor: XiaoLuo-boy
   short: >
     ggplot2 version of heatmap
@@ -1529,7 +1426,6 @@ widgets:
   ghuser: easystats
   ghrepo: see
   tags: visualizations,statistics
-  cran: true
   ghauthor: easystats
   short: Visualisation Toolbox for 'easystats' and Extra Geoms, Themes and Color Palettes for 'ggplot2'
   description: >
@@ -1544,7 +1440,6 @@ widgets:
   ghuser: tdhock
   ghrepo: directlabels
   tags: visualization, direct-labels, positioning, general, plot-labelling
-  cran: true
   ghauthor: tdhock
   short: Framework for adding direct labels to lattice or ggplot2 plots.
   description: >
@@ -1561,7 +1456,6 @@ widgets:
   ghuser: rivasiker
   ghrepo: ggHoriPlot
   tags: visualization,general,horizon-plot,time-series
-  cran: true
   ghauthor: rivasiker
   short: >
     Horizon Plots for `ggplot2`
@@ -1577,7 +1471,6 @@ widgets:
   ghuser: rnabioco
   ghrepo: ggtrace
   tags: visualization
-  cran: true
   ghauthor: sheridar
   short: >
     Outline groups of data points using ggplot2
@@ -1592,7 +1485,6 @@ widgets:
   ghuser: kiangkiangkiang
   ghrepo: ggESDA
   tags: visualization,symbolic data,interval-valued data
-  cran: true
   ghauthor: kiangkiangkiang
   short: >
     Exploratory Symbolic Data Analysis with 'ggplot2'.
@@ -1608,7 +1500,6 @@ widgets:
   ghuser: AllanCameron
   ghrepo: geomtextpath
   tags: typography,plot-labelling,visualization
-  cran: true
   ghauthor: AllanCameron
   short: >
     Create curved text and directly label lines in `ggplot`
@@ -1626,7 +1517,6 @@ widgets:
   ghuser: jamesotto852
   ghrepo: ggdensity
   tags: visualization,density-estimation
-  cran: true
   ghauthor: jamesotto852
   short: >
     Interpretable bivariate density visualization with highest density regions
@@ -1646,7 +1536,6 @@ widgets:
   ghuser: dzhang32
   ghrepo: ggtranscript
   tags: visualization,genetics,genomics,transcripts,annotation
-  cran: false
   ghauthor: dzhang32
   short: >
     Visualizing transcript structure and annotation using `ggplot2`
@@ -1667,7 +1556,6 @@ widgets:
   ghuser: piecepackr
   ghrepo: piecepackr
   tags: board games, geoms
-  cran: true
   ghauthor: trevorld
   short: >
     Board game graphics
@@ -1680,7 +1568,6 @@ widgets:
   ghuser: trevorld
   ghrepo: oblicubes
   tags: visualization, geoms
-  cran: true
   ghauthor: trevorld
   short: >
     3D Rendering Using Obliquely Projected Cubes and Cuboids
@@ -1693,7 +1580,6 @@ widgets:
   ghuser: PursuitOfDataScience
   ghrepo: ggDoubleHeat
   tags: visualization, geoms
-  cran: true
   ghauthor: PursuitOfDataScience
   short: >
     A heatmap-like visualization tool
@@ -1708,7 +1594,6 @@ widgets:
   ghuser: nflverse
   ghrepo: nflplotR
   tags: general,scales,geoms,images,theme,elements
-  cran: true
   ghauthor: mrcaseb
   short: >
     'nflplotR' provides a set of functions to visualize National Football League analysis in 'ggplot2'.
@@ -1724,7 +1609,6 @@ widgets:
   ghuser: nsgrantham
   ghrepo: ggbraid
   tags: visualization,general,geoms
-  cran: false
   ghauthor: nsgrantham
   short: >
     Braid ribbons in `ggplot2`.
@@ -1739,7 +1623,6 @@ widgets:
   ghuser: davidhodge931
   ghrepo: ggblanket
   tags: visualization
-  cran: true
   ghauthor: davidhodge931
   short: >
     Simplify ggplot2 visualisation
@@ -1751,7 +1634,6 @@ widgets:
   ghuser: showteeth
   ghrepo: ggpie
   tags: visualization,general,pie,donut,rose pie
-  cran: true
   ghauthor: showteeth
   short: >
     Create pie and donut plot using `ggplot2`.
@@ -1770,7 +1652,6 @@ widgets:
   ghuser: xiangpin
   ghrepo: ggstar
   tags: visualization, different shape points
-  cran: true
   ghauthor: xiangpin
   short: >
     Multiple Geometric Shape Point Layer for 'ggplot2'
@@ -1784,7 +1665,6 @@ widgets:
   ghuser: mdhall272
   ghrepo: ggarchery
   tags: visualization, arrows
-  cran: true
   ghauthor: mdhall272
   short: >
     Flexible segment geoms with arrows for 'ggplot2'
@@ -1797,7 +1677,6 @@ widgets:
   ghuser: dieghernan
   ghrepo: tidyterra
   tags: visualization, raster, spatial
-  cran: true
   ghauthor: dieghernan
   short: >
     'ggplot2' geoms for  'terra' rasters and vectors
@@ -1811,7 +1690,6 @@ widgets:
   ghuser: maraab23
   ghrepo: ggseqplot
   tags: visualization,sequence analysis
-  cran: true
   ghauthor: maraab23
   short: >
     'ggseqplot' renders sequence plots using ggplot2.
@@ -1828,7 +1706,6 @@ widgets:
   ghuser: pharmaverse
   ghrepo: ggsurvfit
   tags: visualization,survival,statistics
-  cran: true
   ghauthor: ddsjoberg
   short: >
     Flexible Time-to-Event Figures
@@ -1847,7 +1724,6 @@ widgets:
   ghuser: yanpd01
   ghrepo: ggsector
   tags: visualization, geoms, sector, fan
-  cran: true
   ghauthor: yanpd01
   short: >
     Create sector plots using `ggplot2`.
@@ -1864,7 +1740,6 @@ widgets:
   ghuser: mivalek
   ghrepo: ggterrorbar
   tags: visualization, geoms
-  cran: false
   ghauthor: mivalek
   short: >
     Create T-errorbars like in THAT paper
@@ -1879,7 +1754,6 @@ widgets:
   ghuser: mikmart
   ghrepo: ggragged
   tags: facets
-  cran: true
   ghauthor: mikmart
   short: >
     Facets for panel layouts with ragged edges
@@ -1893,7 +1767,6 @@ widgets:
   ghuser: cidm-ph
   ghrepo: ggmapinset
   tags: visualization,spatial
-  cran: true
   ghauthor: arcresu
   short: >
     Add zoomed inset panels to your ggplot maps
@@ -1908,7 +1781,6 @@ widgets:
   ghuser: hughjonesd
   ghrepo: ggmagnify
   tags: visualization,geoms,inset,zoom,magnification
-  cran: false
   ghauthor: hughjonesd
   short: >
     Create a magnified inset of part of a ggplot object. 
@@ -1924,7 +1796,6 @@ widgets:
   ghuser: mjskay
   ghrepo: ggblend
   tags: visualization,blending,affine transformation,layer algebra,compositing
-  cran: true
   ghauthor: mjskay
   short: >
     Algebra of operations for blending, copying, adjusting, transforming, and
@@ -1945,7 +1816,6 @@ widgets:
   ghuser: nrennie
   ghrepo: ggflowchart
   tags: visualization,flowchart,network,diagram
-  cran: true
   ghauthor: nrennie
   short: >
     Create flowcharts using `ggplot2`.
@@ -1964,7 +1834,6 @@ widgets:
   ghuser: njudd
   ghrepo: ggrain
   tags: visualization, general
-  cran: true
   ghauthor: njudd
   short: >
     Raincloud geom for 'ggplot2'
@@ -1978,7 +1847,6 @@ widgets:
   ghuser: lukastay
   ghrepo: ggoutlierscatterplot
   tags: visualization,outlier,outliers,scatterplot,algorithms,algorithm,regression
-  cran: false
   ghauthor: lukastay
   short: >
     Visualize multidimensional outlier detection algorithms
@@ -1992,7 +1860,6 @@ widgets:
   ghuser: lukastay
   ghrepo: ggautothemes
   tags: visualization,theme,themeing,color,fill,hue,ggthemes
-  cran: false
   ghauthor: lukastay
   short: >
     Quickly see how different themes will look on your ggplot visual.
@@ -2007,7 +1874,6 @@ widgets:
   ghuser: msberends
   ghrepo: AMR
   tags: visualization,epidemiology,color,fill
-  cran: true
   ghauthor: msberends
   short: >
     Plotting AMR results for SIR categories, MIC values, and disk diffusion diameters
@@ -2021,7 +1887,6 @@ widgets:
   ghuser: shikokuchuo
   ghrepo: ichimoku
   tags: visualization,time-series,finance,trading,candlestick
-  cran: true
   ghauthor: shikokuchuo
   short: >
     Visualization and Tools for Ichimoku Kinko Hyo Strategies
@@ -2039,7 +1904,6 @@ widgets:
   ghuser: Yunuuuu
   ghrepo: eheat
   tags: visualization,heatmap
-  cran: false
   ghauthor: Yunuuuu
   short: >
     Extended ComplexHeatmap with ggplot2
@@ -2055,7 +1919,6 @@ widgets:
   ghuser: larmarange
   ghrepo: ggstats
   tags: visualization,p-values,forest plot,geoms,positions,statistics,Likert
-  cran: true
   ghauthor: larmarange
   short: >
     Forest plots of model coefficients, Likert plots and custom proportions
@@ -2071,7 +1934,6 @@ widgets:
   ghuser: cgoo4
   ghrepo: ggfoundry
   tags: visualization,geoms,color,fill,shapes
-  cran: true
   ghauthor: cgoo4
   short: >
     Shape Foundry & Geom for 'ggplot2'.
@@ -2084,7 +1946,6 @@ widgets:
   ghuser: Yunuuuu
   ghrepo: ggalign
   tags: visualization,composition,heatmap
-  cran: true
   ghauthor: Yunuuuu
   short: >
     A 'ggplot2' Extension for Consistent Axis Alignment
@@ -2104,7 +1965,6 @@ widgets:
   ghuser: weverthonmachado
   ghrepo: ggreveal
   tags: visualization,presentation,slides
-  cran: true
   ghauthor: weverthonmachado
   short: >
     Reveal a 'ggplot' Incrementally
@@ -2120,7 +1980,6 @@ widgets:
   ghuser: hafen
   ghrepo: geofacet
   tags: visualization,facet,facets,geo,geography,composition
-  cran: true
   ghauthor: hafen
   short: >
     Easy faceting according to geographic position
@@ -2133,7 +1992,6 @@ widgets:
   ghuser: jbengler
   ghrepo: tidyplots
   tags: visualization,general,theme,color,statistics
-  cran: true
   ghauthor: jbengler
   short: >
     Tidy plots for scientific papers
@@ -2146,7 +2004,6 @@ widgets:
   ghuser: palaeoverse
   ghrepo: rphylopic
   tags: visualization,silhouettes,images,biology
-  cran: true
   ghauthor: willgearty
   short: >
     Get and use silhouettes of organisms from PhyloPic
@@ -2159,7 +2016,6 @@ widgets:
   ghuser: willgearty
   ghrepo: deeptime
   tags: visualization,earth sciences,phylogenetics,pattern,color,time-series
-  cran: true
   ghauthor: willgearty
   short: >
     Plotting tools for anyone working in deep time
@@ -2172,7 +2028,6 @@ widgets:
   ghuser: heike
   ghrepo: ggpcp
   tags: visualization,parallel coordinate plot,multivariate, categorical
-  cran: true
   ghauthor: heike
   short: >
     Generalized Parallel Coordinate Plots in ggplot2
@@ -2188,7 +2043,6 @@ widgets:
   ghuser: YaoxiangLi
   ghrepo: ggvolcano
   tags: visualization,volcano_plot,differential_expression
-  cran: true
   ghauthor: Yaoxiang Li
   short: >
     Provides tools for creating publication-ready volcano plots.
@@ -2203,7 +2057,6 @@ widgets:
   ghuser: aymennasri
   ghrepo: ggfootball
   tags: general,football,interactive,visualization
-  cran: true
   ghauthor: aymennasri
   short: >
     'Plotting Football matches Expected Goals (xG) Stats with 'Understat' Data'.
@@ -2218,7 +2071,6 @@ widgets:
   ghuser: pepijn-devries
   ghrepo: ggfields
   tags: visualization,vector,velocity,angle,spatial,fields
-  cran: true
   ghauthor: pepijn-devries
   short: >
     Plot arrows or arrow fields, with accompanying scales and guides.
@@ -2234,7 +2086,6 @@ widgets:
   ghuser: pepijn-devries
   ghrepo: ggsankeyfier
   tags: visualization,Sankey,alluvial,diagram,flow,network
-  cran: true
   ghauthor: pepijn-devries
   short: >
     visualise your data as Sankey or Alluvial diagrams
@@ -2252,7 +2103,6 @@ widgets:
   ghuser: mrcaseb
   ghrepo: ggpath
   tags: general,geoms,images,theme,elements
-  cran: true
   ghauthor: mrcaseb
   short: >
     Robust Image Rendering Support for 'ggplot2'.
@@ -2267,7 +2117,6 @@ widgets:
   ghuser: hrryt
   ghrepo: gglinedensity
   tags: visualization,general,heatmap,time-series,density-estimation
-  cran: true
   ghauthor: hrryt
   short: >
     Make heatmaps of line density using the DenseLines algorithm
@@ -2283,7 +2132,6 @@ widgets:
   ghuser: biostats-dev
   ghrepo: ggsurveillance
   tags: visualization,general,scales,time-series,diverging bar charts,population pyramids,epicurves,epigantt
-  cran: true
   ghauthor: ndevln
   short: >
     Visualisations for Outbreak Investigation and Infectious Disease Surveillance
@@ -2304,7 +2152,6 @@ widgets:
   ghuser: eliansoutu
   ghrepo: gguapo
   tags: themes,art,styles,general,visualization
-  cran: false
   ghauthor: eliansoutu
   short: >
     Charts with unique styles inspired by renowned artists
@@ -2319,7 +2166,6 @@ widgets:
   ghuser: ejade42
   ghrepo: ggDNAvis
   tags: DNA,RNA,genetics,biology,visualization,visualisation,customisable,customizable,medicine,methylation,sequence,FASTQ
-  cran: true
   ghauthor: ejade42
   short: >
     'ggplot2'-Based Tools for Visualising DNA Sequences and Modifications
@@ -2335,7 +2181,6 @@ widgets:
   ghuser: harriet-mason
   ghrepo: ggdibbler
   tags: uncertainty, visualization, general, statistics
-  cran: true
   ghauthor: harriet-mason
   short: >
     Uncertainty visualisation for signal supression
@@ -2358,7 +2203,6 @@ widgets:
   ghuser: EvaMaeRey
   ghrepo: ggprop.test
   tags: ggplot2 syntax, longform graphical poems
-  cran: false
   ghauthor: EvaMaeRey
   short: >
     A ggplot2 extension package to teach/learn the logic of the prop test.
@@ -2374,7 +2218,6 @@ widgets:
   ghuser: uskovgs
   ghrepo: ggsky
   tags: visualization,astronomy,coordinates,projection,axis
-  cran: true
   ghauthor: uskovgs
   short: >
     Draw all-sky maps in Galactic or equatorial coordinates with a Hammer-Aitoff projection
@@ -2388,7 +2231,6 @@ widgets:
   ghuser: jurjoroa
   ghrepo: ggpop
   tags: visualization,population,icons,fontawesome,isotype
-  cran: true
   ghauthor: jurjoroa
   short: >
     Create icon-based representative population and geomcharts with Font Awesome icons
@@ -2406,7 +2248,6 @@ widgets:
   ghuser: flrd
   ghrepo: ggpointless
   tags: visualisation, general
-  cran: true
   ghauthor: flrd
   short: >
     A Collection of Geometries, and Stats for 'ggplot2'
@@ -2425,7 +2266,6 @@ widgets:
   ghuser: maggiexma
   ghrepo: ggincerta
   tags: uncertainty,spatial,sf,maps,visualization
-  cran: true
   ghauthor: maggiexma
   short: >
     Visualise uncertainty in spatial areal data through bivariate colour palettes, pixelation and glyphs 
@@ -2441,7 +2281,6 @@ widgets:
   ghuser: ehrlinger
   ghrepo: ggRandomForests
   tags: visualization,random forests,randomForestSRC,survival,regression,classification
-  cran: true
   ghauthor: ehrlinger
   short: >
     Visually exploring random forests from the randomForestSRC package with ggplot2.
@@ -2459,7 +2298,6 @@ widgets:
   ghuser: matthewkling
   ghrepo: ggcube
   tags: visualization,general,3D
-  cran: true
   ghauthor: matthewkling
   short: >
     Create 3D ggplots by combining a 3D coordinate specification with 3D layer functions.
@@ -2474,7 +2312,6 @@ widgets:
   ghuser: PursuitOfDataScience
   ghrepo: ggtaichi
   tags: visualization,geoms
-  cran: false
   ghauthor: PursuitOfDataScience
   examples: https://pursuitofdatascience.github.io/ggtaichi/articles/ggtaichi.html
   short: >
@@ -2490,7 +2327,6 @@ widgets:
   ghuser: nrennie
   ghrepo: ggchord2
   tags: visualization,chords,arcs,flows,general,categorical
-  cran: false
   ghauthor: nrennie
   short: >
     Create chord diagrams with 'ggplot2'.
@@ -2505,7 +2341,6 @@ widgets:
   ghuser: wkumler
   ghrepo: ggtintshade
   tags: visualization,color,tint,shade,value,saturation,lightness,aesthetic
-  cran: true
   ghauthor: wkumler
   short: >
     Tinting and Shading Aesthetics for 'ggplot2'.
@@ -2522,7 +2357,6 @@ widgets:
   ghuser: glycoverse
   ghrepo: glydraw
   tags: glycan,SNFG,biology,scales
-  cran: true
   ghauthor: fubin1999
   short: >
     Draw customizable SNFG glycan cartoons in ggplot2 plots from structures or text notations.
@@ -2535,7 +2369,6 @@ widgets:
   ghuser: aravind-j
   ghrepo: ggmultiglyph
   tags: visualization,multivariate,glyphs,geoms
-  cran: true
   ghauthor: aravind-j
   short: >
     Multivariate Data Visualization using Glyphs.
@@ -2548,7 +2381,6 @@ widgets:
   ghuser: mahmudstat
   ghrepo: clockplot
   tags: visualization, temporal, time-series, clock, circular, ggplot2
-  cran: true
   ghauthor: mahmudstat
   short: >
     A novel visualization technique for plotting timestamped events on a 24-hour circular clock face.
@@ -2561,7 +2393,6 @@ widgets:
   ghuser: gklorfine
   ghrepo: ggfourfold
   tags: visualization,categorical,statistics,geoms,themes
-  cran: true
   ghauthor: gklorfine
   short: >
     Fourfold displays for visualizing odds ratios in contingency tables.
@@ -2577,7 +2408,6 @@ widgets:
   ghuser: friendly
   ghrepo: ggmosaic2
   tags: visualization,categorical,mosaic,statistics,geoms,themes
-  cran: true
   ghauthor: friendly
   short: >
     Mosaic plots for frequency tables, extending 'ggmosaic'.
@@ -2594,7 +2424,6 @@ widgets:
   ghuser: joellattmann
   ghrepo: gganimslide
   tags: visualization,animation,presentation,powerpoint,beamer
-  cran: false
   ghauthor: joellattmann
   short: >
     Reveal ggplot2 layers step by step on click in PowerPoint and LaTeX beamer slides.

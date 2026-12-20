@@ -12,8 +12,12 @@ describe("ggplot2 extensions registry", () => {
 
   it("loads all registered extensions from _config.yml and github_meta.json", () => {
     expect(extensions.length).toBeGreaterThanOrEqual(170);
+    for (const widget of rawConfig.widgets) {
+      expect(widget).not.toHaveProperty("cran");
+    }
     for (const ext of extensions) {
       expect(ext.name.length).toBeGreaterThan(0);
+      expect(typeof rawMeta[`${ext.name}_stars`]?.cran).toBe("boolean");
       expect(fs.existsSync(path.join(rootDir, ext.thumbnail))).toBe(true);
       expect(() => new URL(ext.url)).not.toThrow();
       expect(() => new URL(ext.authorUrl)).not.toThrow();
@@ -50,7 +54,7 @@ describe("ggplot2 extensions registry", () => {
     expect(ggtext?.authorUrl).toBe(`https://github.com/${ggtext?.ghuser}`);
   });
 
-  it("prefers live CRAN status from github_meta.json over _config.yml", () => {
+  it("derives CRAN status solely from github_meta.json while accepting legacy cran in _config.yml", () => {
     const result = normalizeRegistry(
       {
         widgets: [
@@ -66,6 +70,29 @@ describe("ggplot2 extensions registry", () => {
             short: "Short A",
             description: "Desc A",
           },
+          {
+            name: "pkgB",
+            thumbnail: "images/b.png",
+            url: "https://example.com/b",
+            ghuser: "bob",
+            ghrepo: "pkgB",
+            tags: "themes",
+            ghauthor: "bob",
+            short: "Short B",
+            description: "Desc B",
+          },
+          {
+            name: "pkgC",
+            thumbnail: "images/c.png",
+            url: "https://example.com/c",
+            ghuser: "carol",
+            ghrepo: "pkgC",
+            tags: "geoms",
+            cran: true,
+            ghauthor: "carol",
+            short: "Short C",
+            description: "Desc C",
+          },
         ],
       },
       {
@@ -75,6 +102,12 @@ describe("ggplot2 extensions registry", () => {
           forks_count: 5,
           open_issues_count: 1,
         },
+        pkgB_stars: {
+          cran: true,
+          stargazers_count: 10,
+          forks_count: 1,
+          open_issues_count: 0,
+        },
       },
     );
 
@@ -83,5 +116,8 @@ describe("ggplot2 extensions registry", () => {
     expect(result[0]?.forks).toBe(5);
     expect(result[0]?.openIssues).toBe(1);
     expect(result[0]?.tags).toEqual(["stats", "Visualization"]);
+
+    expect(result[1]?.cran).toBe(true);
+    expect(result[2]?.cran).toBe(false);
   });
 });

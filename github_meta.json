@@ -77,7 +77,11 @@
     "watchers_count": 149
   },
   "ggimg_stars": {
-    "stargazers_count": 0
+    "cran": true,
+    "stargazers_count": 0,
+    "open_issues_count": 0,
+    "forks_count": 0,
+    "watchers_count": 0
   },
   "gganatogram_stars": {
     "cran": false,

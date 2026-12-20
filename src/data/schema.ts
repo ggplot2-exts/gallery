@@ -10,7 +10,8 @@ export const rawWidgetSchema = z.object({
     .union([z.string(), z.array(z.string())])
     .optional()
     .default(""),
-  cran: z.boolean().optional().default(false),
+  // Accepted for backwards compatibility with open PRs; live CRAN status comes from github_meta.json.
+  cran: z.boolean().optional(),
   ghauthor: z.string().trim().optional().default(""),
   short: z.string().optional().default(""),
   description: z.string().optional().default(""),
@@ -128,7 +129,7 @@ export function normalizeRegistry(rawConfigInput: unknown, rawMetaInput: unknown
       ghauthor,
       authorUrl,
       tags,
-      cran: typeof metaEntry?.cran === "boolean" ? metaEntry.cran : w.cran,
+      cran: metaEntry?.cran ?? false,
       stars: metaEntry?.stargazers_count ?? 0,
       forks: metaEntry?.forks_count ?? 0,
       openIssues: metaEntry?.open_issues_count ?? 0,
