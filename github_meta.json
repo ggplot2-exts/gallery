@@ -211,10 +211,10 @@
   },
   "ggbump_stars": {
     "cran": false,
-    "stargazers_count": 581,
+    "stargazers_count": 582,
     "open_issues_count": 15,
     "forks_count": 35,
-    "watchers_count": 581
+    "watchers_count": 582
   },
   "ggthemes_stars": {
     "cran": true,
@@ -276,7 +276,7 @@
     "cran": false,
     "stargazers_count": 939,
     "open_issues_count": 27,
-    "forks_count": 183,
+    "forks_count": 184,
     "watchers_count": 939
   },
   "ggseas_stars": {
@@ -302,10 +302,10 @@
   },
   "survminer_stars": {
     "cran": true,
-    "stargazers_count": 576,
+    "stargazers_count": 577,
     "open_issues_count": 17,
     "forks_count": 167,
-    "watchers_count": 576
+    "watchers_count": 577
   },
   "ggeasy_stars": {
     "cran": true,
@@ -352,7 +352,7 @@
   "ggseqlogo_stars": {
     "cran": true,
     "stargazers_count": 230,
-    "open_issues_count": 32,
+    "open_issues_count": 30,
     "forks_count": 33,
     "watchers_count": 230
   },
@@ -1191,6 +1191,20 @@
   },
   "gganimslide_stars": {
     "cran": false,
+    "stargazers_count": 1,
+    "open_issues_count": 0,
+    "forks_count": 0,
+    "watchers_count": 1
+  },
+  "ggforma_stars": {
+    "cran": true,
+    "stargazers_count": 1,
+    "open_issues_count": 0,
+    "forks_count": 0,
+    "watchers_count": 1
+  },
+  "metrodag_stars": {
+    "cran": true,
     "stargazers_count": 1,
     "open_issues_count": 0,
     "forks_count": 0,
