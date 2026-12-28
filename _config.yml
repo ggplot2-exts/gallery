@@ -2424,3 +2424,24 @@ widgets:
     shapes and native entrance and exit animations (appear, fade, wipe);
     ggtex() writes a multi-page PDF plus beamer overlay code. All steps are
     cut from one rendered plot, so axes and layers never shift between steps.
+
+- name: metrodag
+  thumbnail: images/hdbt-metrodag.png
+  url: https://hdbt.github.io/metrodag/
+  ghuser: hdbt
+  ghrepo: metrodag
+  tags: [dags, diagram, network, epidemiology]
+  ghauthor: hdbt
+  short: >
+    Publication-ready causal DAGs with deterministic metro-map layouts.
+  description: >
+    Draws causal directed acyclic graphs (DAGs) for epidemiology and causal
+    inference as publication figures in a metro-map style, without
+    hand-placing every node. A deterministic layered layout routes long
+    arrows around intermediate variables along vertical and diagonal tracks,
+    and labels are measured on the output device, so that figures exported
+    with `save_metro_dag()` stay legible at journal column widths. Exposure,
+    outcome, adjusted and unobserved variables are annotations on one fixed
+    layout, so several analyses of the same graph can be shown side by side.
+    Accepts igraph, tidygraph, dagitty and ggdag objects; the figures are
+    ggplot objects, so additions such as `labs()` still work.
